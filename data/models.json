@@ -1,0 +1,938 @@
+{
+  "meta": {
+    "intelligence_metric": "Artificial Analysis Intelligence Index (~mid-2026 snapshot)",
+    "speed_metric": "estimated decode tokens/sec on Ryzen AI MAX+ 395 / Radeon 8060S @ Q4_K_M",
+    "speed_note": "memory-bandwidth-bound; tracks active params, not total; ballpark only",
+    "kept": 36,
+    "removed": 16
+  },
+  "models": [
+    {
+      "name": "Qwen3.6-27B",
+      "maker": "Alibaba",
+      "architecture": "dense",
+      "params_total_b": 27.8,
+      "params_active_b": 27.8,
+      "size_gb_q4": 16.28,
+      "intelligence_aa_index": 46,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 9,
+      "tool_calling": "Native",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Smartest dense model that runs comfortably on one GPU - 46 index in ~16 GB. Default quality pick."
+    },
+    {
+      "name": "Qwen3.6-35B-A3B",
+      "maker": "Alibaba",
+      "architecture": "MoE",
+      "params_total_b": 36,
+      "params_active_b": 3,
+      "size_gb_q4": 20.55,
+      "intelligence_aa_index": 43,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 60,
+      "tool_calling": "Native",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Efficiency sweet spot: sparse 36B, only 3B active - fast and cheap while staying genuinely smart."
+    },
+    {
+      "name": "Qwen3.6-35B-A3B-Uncensored",
+      "maker": "community",
+      "architecture": "MoE",
+      "params_total_b": 36,
+      "params_active_b": 3,
+      "size_gb_q4": 20.55,
+      "intelligence_aa_index": 43,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 60,
+      "tool_calling": "Native",
+      "capabilities": [
+        "uncensored",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Decensored (HauhauCS) fine-tune of Qwen3.6 35B-A3B. Guardrails stripped, same base ability."
+    },
+    {
+      "name": "Qwen3.5-9B",
+      "maker": "Alibaba",
+      "architecture": "dense",
+      "params_total_b": 9.65,
+      "params_active_b": 9.65,
+      "size_gb_q4": 6.1,
+      "intelligence_aa_index": 32,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 26,
+      "tool_calling": "Native",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Excellent smarts-per-GB - runs almost anywhere, native tool-calling. Great default small model."
+    },
+    {
+      "name": "MiMo-V2.5",
+      "maker": "Xiaomi",
+      "architecture": "MoE",
+      "params_total_b": 310,
+      "params_active_b": 15,
+      "size_gb_q4": 89.85,
+      "intelligence_aa_index": 49,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 20,
+      "tool_calling": "Native",
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "big-load"
+      ],
+      "status": "kept",
+      "notes": "Single smartest model in the library, but ~90 GB to load. Decodes OK (15B active); needs serious memory."
+    },
+    {
+      "name": "gemma-4-31b-it-QAT",
+      "maker": "Google",
+      "architecture": "dense",
+      "params_total_b": 30.7,
+      "params_active_b": 30.7,
+      "size_gb_q4": 17.56,
+      "intelligence_aa_index": 39,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 9,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "vision",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Best open multimodal generalist in the Gemma line, QAT 4-bit. Vision + text; tool-calling is template-based."
+    },
+    {
+      "name": "gemma-4-31b-it-uncensored-heretic",
+      "maker": "community",
+      "architecture": "dense",
+      "params_total_b": 30.7,
+      "params_active_b": 30.7,
+      "size_gb_q4": 17.66,
+      "intelligence_aa_index": 39,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 9,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "vision",
+        "uncensored"
+      ],
+      "status": "kept",
+      "notes": "Abliterated ('Heretic') Gemma 4 31B; refusals removed, same multimodal base."
+    },
+    {
+      "name": "gemma-4-26b-A4B-it-QAT",
+      "maker": "Google",
+      "architecture": "MoE",
+      "params_total_b": 25.2,
+      "params_active_b": 3.8,
+      "size_gb_q4": 14.56,
+      "intelligence_aa_index": 31,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 50,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "vision"
+      ],
+      "status": "kept",
+      "notes": "Sparse Gemma 4 (3.8B active), QAT 4-bit - efficient multimodal that decodes fast."
+    },
+    {
+      "name": "gemma-4-12b-it-QAT",
+      "maker": "Google",
+      "architecture": "dense",
+      "params_total_b": 12,
+      "params_active_b": 12,
+      "size_gb_q4": 6.66,
+      "intelligence_aa_index": 29,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 18,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "vision",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Mid Gemma 4, QAT 4-bit. Capable multimodal generalist in a ~7 GB file."
+    },
+    {
+      "name": "gpt-oss-120b",
+      "maker": "OpenAI",
+      "architecture": "MoE",
+      "params_total_b": 117,
+      "params_active_b": 5.1,
+      "size_gb_q4": 59.03,
+      "intelligence_aa_index": 33,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 40,
+      "tool_calling": "Native",
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "big-load"
+      ],
+      "status": "kept",
+      "notes": "OpenAI open 120B MoE - strong reasoning + native tools, only 5B active so decodes fast. 59 GB to load."
+    },
+    {
+      "name": "gpt-oss-20b",
+      "maker": "OpenAI",
+      "architecture": "MoE",
+      "params_total_b": 21,
+      "params_active_b": 3.6,
+      "size_gb_q4": 11.28,
+      "intelligence_aa_index": 24,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 50,
+      "tool_calling": "Native",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "OpenAI open 20B MoE; fast, tool-capable, fits a modest GPU. Practical agent workhorse."
+    },
+    {
+      "name": "GLM-4.7-Flash",
+      "maker": "Z.ai",
+      "architecture": "MoE",
+      "params_total_b": 31.2,
+      "params_active_b": 3,
+      "size_gb_q4": 16.89,
+      "intelligence_aa_index": 30,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 58,
+      "tool_calling": "Native",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Fast GLM-4.7 MoE - agent-grade tool use at 3B active. Good for tool/agent loops."
+    },
+    {
+      "name": "nemotron-3-nano-omni-30b-a3b",
+      "maker": "NVIDIA",
+      "architecture": "MoE",
+      "params_total_b": 31.6,
+      "params_active_b": 3,
+      "size_gb_q4": 24.31,
+      "intelligence_aa_index": 21,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 58,
+      "tool_calling": "Good",
+      "capabilities": [
+        "vision",
+        "audio",
+        "reasoning"
+      ],
+      "status": "kept",
+      "notes": "Omni Nano: text + image + audio in, 3B active, reasoning-tuned. The only audio-input model here."
+    },
+    {
+      "name": "Qwen3-Coder-30B-A3B-Instruct",
+      "maker": "Alibaba",
+      "architecture": "MoE",
+      "params_total_b": 30.5,
+      "params_active_b": 3.3,
+      "size_gb_q4": 17.35,
+      "intelligence_aa_index": 30,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 58,
+      "tool_calling": "Native",
+      "capabilities": [
+        "code",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Go-to local coding MoE - 3B active means fast, built for agentic/tool-driven code editing."
+    },
+    {
+      "name": "Qwen3-30B-A3B-Instruct-2507",
+      "maker": "Alibaba",
+      "architecture": "MoE",
+      "params_total_b": 30.5,
+      "params_active_b": 3.3,
+      "size_gb_q4": 17.29,
+      "intelligence_aa_index": 26,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 58,
+      "tool_calling": "Native",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Qwen3 30B-A3B (Jul 2025 refresh) - fast general MoE with strong tools; precursor to Qwen3.5/3.6."
+    },
+    {
+      "name": "Qwen3-4B-Instruct-2507",
+      "maker": "Alibaba",
+      "architecture": "dense",
+      "params_total_b": 4,
+      "params_active_b": 4,
+      "size_gb_q4": 2.33,
+      "intelligence_aa_index": 15,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 48,
+      "tool_calling": "Good",
+      "capabilities": [
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Tiny Qwen3 4B (2507) - capable little instruct model with tool support, fits anywhere."
+    },
+    {
+      "name": "rnj-1-instruct",
+      "maker": "Essential AI",
+      "architecture": "dense",
+      "params_total_b": 8.3,
+      "params_active_b": 8.3,
+      "size_gb_q4": 4.76,
+      "intelligence_aa_index": 22,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 27,
+      "tool_calling": "Native",
+      "capabilities": [
+        "code",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Essential AI from-scratch 8.3B code/STEM/agentic model - excellent tool-calling (BFCL), 32K ctx, Apache-2.0."
+    },
+    {
+      "name": "Phi-4-reasoning-plus",
+      "maker": "Microsoft",
+      "architecture": "dense",
+      "params_total_b": 14,
+      "params_active_b": 14,
+      "size_gb_q4": 8.43,
+      "intelligence_aa_index": 22,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 17,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "reasoning"
+      ],
+      "status": "kept",
+      "notes": "Microsoft 14B reasoning+ - punches above its size on math/science, weaker on broad world knowledge."
+    },
+    {
+      "name": "Olmo-3-32B-Think",
+      "maker": "Ai2",
+      "architecture": "dense",
+      "params_total_b": 32,
+      "params_active_b": 32,
+      "size_gb_q4": 18.14,
+      "intelligence_aa_index": 24,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 8.5,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "reasoning"
+      ],
+      "status": "kept",
+      "notes": "Ai2 fully-open (data + code + weights) 32B reasoner - transparency-first; solid CoT."
+    },
+    {
+      "name": "Seed-OSS-36B-Instruct",
+      "maker": "ByteDance",
+      "architecture": "dense",
+      "params_total_b": 36.2,
+      "params_active_b": 36.2,
+      "size_gb_q4": 20.27,
+      "intelligence_aa_index": 25,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 7.5,
+      "tool_calling": "Good",
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "long-ctx"
+      ],
+      "status": "kept",
+      "notes": "ByteDance Seed 36B - 512K context and configurable thinking budget. Long-context all-rounder."
+    },
+    {
+      "name": "DeepSeek-R1-0528-Qwen3-8B",
+      "maker": "DeepSeek",
+      "architecture": "dense",
+      "params_total_b": 8,
+      "params_active_b": 8,
+      "size_gb_q4": 4.68,
+      "intelligence_aa_index": 24,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 28,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "reasoning"
+      ],
+      "status": "kept",
+      "notes": "R1 reasoning distilled into Qwen3-8B - punchy math/logic for an 8B; reasoning-first, not tool-first."
+    },
+    {
+      "name": "Qwimi3.5-9B-Kimik2.6-Opus-Distill",
+      "maker": "community",
+      "architecture": "dense",
+      "params_total_b": 9.65,
+      "params_active_b": 9.65,
+      "size_gb_q4": 5.38,
+      "intelligence_aa_index": 32,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 28,
+      "tool_calling": "Good",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Qwen3.5-9B distilled on Kimi K2.6 / Opus reasoning traces, with multi-token prediction for faster decode."
+    },
+    {
+      "name": "Qwen3-VL-8B-Instruct",
+      "maker": "Alibaba",
+      "architecture": "dense",
+      "params_total_b": 8,
+      "params_active_b": 8,
+      "size_gb_q4": 5.76,
+      "intelligence_aa_index": 20,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 28,
+      "tool_calling": "Good",
+      "capabilities": [
+        "vision",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Qwen3-VL 8B - capable compact vision-language model with tool support; image+text on a small GPU."
+    },
+    {
+      "name": "Qwen3-VL-4B-Instruct",
+      "maker": "Alibaba",
+      "architecture": "dense",
+      "params_total_b": 4,
+      "params_active_b": 4,
+      "size_gb_q4": 3.1,
+      "intelligence_aa_index": 15,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 48,
+      "tool_calling": "Good",
+      "capabilities": [
+        "vision",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Tiny Qwen3 vision-language - image + text with tools, edge-friendly."
+    },
+    {
+      "name": "GLM-4.6V-Flash",
+      "maker": "Z.ai",
+      "architecture": "dense",
+      "params_total_b": 9,
+      "params_active_b": 9,
+      "size_gb_q4": 7.41,
+      "intelligence_aa_index": 18,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 26,
+      "tool_calling": "Good",
+      "capabilities": [
+        "vision",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Zhipu compact vision-language Flash model - quick image understanding on modest hardware."
+    },
+    {
+      "name": "olmOCR-2-7B-1025",
+      "maker": "Ai2",
+      "architecture": "dense",
+      "params_total_b": 7,
+      "params_active_b": 7,
+      "size_gb_q4": 5.62,
+      "intelligence_aa_index": null,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 30,
+      "tool_calling": "No",
+      "capabilities": [
+        "vision",
+        "ocr"
+      ],
+      "status": "kept",
+      "notes": "Document-OCR specialist (not a chat model) - converts PDFs/scans to clean Markdown. Extraction, not conversation."
+    },
+    {
+      "name": "gemma-4-E4B-it",
+      "maker": "Google",
+      "architecture": "dense",
+      "params_total_b": 4,
+      "params_active_b": 4,
+      "size_gb_q4": 5.89,
+      "intelligence_aa_index": 19,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 45,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "vision",
+        "edge"
+      ],
+      "status": "kept",
+      "notes": "Gemma 4 edge (E4B) - efficient small multimodal for on-device use."
+    },
+    {
+      "name": "Gemma-4-E4B-Uncensored",
+      "maker": "community",
+      "architecture": "dense",
+      "params_total_b": 4,
+      "params_active_b": 4,
+      "size_gb_q4": 5.89,
+      "intelligence_aa_index": 19,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 45,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "uncensored",
+        "edge"
+      ],
+      "status": "kept",
+      "notes": "Aggressively decensored (HauhauCS) Gemma 4 E4B fine-tune."
+    },
+    {
+      "name": "gemma-4-E2B-it",
+      "maker": "Google",
+      "architecture": "dense",
+      "params_total_b": 2,
+      "params_active_b": 2,
+      "size_gb_q4": 4.11,
+      "intelligence_aa_index": 15,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 80,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "vision",
+        "edge"
+      ],
+      "status": "kept",
+      "notes": "Gemma 4 nano (E2B) - phone-class multimodal, smallest of the Gemma 4 line."
+    },
+    {
+      "name": "Magistral-Small-2509",
+      "maker": "Mistral",
+      "architecture": "dense",
+      "params_total_b": 24,
+      "params_active_b": 24,
+      "size_gb_q4": 14.17,
+      "intelligence_aa_index": 18,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 11,
+      "tool_calling": "Good",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Mistral small reasoning model - chain-of-thought on a 24B base, decent tool use."
+    },
+    {
+      "name": "Ministral-3-14B-Reasoning",
+      "maker": "Mistral",
+      "architecture": "dense",
+      "params_total_b": 14,
+      "params_active_b": 14,
+      "size_gb_q4": 8.49,
+      "intelligence_aa_index": 16,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 17,
+      "tool_calling": "Good",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "status": "kept",
+      "notes": "Mistral 14B reasoning build - compact CoT and solid tool-calling."
+    },
+    {
+      "name": "Ministral-3-3B-Instruct",
+      "maker": "Mistral",
+      "architecture": "dense",
+      "params_total_b": 3,
+      "params_active_b": 3,
+      "size_gb_q4": 2.78,
+      "intelligence_aa_index": 11,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 55,
+      "tool_calling": "Good",
+      "capabilities": [
+        "tools",
+        "edge"
+      ],
+      "status": "kept",
+      "notes": "Mistral 3B - small, fast, surprisingly tool-capable for edge agents."
+    },
+    {
+      "name": "Phi-4-mini-reasoning",
+      "maker": "Microsoft",
+      "architecture": "dense",
+      "params_total_b": 3.8,
+      "params_active_b": 3.8,
+      "size_gb_q4": 2.32,
+      "intelligence_aa_index": 12,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 50,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "reasoning",
+        "edge"
+      ],
+      "status": "kept",
+      "notes": "Microsoft 3.8B math-reasoning mini - strong GSM8K/MATH for its size, narrow otherwise."
+    },
+    {
+      "name": "granite-4.0-h-tiny",
+      "maker": "IBM",
+      "architecture": "hybrid (Mamba+MoE)",
+      "params_total_b": 7,
+      "params_active_b": 2,
+      "size_gb_q4": 3.94,
+      "intelligence_aa_index": 9,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 70,
+      "tool_calling": "Good",
+      "capabilities": [
+        "tools",
+        "long-ctx",
+        "edge"
+      ],
+      "status": "kept",
+      "notes": "IBM Granite 4.0 hybrid (Mamba+MoE) tiny - enterprise RAG/tool tasks at very low RAM; SSM makes it quick."
+    },
+    {
+      "name": "LFM2.5-1.2B-Instruct",
+      "maker": "Liquid AI",
+      "architecture": "dense",
+      "params_total_b": 1.2,
+      "params_active_b": 1.2,
+      "size_gb_q4": 1.16,
+      "intelligence_aa_index": 8,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 95,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "edge"
+      ],
+      "status": "kept",
+      "notes": "Liquid AI 1.2B - ultra-light, built for on-device/edge speed."
+    },
+    {
+      "name": "LFM2 (group)",
+      "maker": "Liquid AI",
+      "architecture": "dense",
+      "params_total_b": 1,
+      "params_active_b": 1,
+      "size_gb_q4": null,
+      "intelligence_aa_index": 8,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": null,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "edge"
+      ],
+      "status": "kept",
+      "notes": "Collapsed folder - Liquid AI LFM2 edge models (hybrid-conv architecture, very fast on CPU/edge)."
+    },
+    {
+      "name": "Qwen3.5-35B-A3B",
+      "maker": "Alibaba",
+      "architecture": "MoE",
+      "params_total_b": 36,
+      "params_active_b": 3,
+      "size_gb_q4": 20.56,
+      "intelligence_aa_index": 37,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 60,
+      "tool_calling": "Native",
+      "capabilities": [
+        "reasoning",
+        "tools"
+      ],
+      "status": "removed",
+      "notes": "Superseded by Qwen3.6-35B-A3B - same size & speed, +6 smarter."
+    },
+    {
+      "name": "gemma-4-31b-it",
+      "maker": "Google",
+      "architecture": "dense",
+      "params_total_b": 30.7,
+      "params_active_b": 30.7,
+      "size_gb_q4": 18.52,
+      "intelligence_aa_index": 39,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 9,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "vision",
+        "tools"
+      ],
+      "status": "removed",
+      "notes": "Duplicate of the QAT build kept (QAT holds quality better at 4-bit)."
+    },
+    {
+      "name": "gemma-4-26b-A4B-it",
+      "maker": "Google",
+      "architecture": "MoE",
+      "params_total_b": 25.2,
+      "params_active_b": 3.8,
+      "size_gb_q4": 16.76,
+      "intelligence_aa_index": 31,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 50,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "vision"
+      ],
+      "status": "removed",
+      "notes": "Duplicate of the QAT build kept."
+    },
+    {
+      "name": "NVIDIA-Nemotron-3-Super-120B-A12B",
+      "maker": "NVIDIA",
+      "architecture": "MoE",
+      "params_total_b": 120.6,
+      "params_active_b": 12.7,
+      "size_gb_q4": 80.14,
+      "intelligence_aa_index": 36,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 24,
+      "tool_calling": "Native",
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "big-load"
+      ],
+      "status": "removed",
+      "notes": "80 GB for index 36 - Qwen3.6-27B is smarter in 16 GB."
+    },
+    {
+      "name": "NVIDIA-Nemotron-3-Nano-30B-A3B",
+      "maker": "NVIDIA",
+      "architecture": "MoE",
+      "params_total_b": 31.6,
+      "params_active_b": 3,
+      "size_gb_q4": 22.83,
+      "intelligence_aa_index": 24,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 60,
+      "tool_calling": "Good",
+      "capabilities": [
+        "reasoning",
+        "tools",
+        "long-ctx"
+      ],
+      "status": "removed",
+      "notes": "Overlapped Qwen3.6-35B-A3B (smarter, same speed class)."
+    },
+    {
+      "name": "NVIDIA-Nemotron-3-Nano-4B",
+      "maker": "NVIDIA",
+      "architecture": "dense",
+      "params_total_b": 4,
+      "params_active_b": 4,
+      "size_gb_q4": 2.64,
+      "intelligence_aa_index": 15,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 48,
+      "tool_calling": "Good",
+      "capabilities": [
+        "tools"
+      ],
+      "status": "removed",
+      "notes": "Redundant tiny model."
+    },
+    {
+      "name": "Qwen3-Coder-Next",
+      "maker": "Alibaba",
+      "architecture": "MoE",
+      "params_total_b": 79.7,
+      "params_active_b": 3,
+      "size_gb_q4": 45.16,
+      "intelligence_aa_index": 28,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 52,
+      "tool_calling": "Native",
+      "capabilities": [
+        "code",
+        "tools"
+      ],
+      "status": "removed",
+      "notes": "45 GB and duplicated Qwen3-Coder-30B-A3B, which is smaller and faster."
+    },
+    {
+      "name": "Kimi-Dev-72B",
+      "maker": "Moonshot",
+      "architecture": "dense",
+      "params_total_b": 72,
+      "params_active_b": 72,
+      "size_gb_q4": 32.12,
+      "intelligence_aa_index": 28,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 4.5,
+      "tool_calling": "Good",
+      "capabilities": [
+        "code",
+        "tools"
+      ],
+      "status": "removed",
+      "notes": "72B dense coder, slow (~4.5 t/s); coding covered by the Qwen3 coders."
+    },
+    {
+      "name": "Devstral-Small-2-24B-Instruct",
+      "maker": "Mistral",
+      "architecture": "dense",
+      "params_total_b": 24,
+      "params_active_b": 24,
+      "size_gb_q4": 14.17,
+      "intelligence_aa_index": 19,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 11,
+      "tool_calling": "Native",
+      "capabilities": [
+        "code",
+        "tools"
+      ],
+      "status": "removed",
+      "notes": "Redundant coder."
+    },
+    {
+      "name": "gemma-3-27b-it-qat",
+      "maker": "Google",
+      "architecture": "dense",
+      "params_total_b": 27,
+      "params_active_b": 27,
+      "size_gb_q4": 15.3,
+      "intelligence_aa_index": 24,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 9,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "vision"
+      ],
+      "status": "removed",
+      "notes": "Previous-gen Gemma, beaten by the Gemma 4 models."
+    },
+    {
+      "name": "gemma-3-12b-it",
+      "maker": "Google",
+      "architecture": "dense",
+      "params_total_b": 12,
+      "params_active_b": 12,
+      "size_gb_q4": 7.59,
+      "intelligence_aa_index": 18,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 18,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "vision"
+      ],
+      "status": "removed",
+      "notes": "Superseded by Gemma 4 12B."
+    },
+    {
+      "name": "gemma-3-4b-it",
+      "maker": "Google",
+      "architecture": "dense",
+      "params_total_b": 4,
+      "params_active_b": 4,
+      "size_gb_q4": 3.11,
+      "intelligence_aa_index": 12,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 48,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "vision"
+      ],
+      "status": "removed",
+      "notes": "Superseded by the Gemma 4 E-series / 4B."
+    },
+    {
+      "name": "gemma-3n-E4B-it-text",
+      "maker": "Google",
+      "architecture": "dense",
+      "params_total_b": 4,
+      "params_active_b": 4,
+      "size_gb_q4": 3.95,
+      "intelligence_aa_index": 11,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 45,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "edge"
+      ],
+      "status": "removed",
+      "notes": "Superseded by Gemma 4 E4B."
+    },
+    {
+      "name": "Llama-3.3-70B-Instruct",
+      "maker": "Meta",
+      "architecture": "dense",
+      "params_total_b": 70,
+      "params_active_b": 70,
+      "size_gb_q4": 39.6,
+      "intelligence_aa_index": 14,
+      "intelligence_estimated": false,
+      "decode_tps_strixhalo_q4": 4.5,
+      "tool_calling": "Native",
+      "capabilities": [
+        "tools"
+      ],
+      "status": "removed",
+      "notes": "2024-era 70B, index 14 and slow (~4.5 t/s) - dominated on every axis."
+    },
+    {
+      "name": "Mistral-Nemo-Instruct-2407",
+      "maker": "Mistral",
+      "architecture": "dense",
+      "params_total_b": 12,
+      "params_active_b": 12,
+      "size_gb_q4": 6.96,
+      "intelligence_aa_index": 9,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 18,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "long-ctx"
+      ],
+      "status": "removed",
+      "notes": "2024 model, entry-level by today's bar."
+    },
+    {
+      "name": "Mistral-7B-Instruct-v0.3",
+      "maker": "Mistral",
+      "architecture": "dense",
+      "params_total_b": 7,
+      "params_active_b": 7,
+      "size_gb_q4": 4.07,
+      "intelligence_aa_index": 7,
+      "intelligence_estimated": true,
+      "decode_tps_strixhalo_q4": 30,
+      "tool_calling": "Limited",
+      "capabilities": [
+        "edge"
+      ],
+      "status": "removed",
+      "notes": "The classic 2024 Mistral 7B - superseded by Ministral 3."
+    }
+  ]
+}

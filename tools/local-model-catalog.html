@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local Model Rack</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;450;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d1014; --bg2:#12161c; --card:#161b22; --card2:#1b2129;
+  --line:#262d38; --line2:#323b48;
+  --ink:#e9e7e0; --mute:#8b93a0; --dim:#646c79;
+  --copper:#e0954f; --copper-dim:#9c6a3a;
+  --s5:#62cf86; --s4:#a6cf5c; --s3:#e0a458; --s2:#df8a52; --s1:#d06a5c; --s0:#5a6470;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  --disp:'Space Grotesk',system-ui,sans-serif;
+  --body:'Inter',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.5;
+  background-image:radial-gradient(1200px 500px at 50% -200px,#1a212b 0%,transparent 70%);}
+.wrap{max-width:980px;margin:0 auto;padding:26px 16px 110px}
+
+header{margin-bottom:18px}
+.kick{font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--copper);margin-bottom:9px}
+h1{font-family:var(--disp);font-weight:700;font-size:clamp(28px,7vw,44px);letter-spacing:-.02em;line-height:1.02}
+h1 .slash{color:var(--copper-dim);font-weight:500}
+.sub{color:var(--mute);font-size:14px;margin-top:10px;max-width:64ch}
+.sub b{color:var(--ink);font-weight:500}
+.diffstat{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:14px;font-family:var(--mono);font-size:12px}
+.diffstat span{display:inline-flex;align-items:center;gap:6px}
+.diffstat .ok b{color:var(--s5)} .diffstat .rm b{color:var(--s1)} .diffstat .fr b{color:var(--copper)}
+.diffstat .k{color:var(--dim)}
+
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;font-family:var(--mono);font-size:11px;color:var(--dim)}
+.legend .sw{display:inline-flex;align-items:center;gap:5px}
+.legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
+
+.controls{position:sticky;top:0;z-index:20;background:linear-gradient(var(--bg) 80%,transparent);
+  padding:12px 0 14px;margin:14px 0 6px}
+.search{width:100%;background:var(--card);border:1px solid var(--line2);border-radius:11px;
+  color:var(--ink);font-family:var(--mono);font-size:14px;padding:12px 14px;outline:none}
+.search::placeholder{color:var(--dim)}
+.search:focus{border-color:var(--copper-dim);box-shadow:0 0 0 3px #e0954f22}
+.ctl-label{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--dim);margin:12px 0 6px 2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-family:var(--mono);font-size:12px;color:var(--mute);background:var(--card);
+  border:1px solid var(--line);border-radius:20px;padding:6px 12px;cursor:pointer;transition:.13s;white-space:nowrap}
+.chip:hover{border-color:var(--line2);color:var(--ink)}
+.chip.on{background:#e0954f1f;border-color:var(--copper);color:var(--copper)}
+.chip.sortb.on{background:#62cf861c;border-color:var(--s5);color:var(--s5)}
+.chip.viewb.on{background:#e0954f1f;border-color:var(--copper);color:var(--copper)}
+.chip .ar{opacity:.6;font-size:10px}
+.count{font-family:var(--mono);font-size:11px;color:var(--dim);padding-left:2px;margin-top:12px}
+
+.list{display:flex;flex-direction:column;gap:9px;margin-top:6px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:13px;padding:14px 15px;
+  display:grid;grid-template-columns:1fr auto;grid-template-areas:"top score" "meta score" "tags tags" "desc desc";
+  gap:6px 14px;transition:.13s}
+.card:hover{border-color:var(--line2);background:var(--card2)}
+.card.sel{border-color:var(--copper);box-shadow:0 0 0 1px var(--copper) inset}
+.card.del{opacity:.52}
+.card.del:hover{opacity:.8}
+.c-top{grid-area:top;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.cb{width:20px;height:20px;border:1.5px solid var(--line2);border-radius:6px;cursor:pointer;flex:0 0 auto;
+  display:flex;align-items:center;justify-content:center;transition:.12s;background:var(--bg2)}
+.cb:hover{border-color:var(--copper-dim)}
+.cb.on{background:var(--copper);border-color:var(--copper)}
+.cb.on::after{content:'✓';color:#0d1014;font-size:13px;font-weight:700;line-height:1}
+.name{font-family:var(--disp);font-weight:600;font-size:16px;letter-spacing:-.01em}
+.card.del .name{text-decoration:line-through;text-decoration-color:var(--s1);text-decoration-thickness:1.5px;color:var(--mute)}
+.maker{font-family:var(--mono);font-size:11px;color:var(--copper);background:#e0954f14;border:1px solid #e0954f2b;border-radius:5px;padding:1px 6px}
+.delbadge{font-family:var(--mono);font-size:9.5px;color:var(--s1);background:#d06a5c14;border:1px solid #d06a5c3a;border-radius:5px;padding:1px 6px;letter-spacing:.06em;text-transform:uppercase}
+.c-meta{grid-area:meta;font-family:var(--mono);font-size:12px;color:var(--mute);display:flex;flex-wrap:wrap;gap:3px 12px;align-items:center}
+.c-meta .k{color:var(--dim)}
+.c-meta b{color:var(--ink);font-weight:500}
+.spd{display:inline-flex;gap:1px;align-items:center;vertical-align:-1px}
+.spd s{width:4px;height:11px;border-radius:1px;background:var(--line2);display:inline-block}
+.spd s.f{background:var(--copper)}
+.tags{grid-area:tags;display:flex;flex-wrap:wrap;gap:5px;margin-top:3px}
+.tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.02em;color:var(--mute);background:var(--bg2);border:1px solid var(--line);border-radius:5px;padding:2px 7px}
+.tag.tool{color:var(--s5);border-color:#62cf8633;background:#62cf860f}
+.tag.toolg{color:var(--s4);border-color:#a6cf5c30;background:#a6cf5c0d}
+.tag.warn{color:var(--s1);border-color:#d06a5c33;background:#d06a5c0f}
+.desc{grid-area:desc;color:var(--mute);font-size:13px;margin-top:4px}
+
+.score{grid-area:score;align-self:center;display:flex;flex-direction:column;align-items:center;min-width:62px;gap:4px}
+.score .num{font-family:var(--mono);font-weight:600;font-size:21px;line-height:1;width:56px;height:40px;display:flex;align-items:center;justify-content:center;border-radius:9px;color:#0d1014}
+.score .lbl{font-family:var(--mono);font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim)}
+.score .num.est{color:var(--ink);background:transparent!important;border:1px dashed var(--line2)}
+.score .num.na{background:var(--s0)!important;color:#cfd5dd;font-size:13px}
+
+/* compare bar */
+.cmpbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#12161cf2;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  border-top:1px solid var(--line2);padding:12px 16px;display:none;align-items:center;gap:10px;justify-content:center;flex-wrap:wrap}
+.cmpbar.show{display:flex}
+.cmpbar .lbl{font-family:var(--mono);font-size:13px;color:var(--ink)}
+.cmpbar .lbl b{color:var(--copper)}
+.btn{font-family:var(--mono);font-size:13px;border-radius:9px;padding:9px 16px;cursor:pointer;border:1px solid var(--line2);background:var(--card);color:var(--ink);transition:.12s}
+.btn:hover{border-color:var(--copper-dim)}
+.btn.primary{background:var(--copper);border-color:var(--copper);color:#0d1014;font-weight:600}
+.btn.primary:disabled{opacity:.35;cursor:not-allowed;background:var(--card);color:var(--mute);border-color:var(--line2)}
+.btn.ghost{color:var(--mute);border-color:transparent;background:transparent}
+
+/* overlay */
+.overlay{position:fixed;inset:0;z-index:50;background:#06080bd0;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);display:none;padding:18px 10px;overflow:auto}
+.overlay.show{display:block}
+.cmp{max-width:1000px;margin:0 auto;background:var(--bg2);border:1px solid var(--line2);border-radius:16px;overflow:hidden}
+.cmp-head{display:flex;align-items:center;justify-content:space-between;padding:15px 18px;border-bottom:1px solid var(--line)}
+.cmp-head h2{font-family:var(--disp);font-size:18px;font-weight:600}
+.cmp-head .x{font-family:var(--mono);font-size:22px;color:var(--mute);cursor:pointer;line-height:1;background:none;border:none;padding:0 4px}
+.cmp-head .x:hover{color:var(--ink)}
+.cmp-scroll{overflow-x:auto}
+.ct{border-collapse:collapse;width:100%;font-size:13px}
+.ct th,.ct td{padding:11px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;white-space:nowrap}
+.ct td.desc-c{white-space:normal;min-width:180px;color:var(--mute);font-size:12.5px}
+.ct thead th{position:sticky;top:0;background:var(--card2);z-index:2}
+.ct .rowlbl{position:sticky;left:0;background:var(--bg2);font-family:var(--mono);font-size:10px;color:var(--dim);text-transform:uppercase;letter-spacing:.08em;z-index:1}
+.ct thead .rowlbl{z-index:3}
+.ct .mname{font-family:var(--disp);font-weight:600;font-size:14px}
+.ct .mname.del{text-decoration:line-through;color:var(--mute);text-decoration-color:var(--s1)}
+.ct .mk{font-family:var(--mono);font-size:10px;color:var(--copper);display:block;margin-top:2px;font-weight:400}
+.ct .rmx{font-family:var(--mono);font-size:13px;color:var(--dim);cursor:pointer;background:none;border:none;margin-left:6px}
+.ct .rmx:hover{color:var(--s1)}
+.ct .win{color:var(--copper);font-weight:600}
+.ct .mono{font-family:var(--mono)}
+.ct .sc{font-family:var(--mono);font-weight:600;padding:2px 8px;border-radius:6px;color:#0d1014;display:inline-block}
+.ct .sc.est{background:transparent!important;border:1px dashed var(--line2);color:var(--ink)}
+.cmp-foot{padding:11px 16px;font-family:var(--mono);font-size:10.5px;color:var(--dim);border-top:1px solid var(--line)}
+
+footer{margin-top:30px;font-family:var(--mono);font-size:11px;color:var(--dim);line-height:1.7;border-top:1px solid var(--line);padding-top:16px}
+footer b{color:var(--mute);font-weight:500}
+
+@media(max-width:560px){
+  .card{padding:13px}
+  .score{min-width:54px}
+  .score .num{width:50px;height:36px;font-size:19px}
+  .name{font-size:15px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kick">llama.cpp &middot; GPU &middot; local inventory</div>
+  <h1>Model Rack<span class="slash"> / </span><span style="font-family:var(--mono);font-size:.42em;font-weight:500;color:var(--mute);letter-spacing:0">rated &amp; trimmed</span></h1>
+  <p class="sub">Scored for <b>smarts</b>, <b>footprint</b>, <b>decode speed</b>, and <b>tool-calling</b>. Score = <b>Artificial Analysis Intelligence Index</b> (higher = smarter); dashed = my estimate. <b>t/s</b> = est. decode on a <b>Ryzen AI MAX+ 395</b> (Q4). Tick boxes to <b>compare</b> models side by side.</p>
+  <div class="diffstat">
+    <span class="ok"><b>36</b> <span class="k">in library</span></span>
+    <span class="rm"><b>16</b> <span class="k">removed</span></span>
+    <span class="fr"><b>~333 GB</b> <span class="k">freed</span></span>
+  </div>
+  <div class="legend">
+    <span class="sw"><i style="background:var(--s5)"></i>&ge;45</span>
+    <span class="sw"><i style="background:var(--s4)"></i>35&ndash;44</span>
+    <span class="sw"><i style="background:var(--s3)"></i>25&ndash;34</span>
+    <span class="sw"><i style="background:var(--s2)"></i>15&ndash;24</span>
+    <span class="sw"><i style="background:var(--s1)"></i>&lt;15</span>
+    <span class="sw"><i style="border:1px dashed var(--line2);background:transparent"></i>estimate</span>
+  </div>
+</header>
+
+<div class="controls">
+  <input class="search" id="q" placeholder="search name, maker, capability&hellip;" autocomplete="off">
+  <div class="ctl-label">Show</div>
+  <div class="chips" id="views"></div>
+  <div class="ctl-label">Filter by capability</div>
+  <div class="chips" id="chips"></div>
+  <div class="ctl-label">Sort</div>
+  <div class="chips" id="sorts"></div>
+  <div class="count" id="count"></div>
+</div>
+
+<div class="list" id="list"></div>
+
+<footer>
+  <b>Notes.</b> Struck-through / dimmed rows are the <b>16 you deleted</b> — kept here so you can see the before/after and pull anything back. Score = Artificial Analysis Intelligence Index where available, else estimated (dashed). <b>t/s</b> = est. generation speed on a Ryzen AI MAX+ 395 / Radeon 8060S at Q4_K_M (memory-bandwidth-bound, tracks active params); real numbers move with quant, context length, and prompt-processing vs generation. <b>QAT</b> = quantization-aware-trained. <b>Uncensored / heretic / abliterated</b> = community fine-tunes with guardrails removed; same base ability.
+</footer>
+</div>
+
+<div class="cmpbar" id="cmpbar">
+  <span class="lbl"><b id="selN">0</b> selected</span>
+  <button class="btn primary" id="cmpBtn" disabled>Compare</button>
+  <button class="btn ghost" id="clrBtn">clear</button>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="cmp">
+    <div class="cmp-head"><h2>Compare</h2><button class="x" id="cmpClose">&times;</button></div>
+    <div class="cmp-scroll"><div id="cmpBody"></div></div>
+    <div class="cmp-foot">Highlighted = best among selected (highest score, smallest disk, fastest decode).</div>
+  </div>
+</div>
+
+<script>
+const M=[
+// name, maker, params, activeB, GB, intel, est?, tags[], tool, desc, tps, del?
+["Qwen3.6-27B","Alibaba","27.8B dense",27.8,16.28,46,0,["reasoning","tools"],"Native","Smartest dense model you can comfortably run — a 46 index in ~16 GB. The default when you want quality on one GPU.",9,0],
+["Qwen3.6-35B-A3B","Alibaba","36B / 3B act",3,20.55,43,0,["reasoning","tools","moe"],"Native","Efficiency sweet spot: sparse 36B, only 3B active — fast and cheap while staying genuinely smart.",60,0],
+["Qwen3.6-35B-A3B-Uncensored","community","36B / 3B act",3,20.55,43,1,["uncensored","tools","moe"],"Native","Decensored (HauhauCS) fine-tune of Qwen3.6 35B-A3B — guardrails stripped, same underlying ability.",60,0],
+["Qwen3.5-9B","Alibaba","9.65B dense",9.65,6.10,32,0,["reasoning","tools"],"Native","Excellent smarts-per-GB — runs almost anywhere, native tool-calling. A great default small model.",26,0],
+["MiMo-V2.5","Xiaomi","310B / 15B act",15,89.85,49,0,["reasoning","tools","moe","warnbig"],"Native","Flagship-class brains and the single smartest model here — but ~90 GB to load. Decodes OK (15B active); needs serious memory.",20,0],
+["gemma-4-31b-it-QAT","Google","30.7B dense",30.7,17.56,39,0,["vision","tools"],"Limited","Best open multimodal generalist in the Gemma line, QAT 4-bit — near-bf16 quality. Vision + text.",9,0],
+["gemma-4-31b-it-uncensored-heretic","community","30.7B dense",30.7,17.66,39,1,["vision","uncensored"],"Limited","Abliterated ('Heretic') Gemma 4 31B; refusal behavior removed, same multimodal base.",9,0],
+["gemma-4-26b-A4B-it-QAT","Google","25.2B / 3.8B act",3.8,14.56,31,0,["vision","moe"],"Limited","Sparse Gemma 4 (3.8B active), QAT 4-bit — efficient multimodal that decodes fast.",50,0],
+["gemma-4-12b-it-QAT","Google","12B dense",12,6.66,29,0,["vision","tools"],"Limited","Mid Gemma 4, QAT 4-bit. Capable multimodal generalist in a ~7 GB file.",18,0],
+["gpt-oss-120b","OpenAI","117B / 5.1B act",5.1,59.03,33,0,["reasoning","tools","moe","warnbig"],"Native","OpenAI's open 120B MoE — strong reasoning and native tools, only 5B active so it decodes fast. Heavy to load (59 GB).",40,0],
+["gpt-oss-20b","OpenAI","21B / 3.6B act",3.6,11.28,24,0,["reasoning","tools","moe"],"Native","OpenAI's open 20B MoE; fast, tool-capable, fits a modest GPU. A practical agent workhorse.",50,0],
+["GLM-4.7-Flash","Z.ai","31.2B / 3B act",3,16.89,30,0,["reasoning","tools","moe"],"Native","Fast GLM-4.7 MoE — agent-grade tool use at 3B active. Good for tool/agent loops on limited hardware.",58,0],
+["nemotron-3-nano-omni-30b-a3b","NVIDIA","31.6B / 3B act",3,24.31,21,0,["vision","audio","reasoning","moe"],"Good","Omni Nano: text + image + audio in, 3B active, reasoning-tuned. Your one model that takes audio input.",58,0],
+["Qwen3-Coder-30B-A3B-Instruct","Alibaba","30.5B / 3.3B act",3.3,17.35,30,1,["code","tools","moe"],"Native","The go-to local coding MoE — 3B active means fast, built for agentic/tool-driven code editing.",58,0],
+["Qwen3-30B-A3B-Instruct-2507","Alibaba","30.5B / 3.3B act",3.3,17.29,26,1,["reasoning","tools","moe"],"Native","Qwen3 30B-A3B (July '25 refresh) — fast general MoE with strong tools; the line that led to Qwen3.5/3.6.",58,0],
+["Qwen3-4B-Instruct-2507","Alibaba","4B dense",4,2.33,15,1,["tools","tiny"],"Good","Tiny Qwen3 4B (2507) — a capable little instruct model with tool support, fits anywhere.",48,0],
+["rnj-1-instruct","Essential AI","8.3B dense",8.3,4.76,22,1,["code","tools"],"Native","Essential AI's from-scratch 8.3B code/STEM/agentic model — excellent tool-calling (BFCL), 32K ctx, Apache-2.0.",27,0],
+["Phi-4-reasoning-plus","Microsoft","14B dense",14,8.43,22,1,["reasoning"],"Limited","Microsoft 14B reasoning+ — punches above its size on math/science, weaker on broad world knowledge.",17,0],
+["Olmo-3-32B-Think","Ai2","32B dense",32,18.14,24,1,["reasoning"],"Limited","Ai2's fully-open (data + code + weights) 32B reasoner — transparency-first; solid CoT.",8.5,0],
+["Seed-OSS-36B-Instruct","ByteDance","36.2B dense",36,20.27,25,0,["reasoning","tools","longctx"],"Good","ByteDance Seed 36B — 512K context and a configurable thinking budget. Your long-context all-rounder.",7.5,0],
+["DeepSeek-R1-0528-Qwen3-8B","DeepSeek","8B dense",8,4.68,24,1,["reasoning"],"Limited","R1 reasoning distilled into Qwen3-8B — punchy math/logic for an 8B; reasoning-first, not tool-first.",28,0],
+["Qwimi3.5-9B-Kimik2.6-Opus-Distill","community","9.65B dense",9.65,5.38,32,1,["reasoning","tools"],"Good","Qwen3.5-9B distilled on Kimi K2.6 / Opus reasoning traces, with multi-token prediction for faster decode.",28,0],
+["Qwen3-VL-8B-Instruct","Alibaba","8B dense",8,5.76,20,1,["vision","tools"],"Good","Qwen3-VL 8B — capable compact vision-language model with tool support; image+text on a small GPU.",28,0],
+["Qwen3-VL-4B-Instruct","Alibaba","4B dense",4,3.10,15,1,["vision","tools"],"Good","Tiny Qwen3 vision-language — image + text with tools, edge-friendly.",48,0],
+["GLM-4.6V-Flash","Z.ai","~9B (VL)",9,7.41,18,1,["vision","tools"],"Good","Zhipu's compact vision-language Flash model — quick image understanding on modest hardware.",26,0],
+["olmOCR-2-7B-1025","Ai2","7B (Qwen2.5-VL)",7,5.62,null,0,["vision","ocr"],"No","Document-OCR specialist (not a chat model) — converts PDFs/scans to clean Markdown. For extraction, not conversation.",30,0],
+["gemma-4-E4B-it","Google","~4B eff.",4,5.89,19,0,["vision","tiny"],"Limited","Gemma 4 edge (E4B) — efficient small multimodal for on-device use.",45,0],
+["Gemma-4-E4B-Uncensored","community","~4B eff.",4,5.89,19,1,["uncensored","tiny"],"Limited","Aggressively decensored (HauhauCS) Gemma 4 E4B fine-tune.",45,0],
+["gemma-4-E2B-it","Google","~2B eff.",2,4.11,15,0,["vision","tiny"],"Limited","Gemma 4 nano (E2B) — phone-class multimodal, smallest of the Gemma 4 line.",80,0],
+["Magistral-Small-2509","Mistral","24B dense",24,14.17,18,0,["reasoning","tools"],"Good","Mistral's small reasoning model — chain-of-thought on a 24B base, with decent tool use.",11,0],
+["Ministral-3-14B-Reasoning","Mistral","14B dense",14,8.49,16,1,["reasoning","tools"],"Good","Mistral 14B reasoning build — compact CoT and solid tool-calling.",17,0],
+["Ministral-3-3B-Instruct","Mistral","3B dense",3,2.78,11,0,["tools","tiny"],"Good","Mistral 3B — small, fast, surprisingly tool-capable for edge agents.",55,0],
+["Phi-4-mini-reasoning","Microsoft","3.8B dense",3.8,2.32,12,1,["reasoning","tiny"],"Limited","Microsoft's 3.8B math-reasoning mini — strong GSM8K/MATH for its size, narrow otherwise.",50,0],
+["granite-4.0-h-tiny","IBM","~7B hybrid",2,3.94,9,1,["tools","longctx","tiny"],"Good","IBM Granite 4.0 hybrid (Mamba+Transformer) tiny — enterprise RAG/tool tasks at very low RAM; SSM makes it quick.",70,0],
+["LFM2.5-1.2B-Instruct","Liquid AI","1.2B dense",1.2,1.16,8,1,["tiny"],"Limited","Liquid AI 1.2B — ultra-light, built for on-device/edge speed.",95,0],
+["LFM2 (group)","Liquid AI","edge family",1,0,8,1,["tiny"],"Limited","Collapsed group — Liquid AI's LFM2 edge models (hybrid-conv architecture, very fast on CPU/edge).",null,0],
+// ---- removed (del=1) ----
+["Qwen3.5-35B-A3B","Alibaba","36B / 3B act",3,20.56,37,0,["reasoning","tools","moe"],"Native","Removed: superseded by Qwen3.6-35B-A3B — same size & speed, +6 smarter.",60,1],
+["gemma-4-31b-it","Google","30.7B dense",30.7,18.52,39,0,["vision","tools"],"Limited","Removed: duplicate of the QAT build you kept (QAT holds quality better at 4-bit).",9,1],
+["gemma-4-26b-A4B-it","Google","25.2B / 3.8B act",3.8,16.76,31,0,["vision","moe"],"Limited","Removed: duplicate of the QAT build you kept.",50,1],
+["NVIDIA-Nemotron-3-Super-120B-A12B","NVIDIA","120.6B / 12.7B act",12.7,80.14,36,0,["reasoning","tools","moe","warnbig"],"Native","Removed: 80 GB for index 36 — Qwen3.6-27B is smarter in 16 GB.",24,1],
+["NVIDIA-Nemotron-3-Nano-30B-A3B","NVIDIA","31.6B / 3B act",3,22.83,24,0,["reasoning","tools","moe","longctx"],"Good","Removed: overlapped Qwen3.6-35B-A3B (smarter, same speed class).",60,1],
+["NVIDIA-Nemotron-3-Nano-4B","NVIDIA","~4B dense",4,2.64,15,0,["tools"],"Good","Removed: redundant tiny model.",48,1],
+["Qwen3-Coder-Next","Alibaba","79.7B / 3B act",3,45.16,28,0,["code","tools","moe"],"Native","Removed: 45 GB and duplicated Qwen3-Coder-30B-A3B, which is smaller and faster.",52,1],
+["Kimi-Dev-72B","Moonshot","72B dense",72,32.12,28,1,["code","tools"],"Good","Removed: 72B dense coder, slow (~4.5 t/s); coding covered by the Qwen3 coders.",4.5,1],
+["Devstral-Small-2-24B-Instruct","Mistral","24B dense",24,14.17,19,1,["code","tools"],"Native","Removed: redundant coder.",11,1],
+["gemma-3-27b-it-qat","Google","27B dense",27,15.30,24,1,["vision"],"Limited","Removed: previous-gen Gemma, beaten by your Gemma 4 models.",9,1],
+["gemma-3-12b-it","Google","12B dense",12,7.59,18,1,["vision"],"Limited","Removed: superseded by Gemma 4 12B.",18,1],
+["gemma-3-4b-it","Google","4B dense",4,3.11,12,1,["vision"],"Limited","Removed: superseded by the Gemma 4 E-series / 4B.",48,1],
+["gemma-3n-E4B-it-text","Google","~4B eff.",4,3.95,11,1,["tiny"],"Limited","Removed: superseded by Gemma 4 E4B.",45,1],
+["Llama-3.3-70B-Instruct","Meta","70B dense",70,39.60,14,0,["tools"],"Native","Removed: 2024-era 70B, index 14 and slow (~4.5 t/s) — dominated on every axis.",4.5,1],
+["Mistral-Nemo-Instruct-2407","Mistral","12B dense",12,6.96,9,1,["longctx"],"Limited","Removed: 2024 model, entry-level by today's bar.",18,1],
+["Mistral-7B-Instruct-v0.3","Mistral","7B dense",7,4.07,7,1,["tiny"],"Limited","Removed: the classic 2024 Mistral 7B — superseded by Ministral 3.",30,1]
+];
+
+const VIEWS=[["all","all"],["kept","in library"],["removed","removed"]];
+const CATS=[["all","all"],["reasoning","reasoning"],["code","code"],["vision","vision"],["tools","tools"],["moe","MoE"],["tiny","tiny / edge"],["uncensored","uncensored"]];
+const SORTS=[["i","smartest"],["sp","fastest"],["gs","smallest"],["gl","largest"],["n","A–Z"]];
+const TAGLBL={reasoning:"reasoning",code:"code",vision:"vision",audio:"audio",ocr:"OCR",tools:"tools",moe:"MoE",uncensored:"uncensored",tiny:"edge",longctx:"long-ctx",warnbig:"⚠ big load"};
+
+function scoreColor(i){
+  if(i===null) return null;
+  if(i>=45)return'var(--s5)'; if(i>=35)return'var(--s4)';
+  if(i>=25)return'var(--s3)'; if(i>=15)return'var(--s2)'; return'var(--s1)';
+}
+function speedBars(tps){
+  const f = tps===null?0 : tps>=40?3 : tps>=15?2 : 1;
+  let h='<span class="spd" title="estimated decode speed">';
+  for(let k=0;k<3;k++)h+='<s class="'+(k<f?'f':'')+'"></s>';
+  return h+'</span>';
+}
+function toolClass(t){return t==='Native'?'tool':t==='Good'?'toolg':''}
+
+let state={q:'',view:'all',cat:'all',sort:'i'};
+const selected=new Set();
+
+function buildChips(host,arr,key,cls,dflt){
+  const el=document.getElementById(host);
+  arr.forEach(([id,lbl])=>{
+    const b=document.createElement('button');
+    b.className='chip '+cls+(id===dflt?' on':'');
+    let extra='';
+    if(host==='sorts') extra=(id==='gs'?' <span class="ar">▴</span>':id==='n'?'':' <span class="ar">▾</span>');
+    b.innerHTML=lbl+extra; b.dataset.id=id;
+    b.onclick=()=>{state[key]=id;[...el.children].forEach(c=>c.classList.toggle('on',c.dataset.id===id));renderList();};
+    el.appendChild(b);
+  });
+}
+buildChips('views',VIEWS,'view','viewb','all');
+buildChips('chips',CATS,'cat','','all');
+buildChips('sorts',SORTS,'sort','sortb','i');
+document.getElementById('q').oninput=e=>{state.q=e.target.value.toLowerCase();renderList();};
+
+function matches(m){
+  if(state.view==='kept' && m[11]) return false;
+  if(state.view==='removed' && !m[11]) return false;
+  if(state.cat!=='all'){
+    if(state.cat==='tools'){ if(!(m[8]==='Native'||m[8]==='Good'))return false; }
+    else if(!m[7].includes(state.cat)) return false;
+  }
+  if(state.q){
+    const hay=(m[0]+' '+m[1]+' '+m[2]+' '+m[7].join(' ')+' '+m[9]+' '+m[8]).toLowerCase();
+    if(!hay.includes(state.q)) return false;
+  }
+  return true;
+}
+function sortFn(a,b){
+  const ia=a[5]===null?-1:a[5], ib=b[5]===null?-1:b[5];
+  const ta=a[10]===null?-1:a[10], tb=b[10]===null?-1:b[10];
+  switch(state.sort){
+    case'i': return ib-ia;
+    case'gs': return (a[4]||999)-(b[4]||999);
+    case'gl': return (b[4]||0)-(a[4]||0);
+    case'sp': return tb-ta;
+    case'n': return a[0].toLowerCase().localeCompare(b[0].toLowerCase());
+  }
+}
+
+function toggleSel(idx){
+  if(selected.has(idx)) selected.delete(idx); else selected.add(idx);
+  renderList(); updateBar();
+}
+function updateBar(){
+  document.getElementById('selN').textContent=selected.size;
+  document.getElementById('cmpBtn').disabled=selected.size<2;
+  document.getElementById('cmpbar').classList.toggle('show',selected.size>0);
+}
+
+function renderList(){
+  const list=document.getElementById('list'); list.innerHTML='';
+  const rows=M.map((m,i)=>[m,i]).filter(([m])=>matches(m)).sort((A,B)=>sortFn(A[0],B[0]));
+  const kept=rows.filter(([m])=>!m[11]).length, rem=rows.length-kept;
+  document.getElementById('count').textContent=rows.length+' shown ('+kept+' kept · '+rem+' removed) · sorted by '+(SORTS.find(s=>s[0]===state.sort)[1]);
+  rows.forEach(([m,idx])=>{
+    const [name,maker,params,act,gb,intel,est,tags,tool,desc,tps,del]=m;
+    const col=scoreColor(intel);
+    const numCls=intel===null?'na':(est?'est':'');
+    const numStyle=intel===null||est?'':'background:'+col;
+    const numTxt=intel===null?'OCR':intel;
+    const tcol=tool==='Native'?'var(--s5)':tool==='Good'?'var(--s4)':tool==='No'?'var(--dim)':'var(--mute)';
+    const c=document.createElement('div'); c.className='card'+(del?' del':'')+(selected.has(idx)?' sel':'');
+    c.innerHTML=
+     '<div class="c-top"><span class="cb '+(selected.has(idx)?'on':'')+'" data-i="'+idx+'"></span>'+
+        '<span class="name">'+name.replace(' (group)','')+'</span><span class="maker">'+maker+'</span>'+
+        (del?'<span class="delbadge">removed</span>':'')+'</div>'+
+     '<div class="c-meta">'+
+        '<span><span class="k">params</span> <b>'+params+'</b></span>'+
+        (gb>0?'<span><span class="k">disk</span> <b>≈'+gb.toFixed(2)+' GB</b></span>':'')+
+        '<span><span class="k">speed</span> '+speedBars(tps)+' <b>'+(tps!==null?'~'+tps+' t/s':'—')+'</b></span>'+
+        '<span><span class="k">tools</span> <b style="color:'+tcol+'">'+tool+'</b></span>'+
+     '</div>'+
+     '<div class="tags">'+tags.map(t=>'<span class="tag '+(t==='warnbig'?'warn':'')+'">'+(TAGLBL[t]||t)+'</span>').join('')
+        +'<span class="tag '+toolClass(tool)+'">'+(tool==='Native'?'★ tool-native':tool==='Good'?'tool-ok':tool==='No'?'no tools':'tools: basic')+'</span></div>'+
+     '<div class="desc">'+desc+'</div>'+
+     '<div class="score"><span class="num '+numCls+'" style="'+numStyle+'">'+numTxt+'</span><span class="lbl">'+(intel===null?'task':est?'~ index':'AA index')+'</span></div>';
+    list.appendChild(c);
+  });
+  list.querySelectorAll('.cb').forEach(cb=>cb.onclick=()=>toggleSel(+cb.dataset.i));
+}
+
+/* ---- compare ---- */
+function renderCompare(){
+  const sel=[...selected].map(i=>M[i]);
+  if(!sel.length){closeCmp();return;}
+  const maxI=Math.max(...sel.map(m=>m[5]===null?-1:m[5]));
+  const maxT=Math.max(...sel.map(m=>m[10]===null?-1:m[10]));
+  const minG=Math.min(...sel.map(m=>m[4]||Infinity));
+  const idxs=[...selected];
+  let h='<table class="ct"><thead><tr><th class="rowlbl"></th>';
+  idxs.forEach(i=>{const m=M[i];
+    h+='<th><span class="mname'+(m[11]?' del':'')+'">'+m[0].replace(' (group)','')+'</span>'+
+       '<button class="rmx" data-r="'+i+'">remove</button><span class="mk">'+m[1]+(m[11]?' · removed':'')+'</span></th>';
+  });
+  h+='</tr></thead><tbody>';
+  // score
+  h+='<tr><td class="rowlbl">Intelligence</td>';
+  idxs.forEach(i=>{const m=M[i];const c=scoreColor(m[5]);
+    const cell=m[5]===null?'<span class="sc est">OCR</span>':'<span class="sc'+(m[6]?' est':'')+'" style="'+(m[6]?'':'background:'+c)+'">'+m[5]+'</span>'+(m[6]?' <span style="color:var(--dim);font-size:11px">est</span>':'');
+    const win=m[5]!==null&&m[5]===maxI?' class="win"':'';
+    h+='<td'+win+'>'+cell+'</td>';
+  });
+  h+='</tr>';
+  const row=(lbl,fn,winfn)=>{let r='<tr><td class="rowlbl">'+lbl+'</td>';idxs.forEach(i=>{const m=M[i];const w=winfn&&winfn(m)?' class="win mono"':' class="mono"';r+='<td'+w+'>'+fn(m)+'</td>';});return r+'</tr>';};
+  h+=row('Params',m=>m[2]);
+  h+=row('Disk',m=>m[4]>0?'≈'+m[4].toFixed(2)+' GB':'—',m=>m[4]>0&&m[4]===minG);
+  h+=row('Decode',m=>m[10]!==null?'~'+m[10]+' t/s':'—',m=>m[10]!==null&&m[10]===maxT);
+  h+=row('Tools',m=>m[8]);
+  h+=row('Capabilities',m=>m[7].map(t=>TAGLBL[t]||t).join(', '));
+  h+=row('Status',m=>m[11]?'removed':'in library');
+  // desc
+  h+='<tr><td class="rowlbl">Notes</td>';
+  idxs.forEach(i=>{h+='<td class="desc-c">'+M[i][9]+'</td>';});
+  h+='</tr></tbody></table>';
+  document.getElementById('cmpBody').innerHTML=h;
+  document.getElementById('cmpBody').querySelectorAll('.rmx').forEach(b=>b.onclick=()=>{selected.delete(+b.dataset.r);updateBar();renderList();selected.size?renderCompare():closeCmp();});
+}
+function openCmp(){if(selected.size<2)return;renderCompare();document.getElementById('overlay').classList.add('show');}
+function closeCmp(){document.getElementById('overlay').classList.remove('show');}
+document.getElementById('cmpBtn').onclick=openCmp;
+document.getElementById('cmpClose').onclick=closeCmp;
+document.getElementById('overlay').onclick=e=>{if(e.target.id==='overlay')closeCmp();};
+document.getElementById('clrBtn').onclick=()=>{selected.clear();updateBar();renderList();};
+
+renderList(); updateBar();
+</script>
+</body>
+</html>
