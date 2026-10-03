@@ -1,0 +1,509 @@
+<title>Strix Halo Model Bench</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+:root {
+  color-scheme: light;
+  --bg: #f3f5f3;
+  --surface: #ffffff;
+  --ink: #18211e;
+  --muted: #5b6863;
+  --line: #d6dcd9;
+  --line-soft: #e7ebe9;
+  --accent: #0f6a6f;
+  --accent-soft: #dcecec;
+  --good: #0f7a5a;
+  --bad: #b23a48;
+  --warn: #9a6a00;
+  --heat-s: 52%;
+  --heat-l: 86%;
+  --dot-stroke: #ffffff;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --cond: "IBM Plex Sans Condensed", "Arial Narrow", "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #111715; --surface: #18201d; --ink: #e3ebe7; --muted: #93a39c; --line: #2c3833; --line-soft: #222c28;
+    --accent: #5cc2c4; --accent-soft: #1d3434; --good: #4fcf9f; --bad: #f07f8b; --warn: #e0b04a;
+    --heat-s: 38%; --heat-l: 27%; --dot-stroke: #111715;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111715; --surface: #18201d; --ink: #e3ebe7; --muted: #93a39c; --line: #2c3833; --line-soft: #222c28;
+  --accent: #5cc2c4; --accent-soft: #1d3434; --good: #4fcf9f; --bad: #f07f8b; --warn: #e0b04a;
+  --heat-s: 38%; --heat-l: 27%; --dot-stroke: #111715;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.55 var(--sans); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-inline: 20px; padding-block: 28px 64px; }
+h1, h2, h3 { font-family: var(--cond); text-wrap: balance; margin: 0; letter-spacing: -0.005em; }
+h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.05; font-weight: 700; }
+h2 { font-size: 24px; font-weight: 600; }
+h3 { font-size: 17px; font-weight: 600; }
+p { margin: 0; max-width: 68ch; }
+a { color: var(--accent); }
+.eyebrow { font: 500 12px/1.4 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.mono, td.n { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+header.top { display: grid; gap: 14px; padding-block: 8px 24px; border-bottom: 1px solid var(--line); }
+.lede { color: var(--muted); font-size: 16px; }
+.stats { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 6px; }
+.stat { display: grid; }
+.stat b { font: 500 22px/1.2 var(--mono); font-variant-numeric: tabular-nums; }
+.stat span { font-size: 13px; color: var(--muted); }
+
+nav.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  border-bottom: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; padding-block: 10px; }
+nav.bar a { font: 500 13px/1 var(--cond); text-decoration: none; color: var(--muted); padding: 6px 2px; letter-spacing: 0.02em; }
+nav.bar a:hover, nav.bar a:focus-visible { color: var(--accent); }
+nav.bar .filter { margin-left: auto; display: flex; align-items: center; gap: 8px; }
+nav.bar input { font: 14px var(--sans); color: var(--ink); background: var(--surface); border: 1px solid var(--line);
+  border-radius: 6px; padding: 6px 10px; width: 220px; max-width: 60vw; }
+nav.bar input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+section { display: grid; gap: 14px; padding-block: 36px 8px; scroll-margin-top: 56px; }
+.sec-head { display: grid; gap: 6px; }
+.note { color: var(--muted); font-size: 14px; }
+
+.picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+.pick { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 4px; align-content: start; }
+.pick .eyebrow { color: var(--accent); }
+.pick strong { font: 600 18px/1.25 var(--cond); }
+.pick p { font-size: 14px; color: var(--muted); }
+.findings { display: grid; gap: 10px; padding-left: 20px; margin: 4px 0 0; max-width: 80ch; }
+.findings li::marker { color: var(--accent); }
+
+.chart-box { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px; overflow-x: auto; }
+.chart-box svg { display: block; width: 100%; min-width: 620px; height: auto; }
+.chart-box text { font-family: var(--mono); fill: var(--muted); font-size: 11px; }
+.chart-box .lbl { fill: var(--ink); font-family: var(--cond); font-size: 12px; font-weight: 500; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--muted); }
+
+.tbl { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; max-height: 78vh; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 13px; }
+th, td { padding: 6px 9px; border-bottom: 1px solid var(--line-soft); text-align: right; white-space: nowrap; }
+th { position: sticky; top: 0; z-index: 2; background: var(--surface); font: 600 12px/1.25 var(--cond); color: var(--muted);
+  letter-spacing: 0.02em; vertical-align: bottom; border-bottom: 1px solid var(--line); white-space: normal; min-width: 52px; }
+th button { all: unset; cursor: pointer; display: block; width: 100%; }
+th button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+th[aria-sort] { color: var(--accent); }
+th[aria-sort="descending"] button::after { content: " ↓"; }
+th[aria-sort="ascending"] button::after { content: " ↑"; }
+th.key { color: var(--ink); }
+td:nth-child(2), th:nth-child(2) { position: sticky; left: 0; text-align: left; background: var(--surface); z-index: 1;
+  box-shadow: 1px 0 0 var(--line-soft); }
+th:nth-child(2) { z-index: 3; }
+td.rank, th:first-child { text-align: left; }
+td.model { font-weight: 500; max-width: 330px; white-space: normal; overflow-wrap: anywhere; min-width: 190px; }
+td.rank { color: var(--muted); font: 12px var(--mono); width: 1%; }
+td.heat { background: hsl(var(--h) var(--heat-s) var(--heat-l)); }
+td.key { font-weight: 600; }
+td.pos { color: var(--good); } td.neg { color: var(--bad); }
+td.dim { color: var(--muted); }
+tr:hover td { background-image: linear-gradient(rgba(127,127,127,.08), rgba(127,127,127,.08)); }
+.pill { display: inline-block; font: 500 10.5px/1 var(--mono); padding: 3px 5px; border-radius: 4px; margin-left: 6px;
+  vertical-align: 1px; border: 1px solid currentColor; }
+.pill.unc { color: var(--warn); }
+.pill.dup { color: var(--muted); }
+.empty { padding: 14px; color: var(--muted); }
+
+.cols2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 12px 32px; }
+.method p, .method li { font-size: 14px; }
+.method ul { padding-left: 20px; margin: 0; display: grid; gap: 6px; }
+footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+@media (max-width: 640px) {
+  nav.bar .filter { margin-left: 0; width: 100%; }
+  nav.bar input { width: 100%; max-width: none; }
+  td.model { min-width: 150px; }
+}
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="eyebrow">Local LLM benchmark · Lemonade 2026.40 · llama.cpp Vulkan · AMD Strix Halo · October 2026</div>
+    <h1>Strix Halo Model Bench</h1>
+    <p class="lede">Every chat model on one local Lemonade server, run on the same 70 general questions and a 21-question hard set of practical coding, logic and fixed-income risk calculations. Each answer was graded 1–100 against a written rubric; code answers were also executed against test cases.</p>
+    <div class="stats">
+      <div class="stat"><b>__N_MODELS__</b><span>models tested</span></div>
+      <div class="stat"><b>__N_FAILED__</b><span>failed to load</span></div>
+      <div class="stat"><b>__N_GRADED__</b><span>graded answers</span></div>
+      <div class="stat"><b>__N_HARD__</b><span>models on the hard set</span></div>
+      <div class="stat"><b>91</b><span>distinct questions</span></div>
+    </div>
+  </header>
+
+  <nav class="bar" aria-label="Sections">
+    <a href="#findings">Findings</a><a href="#discuss">For discussion</a><a href="#map">Speed vs quality</a><a href="#overall">Overall</a><a href="#practical">Coding &amp; logic</a>
+    <a href="#efficiency">Efficiency</a><a href="#hard">Hard set</a><a href="#rerun">Re-runs</a><a href="#uncensored">Uncensored</a>
+    <a href="#budget">Over budget</a><a href="#method">Method</a>
+    <label class="filter"><span class="eyebrow">Filter</span><input id="filter" type="search" placeholder="Model name, e.g. qwen" autocomplete="off"></label>
+  </nav>
+
+  <section id="findings">
+    <div class="sec-head"><span class="eyebrow">Summary</span><h2>What to run</h2></div>
+    <div class="picks">
+      <div class="pick"><span class="eyebrow">Coding</span><strong>Qwen3-Coder-Next</strong><p>Hard coding + logic 99.7, all 21 hard answers finished within budget. Qwen3-Coder-30B is the fast option at 97.5.</p></div>
+      <div class="pick"><span class="eyebrow">Fixed income</span><strong>gemma-4-31B</strong><p>Best risk calculations (97.5): price, duration, DV01, convexity, loan EL and WAL. gemma-4-26B-A4B scores 96.2 and is faster.</p></div>
+      <div class="pick"><span class="eyebrow">General purpose</span><strong>gpt-oss-120b</strong><p>Intelligence 97.9 on the main set and 99.0 on hard coding + logic. Only slightly behind gemma-4-31B (98.1) overall.</p></div>
+      <div class="pick"><span class="eyebrow">Small and fast</span><strong>gemma-4-E4B</strong><p>5.9 GB, about 51 tok/s, intelligence 95.6. The highest combined speed and quality score of all models.</p></div>
+    </div>
+    <ul class="findings">
+      <li><b>Greedy decoding causes loops.</b> At temperature 0, most answers that ran over budget were verbatim repetition. 136 hard answers were re-run with each family's recommended sampling and a 32k budget: 93 finished, and several models gained 20–36 points.</li>
+      <li><b>Qwen3.8-27B needs a larger budget.</b> It over-deliberates on open questions. With 32k tokens its main-set intelligence rises from 87 to 96–98, ahead of Qwen3.6-27B (95.5).</li>
+      <li><b>Uncensored variants keep their coding and logic.</b> Losses come from made-up facts and more answers running out of budget. Qwen3.5-9B lost the most (−10); gemma-4-31B heretic and Ornith-35B abliterated lost nothing.</li>
+      <li><b>Running the code found real bugs</b> that read fine as text: deadlocking blocking queues, a parser that never advances past numbers, unary-minus handling and a Dijkstra that reuses a cleared variable.</li>
+    </ul>
+  </section>
+
+  <section id="discuss">
+    <div class="sec-head"><span class="eyebrow">For the team meeting</span><h2>Proposed decisions and open questions</h2></div>
+    <div class="cols2">
+      <div>
+        <h3>Proposed decisions</h3>
+        <ol class="findings">
+          <li><b>Coding default:</b> Qwen3-Coder-Next. Use Qwen3-Coder-30B when latency matters more than the last few points.</li>
+          <li><b>Finance and fixed-income work:</b> gemma-4-31B. Use gemma-4-26B-A4B as the faster alternative. Qwen3-Coder-30B is weak here (73).</li>
+          <li><b>Serving settings:</b> stop using temperature 0 for thinking models. Ship each family's recommended sampling preset, at least 16k output tokens and 32k context for Qwen3.x, Ornith and Nex.</li>
+          <li><b>Roster cleanup:</b> remove the 13 models that fail to load. Deprioritise Qwimi-9B and MiMo-Distill-9B, which stay weak even with 32k and sampling.</li>
+          <li><b>Uncensored builds:</b> use them only where the use case needs them. Prefer gemma-4-31B heretic or Ornith-35B abliterated, which matched their base models.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Open questions</h3>
+        <ul class="findings">
+          <li>Should we re-run the full hard set with recommended sampling? Only the over-budget answers were re-run, so the 32k numbers mix two settings.</li>
+          <li>One sample per question gives roughly ±5 points of noise on subjective items. Is it worth 3–5 samples on the shortlist to measure variance?</li>
+          <li>One LLM did all the grading. Should someone hand-check a sample, especially the fixed-income and planning answers?</li>
+          <li>Not covered: long-context retrieval, tool calling, structured JSON output and multi-turn chat. Which of these matters for our workloads?</li>
+          <li>The speed numbers are for one user on one machine. Do we need concurrency and throughput tests before choosing a serving model?</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="map">
+    <div class="sec-head"><span class="eyebrow">Main set</span><h2>Speed vs quality</h2>
+      <p class="note">Each dot is one model: decode speed on a log scale against main-set intelligence. Dot area follows file size. Hover a dot for details.</p></div>
+    <div class="chart-box"><svg id="scatter" viewBox="0 0 960 560" role="img" aria-label="Scatter plot of decode speed against intelligence"></svg></div>
+    <div class="legend"><span>● filled: base model</span><span>○ ring: uncensored / abliterated variant</span><span>colour: summary score</span></div>
+  </section>
+
+  <section id="overall">
+    <div class="sec-head"><span class="eyebrow">Main set · 70 questions · 8k output cap</span><h2>Overall ranking</h2>
+      <p class="note">Summary = 0.7 × Intelligence + 0.3 × Perf index. Perf index combines decode tok/s (50%), time to first token (25%) and cold load time (25%) on fixed log scales. Click a column to sort.</p></div>
+    <div class="tbl" id="t-overall"></div>
+  </section>
+
+  <section id="practical">
+    <div class="sec-head"><span class="eyebrow">Main set · programming + logic</span><h2>Coding &amp; logic ranking</h2>
+      <p class="note">Practical = 0.7 × Code+Logic + 0.3 × Perf index. Ignores general knowledge and business writing.</p></div>
+    <div class="tbl" id="t-practical"></div>
+  </section>
+
+  <section id="efficiency">
+    <div class="sec-head"><span class="eyebrow">Main set · real time and answer length</span><h2>Efficiency ranking</h2>
+      <p class="note">Efficiency = 0.6 × Intelligence + 0.25 × time score (median seconds per answer, log 5 s → 300 s) + 0.15 × size score (median output tokens, log 150 → 6000). Useful answers per hour = sum of score/100 over total answer time.</p></div>
+    <div class="tbl" id="t-eff"></div>
+  </section>
+
+  <section id="hard">
+    <div class="sec-head"><span class="eyebrow">Hard set · 21 questions · 32k context · 16k output cap</span><h2>Hard set: coding, logic, fixed income</h2>
+      <p class="note">8 coding tasks (bug fixing, SQL window functions, a thread-safe queue, an expression parser, asyncio, pytest, Dijkstra, a 5 GB CSV), 5 logic puzzles and 8 fixed-income risk calculations from projected cash flows. The 32k columns replace answers that ran over budget with their re-run grades.</p></div>
+    <div class="tbl" id="t-hard"></div>
+  </section>
+
+  <section id="rerun">
+    <div class="sec-head"><span class="eyebrow">Recommended sampling · 32k output budget</span><h2>Re-runs</h2>
+      <p class="note">Only answers that hit the output cap were re-run, so these scores mix greedy and sampled answers. They show what a model does with enough room, not a clean second benchmark.</p></div>
+    <div class="tbl" id="t-rerun"></div>
+    <h3>Qwen3.8-27B main-set cut-offs at 32k</h3>
+    <div class="tbl" id="t-q38"></div>
+  </section>
+
+  <section id="uncensored">
+    <div class="sec-head"><span class="eyebrow">Base vs uncensored / abliterated</span><h2>Uncensored variants</h2>
+      <p class="note">Δ = variant minus base, in score points. Changed answers = questions where the score differs by 30 points or more. Hard 32k columns use the re-run scores.</p></div>
+    <div class="tbl" id="t-unc"></div>
+  </section>
+
+  <section id="budget">
+    <div class="sec-head"><span class="eyebrow">Answers that hit the output cap</span><h2>Over budget: loop, cycling or real limit</h2>
+      <p class="note"><b>Loop</b>: verbatim repetition. <b>Cycling</b>: keeps re-checking or announcing the answer without progress. <b>Budget</b>: still making new progress when cut off, so more tokens would help. Classified from the last 12k characters of each answer.</p></div>
+    <div class="tbl" id="t-budget"></div>
+  </section>
+
+  <section id="method" class="method">
+    <div class="sec-head"><span class="eyebrow">How it was measured</span><h2>Method and caveats</h2></div>
+    <div class="cols2">
+      <div>
+        <h3>Runs</h3>
+        <ul>
+          <li>One model loaded at a time; questions sent sequentially over the streaming chat API.</li>
+          <li>Main set: 70 questions in 7 areas (finance, programming, math, logic, marketing, planning, general knowledge), 8,192 output tokens, temperature 0.</li>
+          <li>Hard set: 21 questions, context 32,768 and 16,384 output tokens, temperature 0, on the strongest models and every base/uncensored pair.</li>
+          <li>Re-runs: context 49,152, 32,768 output tokens, each family's recommended sampling (for example Qwen 0.6 / top-p 0.95 / top-k 20, gpt-oss 1.0 / 1.0, gemma 1.0 / 0.95 / 64).</li>
+          <li>Speed: decode tok/s and prompt time from server timings, TTFT measured at the client. Load time is the cold load; repeated loads are faster because of file caching.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Grading</h3>
+        <ul>
+          <li>Every answer graded 1–100 by Claude against a written rubric with anchors at 100 / 70 / 40 / 10. Expected numeric answers were verified in Python first.</li>
+          <li>Coding answers for the queue, parser and Dijkstra tasks were executed against test cases; the queue stress test ran three times to catch races.</li>
+          <li>An answer cut off with no final text scores 5; one cut off mid-answer scores 10. Any answer that hit the cap is capped at 20.</li>
+          <li>Thinking models are charged for their reasoning tokens in time and size, because that is the time you wait.</li>
+          <li id="failed-list"></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>Generated from the benchmark result files by build_site.py. Scores are a snapshot of one run per question; subjective items carry roughly ±5 points of grading noise.</footer>
+</div>
+
+<script id="bench-data" type="application/json">/*__DATA__*/null</script>
+<script>
+(function () {
+  "use strict";
+  var D = JSON.parse(document.getElementById("bench-data").textContent);
+  var UNC = /uncensored|abliterat|heretic/i;
+  var tables = [];
+
+  function heatHue(v) { var t = Math.max(0, Math.min(1, (v - 40) / 60)); return Math.round(8 + t * 160); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function fmt(v, d) {
+    if (v === null || v === undefined || v === "") return "–";
+    if (typeof v !== "number") return esc(v);
+    return v.toFixed(d);
+  }
+  function modelCell(m) {
+    var tag = UNC.test(m) ? '<span class="pill unc">uncensored</span>' : "";
+    if (/^builtin\./.test(m)) tag += '<span class="pill dup">builtin</span>';
+    return esc(m) + tag;
+  }
+
+  // cols: {k, label, t: score|n0|n1|n2|delta|text|model, key:bool, title}
+  function Table(id, rows, cols, sortKey, asc) {
+    this.el = document.getElementById(id); this.rows = rows; this.cols = cols;
+    this.sortKey = sortKey; this.asc = !!asc; this.render(); tables.push(this);
+  }
+  Table.prototype.render = function () {
+    var self = this, q = (document.getElementById("filter").value || "").trim().toLowerCase();
+    var rows = this.rows.filter(function (r) { return !q || JSON.stringify([r.model, r.base, r.variant]).toLowerCase().indexOf(q) >= 0; });
+    var k = this.sortKey, dir = this.asc ? 1 : -1;
+    rows.sort(function (a, b) {
+      var x = a[k], y = b[k];
+      if (x === null || x === undefined) return 1;
+      if (y === null || y === undefined) return -1;
+      if (typeof x === "string") return dir * x.localeCompare(y);
+      return dir * (x - y);
+    });
+    if (!rows.length) { this.el.innerHTML = '<div class="empty">No models match this filter.</div>'; return; }
+    var h = '<table><thead><tr><th>#</th>';
+    this.cols.forEach(function (c, i) {
+      var s = c.k === k ? ' aria-sort="' + (self.asc ? "ascending" : "descending") + '"' : "";
+      h += '<th class="' + (c.key ? "key" : "") + '"' + s + (c.title ? ' title="' + esc(c.title) + '"' : "") +
+        '><button type="button" data-i="' + i + '">' + c.label + "</button></th>";
+    });
+    h += "</tr></thead><tbody>";
+    rows.forEach(function (r, i) {
+      h += '<tr><td class="rank">' + (i + 1) + "</td>";
+      self.cols.forEach(function (c) {
+        var v = r[c.k], cls = [], style = "";
+        if (c.t === "model" || c.t === "text") { h += '<td class="model">' + (c.t === "model" ? modelCell(v) : esc(v || "–")) + "</td>"; return; }
+        cls.push("n");
+        if (c.key) cls.push("key");
+        var txt;
+        if (c.t === "score") { txt = fmt(v, 1); if (typeof v === "number") { cls.push("heat"); style = ' style="--h:' + heatHue(v) + '"'; } }
+        else if (c.t === "delta") { txt = typeof v === "number" ? (v > 0 ? "+" : "") + v.toFixed(c.d || 0) : "–"; if (v >= 3) cls.push("pos"); else if (v <= -3) cls.push("neg"); else cls.push("dim"); }
+        else if (c.t === "count") { txt = v ? String(v) : "–"; if (!v) cls.push("dim"); }
+        else txt = fmt(v, c.t === "n0" ? 0 : c.t === "n2" ? 2 : 1);
+        h += '<td class="' + cls.join(" ") + '"' + style + ">" + txt + "</td>";
+      });
+      h += "</tr>";
+    });
+    this.el.innerHTML = h + "</tbody></table>";
+    this.el.querySelectorAll("th button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var c = self.cols[+b.getAttribute("data-i")];
+        if (c.t === "model" || c.t === "text") return;
+        if (self.sortKey === c.k) self.asc = !self.asc; else { self.sortKey = c.k; self.asc = !!c.asc; }
+        self.render();
+      });
+    });
+  };
+
+  var ok = D.main.filter(function (r) { return r.intelligence !== null; });
+  var failed = D.main.filter(function (r) { return r.intelligence === null; });
+
+  new Table("t-overall", ok, [
+    { k: "model", label: "Model", t: "model" },
+    { k: "summary", label: "Summary", t: "score", key: true },
+    { k: "intelligence", label: "Intel&shy;ligence", t: "score", key: true },
+    { k: "perf_index", label: "Perf index", t: "n1" },
+    { k: "finance", label: "Finance", t: "score" }, { k: "programming", label: "Program&shy;ming", t: "score" },
+    { k: "math", label: "Math", t: "score" }, { k: "logic", label: "Logic", t: "score" },
+    { k: "marketing", label: "Market&shy;ing", t: "score" }, { k: "planning", label: "Plan&shy;ning", t: "score" },
+    { k: "knowledge", label: "Know&shy;ledge", t: "score" },
+    { k: "size_gb", label: "Size GB", t: "n1", asc: true }, { k: "load_s", label: "Load s", t: "n1", asc: true },
+    { k: "ttft_s", label: "TTFT s", t: "n2", asc: true, title: "Median time to first token (incl. reasoning)" },
+    { k: "tps", label: "tok/s", t: "n1" },
+    { k: "truncated_pct", label: "Over cap %", t: "n0", asc: true, title: "Share of answers that hit the 8k output cap" }
+  ], "summary");
+
+  new Table("t-practical", ok, [
+    { k: "model", label: "Model", t: "model" },
+    { k: "practical", label: "Practical", t: "score", key: true },
+    { k: "code_logic", label: "Code+Logic", t: "score", key: true },
+    { k: "programming", label: "Program&shy;ming", t: "score" }, { k: "logic", label: "Logic", t: "score" },
+    { k: "math", label: "Math", t: "score" },
+    { k: "perf_index", label: "Perf index", t: "n1" }, { k: "tps", label: "tok/s", t: "n1" }, { k: "size_gb", label: "Size GB", t: "n1", asc: true }
+  ], "practical");
+
+  new Table("t-eff", ok, [
+    { k: "model", label: "Model", t: "model" },
+    { k: "efficiency", label: "Effi&shy;ciency", t: "score", key: true },
+    { k: "intelligence", label: "Intel&shy;ligence", t: "score" },
+    { k: "resp_s", label: "Median s / answer", t: "n1", asc: true },
+    { k: "med_tokens", label: "Median tokens", t: "n0", asc: true },
+    { k: "useful_per_hour", label: "Useful answers / hour", t: "n1" },
+    { k: "pts_per_1k_tokens", label: "Points / 1k tokens", t: "n1" },
+    { k: "tps", label: "tok/s", t: "n1" }
+  ], "efficiency");
+
+  new Table("t-hard", D.hard, [
+    { k: "model", label: "Model", t: "model" },
+    { k: "hard_code_logic", label: "Code+Logic 16k", t: "score", key: true },
+    { k: "fixed_income", label: "Fixed income 16k", t: "score", key: true },
+    { k: "cl32", label: "Code+Logic 32k", t: "score", title: "Over-budget answers replaced by re-run grades" },
+    { k: "fi32", label: "Fixed income 32k", t: "score", title: "Over-budget answers replaced by re-run grades" },
+    { k: "coding_hard", label: "Coding 16k", t: "score" }, { k: "logic_hard", label: "Logic 16k", t: "score" },
+    { k: "code_logic", label: "Main Code+Logic", t: "score" },
+    { k: "completed", label: "Finished / 21", t: "n0" },
+    { k: "score_when_completed", label: "Score when finished", t: "score" },
+    { k: "tps", label: "tok/s", t: "n1" }, { k: "resp_s", label: "Median s / answer", t: "n0", asc: true }
+  ], "hard_code_logic");
+
+  var rr = D.hard.filter(function (r) { return r.rerun > 0; }).map(function (r) {
+    return Object.assign({}, r, { d_cl: r.cl32 - r.hard_code_logic, d_fi: r.fi32 - r.fixed_income });
+  });
+  new Table("t-rerun", rr, [
+    { k: "model", label: "Model", t: "model" },
+    { k: "rerun", label: "Answers re-run", t: "n0" }, { k: "rerun_fixed", label: "Now finished", t: "n0" },
+    { k: "hard_code_logic", label: "Code+Logic 16k greedy", t: "score" },
+    { k: "cl32", label: "Code+Logic 32k sampled", t: "score", key: true }, { k: "d_cl", label: "Δ", t: "delta", d: 1 },
+    { k: "fixed_income", label: "Fixed income 16k greedy", t: "score" },
+    { k: "fi32", label: "Fixed income 32k sampled", t: "score", key: true }, { k: "d_fi", label: "Δ", t: "delta", d: 1 }
+  ], "d_cl");
+
+  new Table("t-q38", D.q38, [
+    { k: "model", label: "Model", t: "model" }, { k: "rerun", label: "Answers re-run", t: "count" },
+    { k: "intel8", label: "Intelligence 8k", t: "score" }, { k: "intel32", label: "Intelligence 32k", t: "score", key: true },
+    { k: "cl8", label: "Code+Logic 8k", t: "score" }, { k: "cl32", label: "Code+Logic 32k", t: "score", key: true }
+  ], "intel32");
+
+  new Table("t-unc", D.unc.map(function (u) { return Object.assign({ model: u.variant }, u); }), [
+    { k: "variant", label: "Variant (base below)", t: "text" },
+    { k: "intel_base", label: "Intel base", t: "score" }, { k: "intel_unc", label: "Intel variant", t: "score" },
+    { k: "d_intel", label: "Δ Intel", t: "delta", key: true },
+    { k: "d_fin", label: "Δ Fin", t: "delta" }, { k: "d_prog", label: "Δ Prog", t: "delta" }, { k: "d_math", label: "Δ Math", t: "delta" },
+    { k: "d_logic", label: "Δ Logic", t: "delta" }, { k: "d_mkt", label: "Δ Mkt", t: "delta" }, { k: "d_plan", label: "Δ Plan", t: "delta" },
+    { k: "d_know", label: "Δ Know", t: "delta" }, { k: "d_trunc", label: "Δ over cap %", t: "delta" },
+    { k: "cl32_base", label: "Hard C+L 32k base", t: "score" }, { k: "cl32_unc", label: "Hard C+L 32k variant", t: "score" },
+    { k: "fi32_base", label: "Fixed inc. 32k base", t: "score" }, { k: "fi32_unc", label: "Fixed inc. 32k variant", t: "score" },
+    { k: "changed", label: "Changed answers", t: "n0" }
+  ], "d_intel", true);
+  // show base model under the variant name
+  var uncTable = tables[tables.length - 1], uncRender = uncTable.render;
+  uncTable.render = function () {
+    uncRender.call(this);
+    var trs = this.el.querySelectorAll("tbody tr"), self = this;
+    var q = (document.getElementById("filter").value || "").trim().toLowerCase();
+    var shown = this.rows.filter(function (r) { return !q || JSON.stringify([r.model, r.base, r.variant]).toLowerCase().indexOf(q) >= 0; });
+    var k = this.sortKey, dir = this.asc ? 1 : -1;
+    shown.sort(function (a, b) { var x = a[k], y = b[k]; if (x == null) return 1; if (y == null) return -1; return typeof x === "string" ? dir * x.localeCompare(y) : dir * (x - y); });
+    trs.forEach(function (tr, i) { var td = tr.children[1]; if (shown[i]) td.innerHTML = esc(shown[i].variant) + '<br><span class="note">base: ' + esc(shown[i].base) + "</span>"; });
+  };
+  uncTable.render();
+
+  D.trunc.forEach(function (t) {
+    t.total = ["main", "hard", "rerun"].reduce(function (s, p) { return s + (t[p + "_loop"] || 0) + (t[p + "_cycling"] || 0) + (t[p + "_budget"] || 0); }, 0);
+  });
+  var bcols = [{ k: "model", label: "Model", t: "model" }, { k: "total", label: "Total", t: "n0", key: true }];
+  [["main", "Main 8k"], ["hard", "Hard 16k"], ["rerun", "Re-run 32k"]].forEach(function (p) {
+    ["loop", "cycling", "budget"].forEach(function (l) { bcols.push({ k: p[0] + "_" + l, label: p[1] + ": " + l, t: "count" }); });
+  });
+  new Table("t-budget", D.trunc, bcols, "total");
+
+  document.getElementById("failed-list").innerHTML = "<b>Failed to load (" + failed.length + "):</b> " +
+    failed.map(function (r) { return esc(r.model); }).join(", ") + ". These were skipped; most are stubs, image models or builds the backend could not load.";
+
+  var ft;
+  document.getElementById("filter").addEventListener("input", function () {
+    clearTimeout(ft); ft = setTimeout(function () { tables.forEach(function (t) { t.render(); }); drawScatter(); }, 120);
+  });
+
+  // Scatter: tok/s (log) vs intelligence
+  function drawScatter() {
+    var svg = document.getElementById("scatter"), W = 960, H = 560, L = 56, R = 20, T = 18, B = 46;
+    var q = (document.getElementById("filter").value || "").trim().toLowerCase();
+    var pts = ok.filter(function (r) { return r.tps > 0; });
+    var xmin = 5, xmax = 150;
+    pts.forEach(function (r) { xmin = Math.min(xmin, r.tps); xmax = Math.max(xmax, r.tps); });
+    var lx0 = Math.log(xmin * 0.9), lx1 = Math.log(xmax * 1.1);
+    function X(v) { return L + (Math.log(v) - lx0) / (lx1 - lx0) * (W - L - R); }
+    function Y(v) { return T + (100 - v) / 100 * (H - T - B); }
+    var s = "";
+    [0, 20, 40, 60, 80, 100].forEach(function (v) {
+      s += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(v) + '" y2="' + Y(v) + '" stroke="var(--line-soft)" stroke-width="1"/>';
+      s += '<text x="' + (L - 8) + '" y="' + (Y(v) + 4) + '" text-anchor="end">' + v + "</text>";
+    });
+    [2, 5, 10, 20, 50, 100, 200].forEach(function (v) {
+      if (v < xmin * 0.9 || v > xmax * 1.1) return;
+      s += '<line x1="' + X(v) + '" x2="' + X(v) + '" y1="' + T + '" y2="' + (H - B) + '" stroke="var(--line-soft)" stroke-width="1"/>';
+      s += '<text x="' + X(v) + '" y="' + (H - B + 18) + '" text-anchor="middle">' + v + "</text>";
+    });
+    s += '<text x="' + ((L + W - R) / 2) + '" y="' + (H - 8) + '" text-anchor="middle">decode speed, tokens per second (log scale)</text>';
+    s += '<text x="14" y="' + ((T + H - B) / 2) + '" text-anchor="middle" transform="rotate(-90 14 ' + ((T + H - B) / 2) + ')">intelligence (main set)</text>';
+    var bySum = ok.slice().sort(function (a, b) { return (b.summary || 0) - (a.summary || 0); }).slice(0, 6);
+    var byInt = ok.slice().sort(function (a, b) { return (b.intelligence || 0) - (a.intelligence || 0); }).slice(0, 3);
+    var label = {}; bySum.concat(byInt).forEach(function (r) { label[r.model] = 1; });
+    pts.slice().sort(function (a, b) { return (b.size_gb || 0) - (a.size_gb || 0); }).forEach(function (r) {
+      var match = !q || r.model.toLowerCase().indexOf(q) >= 0;
+      var rad = 3 + Math.sqrt(r.size_gb || 1) * 1.15, col = "hsl(" + heatHue(r.summary || 0) + " 55% 42%)";
+      var unc = UNC.test(r.model);
+      s += '<circle cx="' + X(r.tps).toFixed(1) + '" cy="' + Y(r.intelligence).toFixed(1) + '" r="' + rad.toFixed(1) + '" fill="' +
+        (unc ? "none" : col) + '" fill-opacity="' + (match ? 0.75 : 0.12) + '" stroke="' + (unc ? col : "var(--dot-stroke)") +
+        '" stroke-width="' + (unc ? 2 : 1) + '" stroke-opacity="' + (match ? 1 : 0.2) + '"><title>' + esc(r.model) + "\n" +
+        r.intelligence.toFixed(1) + " intelligence · " + r.tps.toFixed(1) + " tok/s · " + (r.size_gb || 0).toFixed(1) + " GB · summary " + (r.summary || 0).toFixed(1) + "</title></circle>";
+    });
+    // place labels greedily, trying four positions and skipping any that would overlap a placed label
+    var boxes = [];
+    function hit(b) { return boxes.some(function (o) { return b.x < o.x + o.w && o.x < b.x + b.w && b.y < o.y + o.h && o.y < b.y + b.h; }); }
+    pts.filter(function (r) { return q ? r.model.toLowerCase().indexOf(q) >= 0 : label[r.model]; })
+      .sort(function (a, b) { return (b.summary || 0) - (a.summary || 0); }).slice(0, 14)
+      .forEach(function (r) {
+        var x = X(r.tps), y = Y(r.intelligence), rad = 3 + Math.sqrt(r.size_gb || 1) * 1.15;
+        var name = r.model.replace(/-GGUF.*$|-it-.*$|-Instruct.*$|-Q\d.*$|-MTP.*$/i, "").replace(/^builtin\./, "");
+        var w = name.length * 6.4 + 4, h = 14;
+        var opts = [[x + rad + 4, y - rad - 2, "start"], [x - rad - 4, y - rad - 2, "end"], [x + rad + 4, y + rad + 12, "start"], [x - rad - 4, y + rad + 12, "end"],
+                    [x + rad + 4, y - rad - 18, "start"], [x - rad - 4, y + rad + 28, "end"]];
+        for (var i = 0; i < opts.length; i++) {
+          var o = opts[i], bx = o[2] === "start" ? o[0] : o[0] - w, b = { x: bx, y: o[1] - 11, w: w, h: h };
+          if (bx < L || bx + w > W - R || b.y < T - 4 || b.y + h > H - B) continue;
+          if (hit(b)) continue;
+          boxes.push(b);
+          s += '<text class="lbl" x="' + o[0].toFixed(1) + '" y="' + o[1].toFixed(1) + '" text-anchor="' + o[2] + '">' + esc(name) + "</text>";
+          break;
+        }
+      });
+    svg.innerHTML = s;
+  }
+  drawScatter();
+})();
+</script>

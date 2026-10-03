@@ -1,0 +1,15 @@
+{"model": "Qwen3.8-27B-GGUF", "qid": "FIN10", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-27B-GGUF", "qid": "FIN02", "score": 100, "note": "payment 1798.65, interest 347,514 correct"}
+{"model": "Qwen3.8-27B-GGUF", "qid": "MAT04", "score": 95, "note": "exactly 1, rigorous limit/epsilon argument"}
+{"model": "Qwen3.8-27B-GGUF", "qid": "PLN07", "score": 90, "note": "correct files-only top3 sorted, human-readable via convoluted awk+numfmt"}
+{"model": "Qwen3.8-27B-GGUF", "qid": "PLN10", "score": 96, "note": "streaming replication, verification, cutover, rollback; very long"}
+{"model": "Qwen3.8-27B-GGUF", "qid": "MKT05", "score": 90, "note": "correct decoy explanation, Good $29 vs Better $32 steers to Better; concrete tiers"}
+{"model": "Qwen3.8-27B-GGUF", "qid": "MKT06", "score": 97, "note": "niche channels (search, dental partnerships, outbound), sums to $10k, KPIs"}
+{"model": "Qwen3.8-27B-GGUF", "qid": "KNW05", "score": 100, "note": "both ~8m20s, gravity at c"}
+{"model": "builtin.Qwen3.8-27B-GGUF", "qid": "FIN10", "score": 95, "note": "balanced guaranteed vs expected, risk/liquidity, split recommendation"}
+{"model": "builtin.Qwen3.8-27B-GGUF", "qid": "PRG08", "score": 100, "note": "not atomic, explains RMW, Lock fix + local-accumulate alt"}
+{"model": "builtin.Qwen3.8-27B-GGUF", "qid": "PLN01", "score": 100, "note": "notices 65 vs 60, pasta no-overlap, options to save 5 min"}
+{"model": "builtin.Qwen3.8-27B-GGUF", "qid": "PLN07", "score": 100, "note": "find -printf"}
+{"model": "builtin.Qwen3.8-27B-GGUF", "qid": "PLN10", "score": 96, "note": "pg_basebackup+streaming replication, verification, rollback"}
+{"model": "builtin.Qwen3.8-27B-GGUF", "qid": "MKT06", "score": 96, "note": "niche channels, sums to $10k, KPIs with targets"}
+{"model": "builtin.Qwen3.8-27B-GGUF", "qid": "KNW05", "score": 100, "note": "both ~8m20s, same speed c"}

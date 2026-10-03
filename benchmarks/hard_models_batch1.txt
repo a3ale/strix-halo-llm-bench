@@ -1,0 +1,12 @@
+Qwen3-4B-Instruct-2507-GGUF
+gemma-4-E2B-it-GGUF
+gemma-4-E4B-it-GGUF
+Qwen3-VL-8B-Instruct-GGUF
+Qwimi3.5-9B-Kimik2.6-Opus-Distill-MTP-GGUF
+MiMo-V2.6-Distill-Qwen-9B-GGUF
+Ornith-1.5-9B-GGUF
+Bonsai-27B-GGUF
+Ornith-1.5-9B-uncensored-GGUF
+Gemma-4-E4B-Uncensored-HauhauCS-Aggressive
+Qwen3.5-9B-GGUF
+Qwen3.5-9B-Uncensored-HauhauCS-Aggressive

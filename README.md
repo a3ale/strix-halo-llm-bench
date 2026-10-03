@@ -17,12 +17,20 @@ local-llm-toolkit/
 │   ├── local-model-catalog.html  <- interactive sortable/filterable catalog + compare
 │   ├── gen_data.py               <- regenerates data/models.* from the master list
 │   └── efficiency_rank.py        <- re-ranks by smarts+speed+size composite
+├── benchmarks/                   <- measured speed + graded quality of every model (see benchmarks/README.md)
 └── docs/
     ├── 01-market-landscape.md    <- where open & paid models stand (mid-2026)
     ├── 02-rating-methodology.md  <- how the scores, speed, and size figures are derived
     ├── 03-dense-vs-moe.md        <- why two same-size models differ ~6x in speed
     └── 04-library-cleanup.md     <- what got deleted, why, and the lean kit
 ```
+
+## Measured benchmark (2026-10)
+
+`benchmarks/` holds a measured benchmark of every chat model on the local Lemonade server: 52 models,
+91 questions, 4,484 graded answers, with load time, TTFT and tok/s. Start with
+[benchmarks/README.md](benchmarks/README.md) and [benchmarks/REPORT.md](benchmarks/REPORT.md);
+`benchmarks/site/index.html` is a self-contained results page.
 
 ## Key findings (TL;DR)
 

@@ -1,0 +1,23 @@
+[2026-10-02 10:30:29] START 2 models x 70 questions; already done 0
+[2026-10-02 10:30:29] [1/2] Qwen3.8-27B-GGUF (15.2 GB) - 8 questions to run
+[2026-10-02 10:30:50]    loaded in 18.2s
+[2026-10-02 10:36:08]    FIN02 stop 7808 tok 318.0s tps=24.7 ttft=2.46
+[2026-10-02 10:57:37]    FIN10 length 32768 tok 1289.1s tps=25.5 ttft=5.9
+[2026-10-02 10:59:28]    MAT04 stop 1959 tok 110.3s tps=20.8 ttft=16.01
+[2026-10-02 11:13:09]    PLN07 stop 17134 tok 821.8s tps=21.0 ttft=4.65
+[2026-10-02 11:32:47]    PLN10 stop 23332 tok 1179.2s tps=20.0 ttft=10.02
+[2026-10-02 11:38:51]    MKT05 stop 7151 tok 363.6s tps=20.4 ttft=12.82
+[2026-10-02 11:45:39]    MKT06 stop 8276 tok 408.0s tps=20.6 ttft=5.68
+[2026-10-02 12:00:09]    KNW05 stop 16036 tok 870.3s tps=18.6 ttft=6.47
+[2026-10-02 12:00:13]    finished Qwen3.8-27B-GGUF; overall progress 8/140
+[2026-10-02 12:00:13] [2/2] builtin.Qwen3.8-27B-GGUF (17.2 GB) - 7 questions to run
+[2026-10-02 12:00:33]    loaded in 16.8s
+[2026-10-02 12:16:24]    FIN10 stop 21299 tok 951.2s tps=22.4 ttft=2.39
+[2026-10-02 12:23:16]    PRG08 stop 8403 tok 412.0s tps=21.0 ttft=11.21
+[2026-10-02 12:28:56]    PLN01 stop 6592 tok 339.7s tps=19.8 ttft=6.58
+[2026-10-02 12:36:05]    PLN07 stop 8876 tok 428.7s tps=21.0 ttft=5.7
+[2026-10-02 12:57:50]    PLN10 stop 25029 tok 1305.6s tps=19.3 ttft=6.75
+[2026-10-02 13:05:10]    MKT06 stop 8780 tok 440.2s tps=20.5 ttft=12.25
+[2026-10-02 13:19:22]    KNW05 stop 15924 tok 851.5s tps=18.8 ttft=6.38
+[2026-10-02 13:19:26]    finished builtin.Qwen3.8-27B-GGUF; overall progress 15/140
+[2026-10-02 13:19:26] ALL DONE

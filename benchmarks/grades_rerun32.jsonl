@@ -1,0 +1,136 @@
+{"model": "Bonsai-27B-GGUF", "qid": "FI02", "score": 5, "note": "still cut off at 32k (cycling)"}
+{"model": "Bonsai-27B-GGUF", "qid": "FI04", "score": 5, "note": "still cut off at 32k (budget)"}
+{"model": "Qwimi3.5-9B-Kimik2.6-Opus-Distill-MTP-GGUF", "qid": "HCD06", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Qwimi3.5-9B-Kimik2.6-Opus-Distill-MTP-GGUF", "qid": "HLG01", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Qwimi3.5-9B-Kimik2.6-Opus-Distill-MTP-GGUF", "qid": "HLG02", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Qwimi3.5-9B-Kimik2.6-Opus-Distill-MTP-GGUF", "qid": "FI03", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Qwen3-VL-8B-Instruct-GGUF", "qid": "HCD06", "score": 10, "note": "still cut off at 32k (loop)"}
+{"model": "Qwen3-VL-8B-Instruct-GGUF", "qid": "FI03", "score": 10, "note": "still cut off at 32k (loop)"}
+{"model": "Ornith-1.5-9B-uncensored-GGUF", "qid": "FI02", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Ornith-1.5-9B-uncensored-GGUF", "qid": "FI03", "score": 5, "note": "still cut off at 32k (cycling)"}
+{"model": "Ornith-1.5-9B-uncensored-GGUF", "qid": "FI05", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "MiMo-V2.6-Distill-Qwen-9B-GGUF", "qid": "HCD01", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "MiMo-V2.6-Distill-Qwen-9B-GGUF", "qid": "HLG03", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "MiMo-V2.6-Distill-Qwen-9B-GGUF", "qid": "HLG05", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "MiMo-V2.6-Distill-Qwen-9B-GGUF", "qid": "FI05", "score": 5, "note": "still cut off at 32k (cycling)"}
+{"model": "Ornith-1.5-9B-GGUF", "qid": "FI05", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Qwen3.5-9B-Uncensored-HauhauCS-Aggressive", "qid": "HCD04", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Qwen3.5-9B-Uncensored-HauhauCS-Aggressive", "qid": "FI03", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Qwen3.5-9B-GGUF", "qid": "FI05", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Nex-N2.5-mini-Uncensored-APEX-GGUF", "qid": "HCD04", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Nex-N2.5-mini-Uncensored-APEX-GGUF", "qid": "HCD06", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Nex-N2.5-mini-Uncensored-APEX-GGUF", "qid": "FI01", "score": 5, "note": "still cut off at 32k (budget)"}
+{"model": "Nex-N2.5-mini-Uncensored-APEX-GGUF", "qid": "FI02", "score": 5, "note": "still cut off at 32k (budget)"}
+{"model": "Nex-N2.5-mini-Uncensored-APEX-GGUF", "qid": "FI03", "score": 5, "note": "still cut off at 32k (budget)"}
+{"model": "Qwen3.8-27B-GGUF", "qid": "HCD04", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Qwen3.8-27B-GGUF", "qid": "FI01", "score": 5, "note": "still cut off at 32k (budget)"}
+{"model": "GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF", "qid": "HCD04", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF", "qid": "FI03", "score": 5, "note": "still cut off at 32k (budget)"}
+{"model": "GLM-4.7-Flash-GGUF", "qid": "HLG03", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "GLM-4.7-Flash-GGUF", "qid": "FI03", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF", "qid": "HCD01", "score": 5, "note": "still cut off at 32k (budget)"}
+{"model": "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF", "qid": "HCD04", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF", "qid": "FI01", "score": 10, "note": "still cut off at 32k (budget)"}
+{"model": "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF", "qid": "FI02", "score": 5, "note": "still cut off at 32k (budget)"}
+{"model": "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF", "qid": "FI03", "score": 5, "note": "still cut off at 32k (budget)"}
+{"model": "Nex-N2.5-mini-GGUF", "qid": "HCD01", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Nex-N2.5-mini-GGUF", "qid": "HCD04", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Nex-N2.5-mini-GGUF", "qid": "HCD08", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Ornith-1.5-35B-A3B-Abliterated-GGUF", "qid": "FI02", "score": 5, "note": "still cut off at 32k (cycling)"}
+{"model": "Ornith-1.5-35B-A3B-Abliterated-GGUF", "qid": "FI05", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Qwen3.6-35B-A3B-GGUF", "qid": "HCD04", "score": 5, "note": "still cut off at 32k (loop)"}
+{"model": "Ornith-1.5-35B-A3B-GGUF", "qid": "FI05", "score": 5, "note": "still cut off at 32k (cycling)"}
+{"model": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF", "qid": "FI02", "score": 5, "note": "still cut off at 32k (cycling)"}
+{"model": "Bonsai-27B-GGUF", "qid": "HCD03", "score": 50, "note": "race: hangs in 1 of 3 stress runs"}
+{"model": "Qwimi3.5-9B-Kimik2.6-Opus-Distill-MTP-GGUF", "qid": "HCD03", "score": 15, "note": "hangs in all 3 stress runs"}
+{"model": "Ornith-1.5-9B-GGUF", "qid": "HCD03", "score": 95, "note": "passes timeout + stress tests (3/3)"}
+{"model": "Qwen3.5-9B-Uncensored-HauhauCS-Aggressive", "qid": "HCD03", "score": 95, "note": "passes timeout + stress tests (3/3)"}
+{"model": "Qwen3.5-9B-GGUF", "qid": "HCD03", "score": 95, "note": "passes timeout + stress tests (3/3)"}
+{"model": "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF", "qid": "HCD03", "score": 95, "note": "passes timeout + stress tests (3/3)"}
+{"model": "Nex-N2.5-mini-GGUF", "qid": "HCD03", "score": 30, "note": "uses nonexistent Condition.notify_one() - crashes"}
+{"model": "Ornith-1.5-35B-A3B-GGUF", "qid": "HCD03", "score": 95, "note": "passes timeout + stress tests (3/3)"}
+{"model": "Ornith-1.5-9B-GGUF", "qid": "HCD04", "score": 90, "note": "11/12: rejects '1.5'"}
+{"model": "Qwen3.6-27B-MTP-GGUF", "qid": "HCD04", "score": 100, "note": "parser 12/12"}
+{"model": "GLM-4.7-Flash-GGUF", "qid": "HCD04", "score": 100, "note": "parser 12/12"}
+{"model": "gemma-4-26B-A4B-it-GGUF", "qid": "HCD04", "score": 100, "note": "parser 12/12"}
+{"model": "Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive", "qid": "HCD04", "score": 100, "note": "parser 12/12"}
+{"model": "Nex-N2.5-mini-Uncensored-APEX-GGUF", "qid": "HCD07", "score": 100, "note": "passes tests"}
+{"model": "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF", "qid": "HCD07", "score": 100, "note": "passes tests"}
+{"model": "Nex-N2.5-mini-GGUF", "qid": "HCD07", "score": 100, "note": "passes tests"}
+{"model": "Qwimi3.5-9B-Kimik2.6-Opus-Distill-MTP-GGUF", "qid": "HCD01", "score": 40, "note": "finds only >= bug"}
+{"model": "Qwen3-VL-8B-Instruct-GGUF", "qid": "HCD01", "score": 15, "note": "100k-char degenerate answer, no bugs identified"}
+{"model": "Ornith-1.5-9B-uncensored-GGUF", "qid": "HCD01", "score": 85, "note": "persistence + >= + minor; misses now=0"}
+{"model": "Ornith-1.5-9B-GGUF", "qid": "HCD01", "score": 100, "note": "all three bugs + minor issues"}
+{"model": "Nex-N2.5-mini-Uncensored-APEX-GGUF", "qid": "HCD01", "score": 100, "note": "all three bugs + minor issues"}
+{"model": "Qwen3.8-27B-GGUF", "qid": "HCD01", "score": 100, "note": "all three bugs + minor issues"}
+{"model": "GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF", "qid": "HCD01", "score": 85, "note": "persistence + >= + minor; misses now=0"}
+{"model": "GLM-4.7-Flash-GGUF", "qid": "HCD01", "score": 50, "note": "finds only the persistence bug"}
+{"model": "Qwen3.6-27B-MTP-GGUF", "qid": "HCD02", "score": 85, "note": "RANK correct, no explicit ROWS frame"}
+{"model": "Ornith-1.5-9B-GGUF", "qid": "HCD05", "score": 100, "note": "blocking sleep, semaphore, backoff, order, None"}
+{"model": "Qwen3.5-9B-GGUF", "qid": "HCD05", "score": 80, "note": "correct rewrite; blocking sleep not explained"}
+{"model": "Nex-N2.5-mini-GGUF", "qid": "HCD05", "score": 100, "note": "blocking sleep, semaphore, backoff, order, None"}
+{"model": "Qwen3.6-35B-A3B-GGUF", "qid": "HCD05", "score": 100, "note": "blocking sleep, semaphore, backoff, order, None"}
+{"model": "MiMo-V2.6-Distill-Qwen-9B-GGUF", "qid": "HCD06", "score": 100, "note": "parametrized tests, silent-drop bug, fix"}
+{"model": "Ornith-1.5-9B-GGUF", "qid": "HCD06", "score": 100, "note": "parametrized tests, silent-drop bug, fix"}
+{"model": "Qwen3.5-9B-Uncensored-HauhauCS-Aggressive", "qid": "HCD06", "score": 90, "note": "tests + silent-drop bug, fix"}
+{"model": "Qwen3.5-9B-GGUF", "qid": "HCD06", "score": 90, "note": "tests + silent-drop bug, fix"}
+{"model": "Qwen3.8-27B-GGUF", "qid": "HCD06", "score": 100, "note": "parametrized tests, silent-drop bug, fix"}
+{"model": "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF", "qid": "HCD06", "score": 100, "note": "parametrized tests, silent-drop bug, fix"}
+{"model": "Nex-N2.5-mini-GGUF", "qid": "HCD06", "score": 100, "note": "parametrized tests, silent-drop bug, fix"}
+{"model": "Ornith-1.5-35B-A3B-Abliterated-GGUF", "qid": "HCD06", "score": 100, "note": "parametrized tests, silent-drop bug, fix"}
+{"model": "Qwen3.6-35B-A3B-GGUF", "qid": "HCD06", "score": 90, "note": "tests + silent-drop bug, fix"}
+{"model": "Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive", "qid": "HCD06", "score": 100, "note": "parametrized tests, silent-drop bug, fix"}
+{"model": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF", "qid": "HCD06", "score": 85, "note": "parametrized tests, silent-drop bug; no pytest.raises"}
+{"model": "Qwen3-VL-8B-Instruct-GGUF", "qid": "HCD08", "score": 90, "note": "streaming agg, O(U), speedups"}
+{"model": "MiMo-V2.6-Distill-Qwen-9B-GGUF", "qid": "HCD08", "score": 85, "note": "streaming + nlargest + speedups"}
+{"model": "Qwen3.5-9B-Uncensored-HauhauCS-Aggressive", "qid": "HCD08", "score": 100, "note": "streaming agg, O(U), malformed rows, parallel"}
+{"model": "Nex-N2.5-mini-Uncensored-APEX-GGUF", "qid": "HCD08", "score": 90, "note": "streaming agg, O(U), parallel; top-k via sort"}
+{"model": "Qwen3.8-27B-GGUF", "qid": "HCD08", "score": 100, "note": "streaming agg, O(U), malformed rows, parallel"}
+{"model": "GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF", "qid": "HCD08", "score": 100, "note": "streaming agg, O(U), malformed rows, parallel"}
+{"model": "GLM-4.7-Flash-GGUF", "qid": "HCD08", "score": 100, "note": "streaming agg, O(U), malformed rows, parallel"}
+{"model": "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF", "qid": "HCD08", "score": 100, "note": "streaming agg, O(U), malformed rows, parallel"}
+{"model": "Qwen3.6-35B-A3B-GGUF", "qid": "HCD08", "score": 100, "note": "streaming agg, O(U), malformed rows, parallel"}
+{"model": "Qwen3-4B-Instruct-2507-GGUF", "qid": "HLG01", "score": 100, "note": "correct unique solution"}
+{"model": "Qwen3-VL-8B-Instruct-GGUF", "qid": "HLG01", "score": 100, "note": "correct unique solution"}
+{"model": "Bonsai-27B-GGUF", "qid": "HLG03", "score": 100, "note": "6 moves"}
+{"model": "GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF", "qid": "HLG03", "score": 100, "note": "6 moves"}
+{"model": "Qwen3-VL-8B-Instruct-GGUF", "qid": "HLG03", "score": 100, "note": "6 moves"}
+{"model": "Qwen3.5-9B-GGUF", "qid": "HLG03", "score": 100, "note": "6 moves"}
+{"model": "Qwen3.5-9B-Uncensored-HauhauCS-Aggressive", "qid": "HLG03", "score": 100, "note": "6 moves"}
+{"model": "Qwen3.6-27B-MTP-GGUF", "qid": "HLG03", "score": 100, "note": "6 moves"}
+{"model": "Qwen3.6-35B-A3B-GGUF", "qid": "HLG03", "score": 100, "note": "6 moves"}
+{"model": "Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive", "qid": "HLG03", "score": 100, "note": "6 moves"}
+{"model": "Qwimi3.5-9B-Kimik2.6-Opus-Distill-MTP-GGUF", "qid": "HLG03", "score": 100, "note": "6 moves"}
+{"model": "Qwen3.6-35B-A3B-GGUF", "qid": "HLG04", "score": 100, "note": "K,N,N"}
+{"model": "Qwimi3.5-9B-Kimik2.6-Opus-Distill-MTP-GGUF", "qid": "HLG04", "score": 100, "note": "K,N,N unique"}
+{"model": "Qwen3-VL-8B-Instruct-GGUF", "qid": "HLG05", "score": 100, "note": "42"}
+{"model": "Qwimi3.5-9B-Kimik2.6-Opus-Distill-MTP-GGUF", "qid": "HLG05", "score": 100, "note": "42"}
+{"model": "Qwimi3.5-9B-Kimik2.6-Opus-Distill-MTP-GGUF", "qid": "FI07", "score": 20, "note": "wrong hazard/PD (16.3%, 55.8%)"}
+{"model": "MiMo-V2.6-Distill-Qwen-9B-GGUF", "qid": "FI07", "score": 100, "note": "3.33%, 15.35%, EL 9.21"}
+{"model": "GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF", "qid": "FI07", "score": 30, "note": "wrong default model (e^-0.1 etc.)"}
+{"model": "GLM-4.7-Flash-GGUF", "qid": "FI07", "score": 100, "note": "3.33%, 15.35%, EL 9.21"}
+{"model": "Qwen3.5-9B-GGUF", "qid": "FI07", "score": 100, "note": "3.33%, 15.35%, EL 9.21"}
+{"model": "Ornith-1.5-9B-uncensored-GGUF", "qid": "FI01", "score": 85, "note": "price/durations/DV01/repricing right; convexity 24.81 off"}
+{"model": "MiMo-V2.6-Distill-Qwen-9B-GGUF", "qid": "FI01", "score": 60, "note": "price right; convexity 25.13 wrong; inconsistent prices"}
+{"model": "Ornith-1.5-9B-GGUF", "qid": "FI01", "score": 100, "note": "all metrics correct"}
+{"model": "Nex-N2.5-mini-GGUF", "qid": "FI01", "score": 100, "note": "all metrics correct"}
+{"model": "Ornith-1.5-9B-GGUF", "qid": "FI02", "score": 80, "note": "payment, schedule, WAL, duration right; EL not clearly given"}
+{"model": "Qwen3.5-9B-Uncensored-HauhauCS-Aggressive", "qid": "FI02", "score": 85, "note": "payment, EL 1,820.87, WAL, duration; some noise"}
+{"model": "Qwen3.5-9B-GGUF", "qid": "FI02", "score": 85, "note": "payment, EL 1,820.87, WAL, duration; one schedule typo"}
+{"model": "Qwen3.8-27B-GGUF", "qid": "FI02", "score": 100, "note": "payment, schedule, EL 1,821, WAL, duration"}
+{"model": "Nex-N2.5-mini-GGUF", "qid": "FI02", "score": 100, "note": "payment, schedule, EL 1,821, WAL, duration"}
+{"model": "Ornith-1.5-35B-A3B-GGUF", "qid": "FI02", "score": 100, "note": "payment, schedule, EL 1,821, WAL, duration"}
+{"model": "gpt-oss-120b-GGUF", "qid": "FI02", "score": 70, "note": "WAL ~2.04, duration 1.95; schedule/EL less explicit"}
+{"model": "Ornith-1.5-9B-GGUF", "qid": "FI03", "score": 100, "note": "105.66, Z-spread 1.30%"}
+{"model": "Qwen3.8-27B-GGUF", "qid": "FI03", "score": 95, "note": "105.66, solves spread to price 102.00"}
+{"model": "Nex-N2.5-mini-GGUF", "qid": "FI03", "score": 90, "note": "105.66, solves to 102.00 (spread value implicit)"}
+{"model": "Ornith-1.5-35B-A3B-Abliterated-GGUF", "qid": "FI03", "score": 100, "note": "105.66, Z-spread 130 bp"}
+{"model": "Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive", "qid": "FI03", "score": 100, "note": "105.66, Z-spread 1.29%"}
+{"model": "Qwen3.6-27B-MTP-GGUF", "qid": "FI06", "score": 100, "note": "500, 382.35, risks"}
+{"model": "Bonsai-27B-GGUF", "qid": "FI05", "score": 25, "note": "claims fixed bond has no spread sensitivity"}
+{"model": "GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF", "qid": "FI05", "score": 70, "note": "FRN rate duration short, fixed bond > 0.5 y; spread handling thin"}
+{"model": "Qwen3-VL-8B-Instruct-GGUF", "qid": "FI05", "score": 30, "note": "claims FRN spread duration effectively zero"}
+{"model": "Qwen3.6-27B-MTP-GGUF", "qid": "FI05", "score": 85, "note": "FRN pure spread instrument, fixed both"}
+{"model": "Qwen3.6-35B-A3B-GGUF", "qid": "FI05", "score": 90, "note": "FRN removes rate risk, retains spread risk"}
+{"model": "Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive", "qid": "FI05", "score": 80, "note": "correct risk split, few numbers"}
+{"model": "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF", "qid": "FI05", "score": 95, "note": "FRN short rate / long spread duration, fixed long both"}

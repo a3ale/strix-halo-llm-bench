@@ -1,0 +1,1 @@
+Nex-N2.5-mini-GGUF,Ornith-1.5-35B-A3B-Abliterated-GGUF,Qwen3.6-35B-A3B-GGUF,Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive,Ornith-1.5-35B-A3B-GGUF

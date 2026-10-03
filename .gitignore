@@ -1,0 +1,4 @@
+__pycache__/
+*.pid
+benchmarks/results/stdout*.txt
+benchmarks/results/stderr.txt

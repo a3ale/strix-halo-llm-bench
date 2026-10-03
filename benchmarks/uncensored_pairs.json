@@ -1,0 +1,14 @@
+[
+ ["MiniCPM5-2B-GGUF", "MiniCPM5-2B-heretic-abliterated-GGUF"],
+ ["gemma-4-E4B-it-GGUF", "Gemma-4-E4B-Uncensored-HauhauCS-Aggressive"],
+ ["Ornith-1.5-9B-GGUF", "Ornith-1.5-9B-uncensored-GGUF"],
+ ["Qwen3.5-9B-GGUF", "Qwen3.5-9B-Uncensored-HauhauCS-Aggressive"],
+ ["Ternary-Bonsai-2-27B-gguf-dev", "Ternary-Bonsai-2-27B-Abliterated-v2-PQ2_0-MTP-GGUF"],
+ ["Ternary-Bonsai-2-27B-gguf-dev", "Ternary-Bonsai-2-27B-Uncensored-Heretic-GGUF"],
+ ["Nex-N2.5-mini-GGUF", "Nex-N2.5-mini-Uncensored-APEX-GGUF"],
+ ["GLM-4.7-Flash-GGUF", "GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF"],
+ ["Qwen3.8-27B-GGUF", "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF"],
+ ["gemma-4-31B-it-QAT-GGUF", "gemma-4-31B-it-uncensored-heretic-GGUF"],
+ ["Ornith-1.5-35B-A3B-GGUF", "Ornith-1.5-35B-A3B-Abliterated-GGUF"],
+ ["Qwen3.6-35B-A3B-GGUF", "Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive"]
+]

@@ -1,0 +1,1 @@
+LFM2-24B-A2B-GGUF,Nex-N2.5-mini-Uncensored-APEX-GGUF,Qwen3.8-27B-GGUF,Muse-Glimmer-30B-GGUF,GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF,Qwen3-Coder-30B-A3B-Instruct-GGUF-Qwen3-Coder-30B-A3B-Instruct-GGUF

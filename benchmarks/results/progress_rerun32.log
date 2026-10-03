@@ -1,0 +1,207 @@
+[2026-10-01 14:02:27] START 23 models x 21 questions; already done 0
+[2026-10-01 14:02:27] [1/23] Qwen3-4B-Instruct-2507-GGUF (2.33 GB) - 1 questions to run
+[2026-10-01 14:02:33]    loaded in 6.1s
+[2026-10-01 14:03:42]    HLG01 stop 4357 tok 68.3s tps=63.9 ttft=0.15
+[2026-10-01 14:03:43]    finished Qwen3-4B-Instruct-2507-GGUF; overall progress 1/483
+[2026-10-01 14:03:43] [2/23] Bonsai-27B-GGUF (4.41 GB) - 5 questions to run
+[2026-10-01 14:03:53]    loaded in 6.8s
+[2026-10-01 14:10:00]    HCD03 stop 9714 tok 367.0s tps=26.6 ttft=2.43
+[2026-10-01 14:19:06]    HLG03 stop 14139 tok 545.6s tps=26.2 ttft=5.83
+[2026-10-01 14:41:37]    FI02 length 32768 tok 1351.1s tps=24.4 ttft=7.45
+[2026-10-01 15:04:11]    FI04 length 32768 tok 1354.3s tps=24.4 ttft=14.15
+[2026-10-01 15:14:33]    FI05 stop 15783 tok 621.5s tps=26.0 ttft=14.3
+[2026-10-01 15:14:34]    finished Bonsai-27B-GGUF; overall progress 6/483
+[2026-10-01 15:14:34] [3/23] Qwimi3.5-9B-Kimik2.6-Opus-Distill-MTP-GGUF (5.38 GB) - 10 questions to run
+[2026-10-01 15:14:42]    loaded in 6.4s
+[2026-10-01 15:15:19]    HCD01 stop 1980 tok 37.5s tps=54.3 ttft=1.0
+[2026-10-01 15:15:57]    HCD03 stop 1929 tok 37.7s tps=53.0 ttft=1.28
+[2026-10-01 15:24:03]    HCD06 length 32768 tok 485.6s tps=67.7 ttft=1.36
+[2026-10-01 15:32:14]    HLG01 length 32768 tok 491.5s tps=67.6 ttft=6.96
+[2026-10-01 15:40:26]    HLG02 length 32768 tok 492.5s tps=67.5 ttft=7.07
+[2026-10-01 15:40:44]    HLG03 stop 691 tok 17.4s tps=64.8 ttft=6.75
+[2026-10-01 15:41:05]    HLG04 stop 1290 tok 21.0s tps=64.3 ttft=0.92
+[2026-10-01 15:41:35]    HLG05 stop 2019 tok 30.1s tps=69.2 ttft=0.95
+[2026-10-01 15:49:54]    FI03 length 32768 tok 498.8s tps=65.9 ttft=1.26
+[2026-10-01 15:50:25]    FI07 stop 1412 tok 30.9s tps=59.3 ttft=7.15
+[2026-10-01 15:50:26]    finished Qwimi3.5-9B-Kimik2.6-Opus-Distill-MTP-GGUF; overall progress 16/483
+[2026-10-01 15:50:26] [4/23] Qwen3-VL-8B-Instruct-GGUF (5.76 GB) - 8 questions to run
+[2026-10-01 15:50:34]    loaded in 7.4s
+[2026-10-01 16:05:19]    HCD01 stop 26674 tok 885.2s tps=30.1 ttft=0.33
+[2026-10-01 16:24:54]    HCD06 length 32768 tok 1175.5s tps=28.4 ttft=21.03
+[2026-10-01 16:26:08]    HCD08 stop 1974 tok 73.4s tps=41.1 ttft=25.44
+[2026-10-01 16:27:04]    HLG01 stop 2234 tok 56.5s tps=40.9 ttft=1.98
+[2026-10-01 16:28:11]    HLG03 stop 2616 tok 66.2s tps=40.8 ttft=2.16
+[2026-10-01 16:28:37]    HLG05 stop 1020 tok 26.6s tps=41.9 ttft=2.3
+[2026-10-01 16:47:53]    FI03 length 32768 tok 1155.8s tps=28.4 ttft=1.15
+[2026-10-01 16:49:10]    FI05 stop 2121 tok 76.6s tps=40.9 ttft=24.72
+[2026-10-01 16:49:11]    finished Qwen3-VL-8B-Instruct-GGUF; overall progress 24/483
+[2026-10-01 16:49:11] [5/23] Ornith-1.5-9B-uncensored-GGUF (5.84 GB) - 5 questions to run
+[2026-10-01 16:49:19]    loaded in 6.8s
+[2026-10-01 16:53:29]    HCD01 stop 9324 tok 249.3s tps=37.5 ttft=0.91
+[2026-10-01 17:01:36]    FI01 stop 17781 tok 487.7s tps=36.7 ttft=2.64
+[2026-10-01 17:17:10]    FI02 length 32768 tok 935.1s tps=35.2 ttft=4.24
+[2026-10-01 17:32:47]    FI03 length 32768 tok 937.0s tps=35.2 ttft=6.83
+[2026-10-01 17:48:25]    FI05 length 32768 tok 937.8s tps=35.2 ttft=6.91
+[2026-10-01 17:48:26]    finished Ornith-1.5-9B-uncensored-GGUF; overall progress 29/483
+[2026-10-01 17:48:26] [6/23] MiMo-V2.6-Distill-Qwen-9B-GGUF (5.96 GB) - 8 questions to run
+[2026-10-01 17:48:35]    loaded in 8.4s
+[2026-10-01 18:04:29]    HCD01 length 32768 tok 954.2s tps=34.4 ttft=0.97
+[2026-10-01 18:05:59]    HCD06 stop 3086 tok 89.7s tps=37.3 ttft=7.06
+[2026-10-01 18:16:35]    HCD08 stop 22454 tok 636.7s tps=35.3 ttft=1.44
+[2026-10-01 18:32:44]    HLG03 length 32768 tok 968.7s tps=34.0 ttft=4.99
+[2026-10-01 18:48:55]    HLG05 length 32768 tok 970.6s tps=34.0 ttft=6.59
+[2026-10-01 18:58:54]    FI01 stop 20740 tok 599.2s tps=35.0 ttft=6.89
+[2026-10-01 19:15:03]    FI05 length 32768 tok 969.0s tps=34.0 ttft=4.44
+[2026-10-01 19:15:53]    FI07 stop 1623 tok 50.5s tps=37.2 ttft=6.9
+[2026-10-01 19:15:55]    finished MiMo-V2.6-Distill-Qwen-9B-GGUF; overall progress 37/483
+[2026-10-01 19:15:55] [7/23] Ornith-1.5-9B-GGUF (6.1 GB) - 9 questions to run
+[2026-10-01 19:16:03]    loaded in 6.9s
+[2026-10-01 19:22:05]    HCD01 stop 12654 tok 361.6s tps=35.1 ttft=0.93
+[2026-10-01 19:28:41]    HCD03 stop 13766 tok 396.5s tps=35.0 ttft=3.2
+[2026-10-01 19:34:48]    HCD04 stop 12660 tok 367.2s tps=34.8 ttft=3.44
+[2026-10-01 19:38:35]    HCD05 stop 7893 tok 227.1s tps=35.3 ttft=3.25
+[2026-10-01 19:46:52]    HCD06 stop 16965 tok 496.7s tps=34.3 ttft=2.57
+[2026-10-01 19:54:11]    FI01 stop 15010 tok 438.6s tps=34.5 ttft=3.98
+[2026-10-01 20:00:30]    FI02 stop 13033 tok 378.8s tps=34.7 ttft=3.67
+[2026-10-01 20:15:44]    FI03 stop 30160 tok 914.2s tps=33.1 ttft=3.38
+[2026-10-01 20:32:26]    FI05 length 32768 tok 1001.8s tps=32.9 ttft=6.31
+[2026-10-01 20:32:27]    finished Ornith-1.5-9B-GGUF; overall progress 46/483
+[2026-10-01 20:32:27] [8/23] Qwen3.5-9B-Uncensored-HauhauCS-Aggressive (6.1 GB) - 7 questions to run
+[2026-10-01 20:32:37]    loaded in 7.6s
+[2026-10-01 20:36:23]    HCD03 stop 7884 tok 226.1s tps=35.0 ttft=0.81
+[2026-10-01 20:53:09]    HCD04 length 32768 tok 1005.8s tps=32.7 ttft=2.43
+[2026-10-01 20:54:16]    HCD06 stop 2149 tok 67.2s tps=35.5 ttft=6.76
+[2026-10-01 20:57:40]    HCD08 stop 7086 tok 203.9s tps=35.0 ttft=1.22
+[2026-10-01 21:10:31]    HLG03 stop 25610 tok 770.5s tps=33.3 ttft=2.28
+[2026-10-01 21:26:35]    FI02 stop 31434 tok 964.4s tps=32.8 ttft=5.64
+[2026-10-01 21:43:23]    FI03 length 32768 tok 1009.0s tps=32.7 ttft=6.87
+[2026-10-01 21:43:24]    finished Qwen3.5-9B-Uncensored-HauhauCS-Aggressive; overall progress 53/483
+[2026-10-01 21:43:24] [9/23] Qwen3.5-9B-GGUF (6.72 GB) - 7 questions to run
+[2026-10-01 21:43:35]    loaded in 8.8s
+[2026-10-01 21:46:17]    HCD03 stop 6000 tok 161.8s tps=37.3 ttft=0.86
+[2026-10-01 21:47:04]    HCD05 stop 1688 tok 46.7s tps=37.8 ttft=2.08
+[2026-10-01 21:47:57]    HCD06 stop 1961 tok 53.3s tps=37.7 ttft=1.29
+[2026-10-01 21:56:53]    HLG03 stop 19088 tok 535.9s tps=35.7 ttft=1.24
+[2026-10-01 22:11:17]    FI02 stop 29753 tok 864.4s tps=34.6 ttft=4.48
+[2026-10-01 22:27:20]    FI05 length 32768 tok 962.6s tps=34.3 ttft=6.37
+[2026-10-01 22:31:48]    FI07 stop 9596 tok 268.1s tps=36.7 ttft=6.71
+[2026-10-01 22:31:50]    finished Qwen3.5-9B-GGUF; overall progress 60/483
+[2026-10-01 22:31:50] [10/23] Nex-N2.5-mini-Uncensored-APEX-GGUF (13.4 GB) - 8 questions to run
+[2026-10-01 22:32:03]    loaded in 13.2s
+[2026-10-01 22:36:08]    HCD01 stop 13800 tok 244.5s tps=56.7 ttft=1.17
+[2026-10-01 22:46:27]    HCD04 length 32768 tok 619.4s tps=53.1 ttft=2.82
+[2026-10-01 22:56:48]    HCD06 length 32768 tok 620.6s tps=53.2 ttft=5.03
+[2026-10-01 22:57:11]    HCD07 stop 1130 tok 23.5s tps=60.3 ttft=4.8
+[2026-10-01 23:00:26]    HCD08 stop 11077 tok 194.2s tps=57.4 ttft=1.27
+[2026-10-01 23:10:44]    FI01 length 32768 tok 618.7s tps=53.2 ttft=2.46
+[2026-10-01 23:21:05]    FI02 length 32768 tok 620.3s tps=53.2 ttft=4.95
+[2026-10-01 23:31:25]    FI03 length 32768 tok 620.4s tps=53.2 ttft=4.42
+[2026-10-01 23:31:28]    finished Nex-N2.5-mini-Uncensored-APEX-GGUF; overall progress 68/483
+[2026-10-01 23:31:28] [11/23] Qwen3.8-27B-GGUF (15.2 GB) - 7 questions to run
+[2026-10-01 23:31:48]    loaded in 16.7s
+[2026-10-01 23:56:10]    HCD01 stop 28507 tok 1462.2s tps=19.5 ttft=3.82
+[2026-10-02 00:18:11]    HCD04 length 32768 tok 1320.3s tps=25.1 ttft=15.46
+[2026-10-02 00:38:39]    HCD06 stop 24337 tok 1228.4s tps=20.1 ttft=17.18
+[2026-10-02 00:55:54]    HCD08 stop 20390 tok 1035.3s tps=20.0 ttft=13.66
+[2026-10-02 01:21:40]    FI01 length 32768 tok 1545.4s tps=21.4 ttft=12.97
+[2026-10-02 01:43:01]    FI02 stop 27850 tok 1281.5s tps=22.0 ttft=17.49
+[2026-10-02 02:02:44]    FI03 stop 26933 tok 1183.1s tps=23.1 ttft=15.66
+[2026-10-02 02:02:48]    finished Qwen3.8-27B-GGUF; overall progress 75/483
+[2026-10-02 02:02:48] [12/23] GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF (16.2 GB) - 7 questions to run
+[2026-10-02 02:03:02]    loaded in 13.5s
+[2026-10-02 02:07:27]    HCD01 stop 12103 tok 264.2s tps=45.9 ttft=0.45
+[2026-10-02 02:24:06]    HCD04 length 32768 tok 1001.3s tps=32.9 ttft=4.13
+[2026-10-02 02:25:18]    HCD08 stop 3379 tok 71.8s tps=54.9 ttft=10.27
+[2026-10-02 02:28:58]    HLG03 stop 10399 tok 220.0s tps=47.5 ttft=1.36
+[2026-10-02 02:45:38]    FI03 length 32768 tok 999.9s tps=32.9 ttft=3.5
+[2026-10-02 02:53:27]    FI05 stop 18750 tok 469.2s tps=40.8 ttft=10.25
+[2026-10-02 02:57:15]    FI07 stop 10510 tok 227.3s tps=47.5 ttft=6.04
+[2026-10-02 02:57:18]    finished GLM-4.7-Flash-Uncensored-Heretic-NEO-CODE-Imatrix-MAX-GGUF; overall progress 82/483
+[2026-10-02 02:57:18] [13/23] Qwen3.6-27B-MTP-GGUF (16.7 GB) - 5 questions to run
+[2026-10-02 02:57:41]    loaded in 19.8s
+[2026-10-02 03:00:56]    HCD02 stop 4803 tok 194.6s tps=25.0 ttft=2.63
+[2026-10-02 03:09:30]    HCD04 stop 13202 tok 514.4s tps=25.9 ttft=4.88
+[2026-10-02 03:16:58]    HLG03 stop 11428 tok 447.8s tps=26.0 ttft=7.73
+[2026-10-02 03:24:02]    FI05 stop 9607 tok 424.1s tps=23.0 ttft=7.0
+[2026-10-02 03:28:10]    FI06 stop 6171 tok 247.8s tps=25.6 ttft=6.4
+[2026-10-02 03:28:13]    finished Qwen3.6-27B-MTP-GGUF; overall progress 87/483
+[2026-10-02 03:28:13] [14/23] GLM-4.7-Flash-GGUF (16.9 GB) - 6 questions to run
+[2026-10-02 03:28:28]    loaded in 13.8s
+[2026-10-02 03:29:19]    HCD01 stop 3024 tok 50.9s tps=59.9 ttft=0.44
+[2026-10-02 03:34:27]    HCD04 stop 14480 tok 307.8s tps=47.3 ttft=1.36
+[2026-10-02 03:35:22]    HCD08 stop 3067 tok 55.1s tps=60.5 ttft=4.43
+[2026-10-02 03:50:43]    HLG03 length 32768 tok 921.1s tps=35.6 ttft=1.26
+[2026-10-02 04:06:13]    FI03 length 32768 tok 929.8s tps=35.6 ttft=10.38
+[2026-10-02 04:07:44]    FI07 stop 4669 tok 90.7s tps=58.0 ttft=10.28
+[2026-10-02 04:07:47]    finished GLM-4.7-Flash-GGUF; overall progress 93/483
+[2026-10-02 04:07:47] [15/23] gemma-4-26B-A4B-it-GGUF (17.5 GB) - 1 questions to run
+[2026-10-02 04:08:06]    loaded in 17.5s
+[2026-10-02 04:09:15]    HCD04 stop 2946 tok 69.5s tps=42.8 ttft=0.73
+[2026-10-02 04:09:18]    finished gemma-4-26B-A4B-it-GGUF; overall progress 94/483
+[2026-10-02 04:09:18] [16/23] Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF (17.6 GB) - 10 questions to run
+[2026-10-02 04:09:39]    loaded in 17.6s
+[2026-10-02 04:38:27]    HCD01 length 32768 tok 1727.9s tps=19.0 ttft=3.44
+[2026-10-02 04:59:52]    HCD03 stop 24075 tok 1285.0s tps=19.0 ttft=15.96
+[2026-10-02 05:25:50]    HCD04 length 32768 tok 1558.3s tps=21.2 ttft=13.78
+[2026-10-02 05:43:23]    HCD06 stop 21402 tok 1053.0s tps=20.7 ttft=16.89
+[2026-10-02 05:55:55]    HCD07 stop 13928 tok 751.9s tps=18.8 ttft=12.38
+[2026-10-02 06:20:00]    HCD08 stop 27037 tok 1444.5s tps=18.8 ttft=8.69
+[2026-10-02 06:47:04]    FI01 length 32768 tok 1625.4s tps=20.3 ttft=14.0
+[2026-10-02 07:12:54]    FI02 length 32768 tok 1550.9s tps=21.3 ttft=16.03
+[2026-10-02 07:37:37]    FI03 length 32768 tok 1482.3s tps=22.4 ttft=16.42
+[2026-10-02 07:55:42]    FI05 stop 20174 tok 1084.8s tps=18.9 ttft=16.56
+[2026-10-02 07:55:46]    finished Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF; overall progress 104/483
+[2026-10-02 07:55:46] [17/23] Nex-N2.5-mini-GGUF (20.6 GB) - 10 questions to run
+[2026-10-02 07:56:04]    loaded in 17.2s
+[2026-10-02 08:06:00]    HCD01 length 32768 tok 596.8s tps=55.0 ttft=1.12
+[2026-10-02 08:06:49]    HCD03 stop 2662 tok 48.2s tps=61.4 ttft=4.95
+[2026-10-02 08:16:47]    HCD04 length 32768 tok 597.8s tps=54.9 ttft=1.48
+[2026-10-02 08:18:13]    HCD05 stop 4931 tok 86.5s tps=60.4 ttft=4.98
+[2026-10-02 08:21:15]    HCD06 stop 10648 tok 182.0s tps=59.1 ttft=1.83
+[2026-10-02 08:21:39]    HCD07 stop 1330 tok 23.9s tps=61.7 ttft=2.34
+[2026-10-02 08:31:37]    HCD08 length 32768 tok 598.5s tps=54.9 ttft=1.2
+[2026-10-02 08:38:13]    FI01 stop 22206 tok 395.5s tps=56.9 ttft=4.9
+[2026-10-02 08:43:12]    FI02 stop 17169 tok 299.2s tps=58.1 ttft=3.78
+[2026-10-02 08:44:50]    FI03 stop 5745 tok 97.7s tps=60.8 ttft=3.2
+[2026-10-02 08:44:54]    finished Nex-N2.5-mini-GGUF; overall progress 114/483
+[2026-10-02 08:44:54] [18/23] Ornith-1.5-35B-A3B-Abliterated-GGUF (20.6 GB) - 4 questions to run
+[2026-10-02 08:45:12]    loaded in 16.5s
+[2026-10-02 08:47:34]    HCD06 stop 8465 tok 142.1s tps=60.0 ttft=1.08
+[2026-10-02 08:57:28]    FI02 length 32768 tok 594.7s tps=55.3 ttft=2.13
+[2026-10-02 08:59:06]    FI03 stop 5621 tok 97.3s tps=60.9 ttft=5.0
+[2026-10-02 09:08:57]    FI05 length 32768 tok 591.7s tps=55.5 ttft=1.69
+[2026-10-02 09:09:00]    finished Ornith-1.5-35B-A3B-Abliterated-GGUF; overall progress 118/483
+[2026-10-02 09:09:00] [19/23] Qwen3.6-35B-A3B-GGUF (20.6 GB) - 7 questions to run
+[2026-10-02 09:09:19]    loaded in 17.1s
+[2026-10-02 09:19:09]    HCD04 length 32768 tok 590.2s tps=55.6 ttft=1.05
+[2026-10-02 09:21:27]    HCD05 stop 8024 tok 137.8s tps=60.4 ttft=5.0
+[2026-10-02 09:23:16]    HCD06 stop 6496 tok 108.8s tps=60.9 ttft=2.1
+[2026-10-02 09:24:45]    HCD08 stop 5374 tok 89.3s tps=61.5 ttft=1.87
+[2026-10-02 09:26:04]    HLG03 stop 4788 tok 79.1s tps=61.9 ttft=1.72
+[2026-10-02 09:28:04]    HLG04 stop 7214 tok 119.9s tps=61.0 ttft=1.62
+[2026-10-02 09:31:26]    FI05 stop 11913 tok 201.6s tps=59.6 ttft=1.89
+[2026-10-02 09:31:29]    finished Qwen3.6-35B-A3B-GGUF; overall progress 125/483
+[2026-10-02 09:31:29] [20/23] Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive (20.6 GB) - 5 questions to run
+[2026-10-02 09:31:47]    loaded in 17.1s
+[2026-10-02 09:39:40]    HCD04 stop 26782 tok 472.9s tps=56.8 ttft=1.04
+[2026-10-02 09:41:43]    HCD06 stop 7190 tok 122.5s tps=60.7 ttft=4.09
+[2026-10-02 09:43:28]    HLG03 stop 6321 tok 105.5s tps=61.0 ttft=1.84
+[2026-10-02 09:46:11]    FI03 stop 9664 tok 162.3s tps=60.2 ttft=1.82
+[2026-10-02 09:50:43]    FI05 stop 15987 tok 272.0s tps=59.2 ttft=2.16
+[2026-10-02 09:50:46]    finished Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive; overall progress 130/483
+[2026-10-02 09:50:46] [21/23] Ornith-1.5-35B-A3B-GGUF (21.1 GB) - 3 questions to run
+[2026-10-02 09:51:07]    loaded in 20.2s
+[2026-10-02 09:55:42]    HCD03 stop 11975 tok 275.3s tps=43.7 ttft=1.0
+[2026-10-02 10:01:34]    FI02 stop 17016 tok 351.5s tps=48.7 ttft=2.41
+[2026-10-02 10:13:54]    FI05 length 32768 tok 740.1s tps=44.5 ttft=2.97
+[2026-10-02 10:13:57]    finished Ornith-1.5-35B-A3B-GGUF; overall progress 133/483
+[2026-10-02 10:13:57] [22/23] NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF (22.8 GB) - 2 questions to run
+[2026-10-02 10:14:15]    loaded in 16.4s
+[2026-10-02 10:19:39]    HCD06 stop 21482 tok 324.6s tps=66.5 ttft=1.28
+[2026-10-02 10:27:11]    FI02 length 32768 tok 452.0s tps=72.8 ttft=2.04
+[2026-10-02 10:27:14]    finished NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF; overall progress 135/483
+[2026-10-02 10:27:14] [23/23] gpt-oss-120b-GGUF (59.0 GB) - 1 questions to run
+[2026-10-02 10:28:10]    loaded in 54.0s
+[2026-10-02 10:30:23]    FI02 stop 5696 tok 132.6s tps=43.5 ttft=1.72
+[2026-10-02 10:30:28]    finished gpt-oss-120b-GGUF; overall progress 136/483
+[2026-10-02 10:30:28] ALL DONE

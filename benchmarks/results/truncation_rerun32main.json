@@ -1,0 +1,17 @@
+{
+ "Qwen3.8-27B-GGUF|FIN10": {
+  "model": "Qwen3.8-27B-GGUF",
+  "qid": "FIN10",
+  "label": "loop",
+  "compress": 0.017,
+  "rep_lines": 0.973,
+  "distinct8": 0.014,
+  "restarts_per_1k": 0.0,
+  "restarts_near": 0.0,
+  "in_answer": false,
+  "finalize_near": 0,
+  "char_run": 0,
+  "answer_restarts": 0,
+  "novel_nums": null
+ }
+}

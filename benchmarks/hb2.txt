@@ -1,0 +1,1 @@
+Qwen3.6-27B-MTP-GGUF,GLM-4.7-Flash-GGUF,gemma-4-26B-A4B-it-GGUF,Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF,gemma-4-31B-it-QAT-GGUF,gemma-4-31B-it-uncensored-heretic-GGUF
