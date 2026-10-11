@@ -8,7 +8,7 @@ memory) at Q4 quantization.
 ## What's here
 
 ```
-local-llm-toolkit/
+strix-halo-llm-bench/
 ├── README.md                     <- you are here
 ├── data/
 │   ├── models.json               <- source of truth (52 models, structured)
@@ -24,6 +24,8 @@ local-llm-toolkit/
     ├── 03-dense-vs-moe.md        <- why two same-size models differ ~6x in speed
     └── 04-library-cleanup.md     <- what got deleted, why, and the lean kit
 ```
+
+**Live pages:** [benchmark results](https://a3ale.github.io/strix-halo-llm-bench/benchmarks/site/) · [model catalog](https://a3ale.github.io/strix-halo-llm-bench/tools/local-model-catalog.html)
 
 ## Measured benchmark (2026-10)
 
