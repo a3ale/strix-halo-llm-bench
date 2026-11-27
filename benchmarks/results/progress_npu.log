@@ -1,0 +1,79 @@
+[2026-10-24 10:21:38] START 1 models x 70 questions; already done 0
+[2026-10-24 10:21:38] [1/1] gemma4-it-e4b-FLM (9.1 GB) - 70 questions to run
+[2026-10-24 10:21:51]    loaded in 12.0s
+[2026-10-24 10:22:28]    FIN01 stop 475 tok 36.8s tps=None ttft=1.21
+[2026-10-24 10:23:25]    FIN02 stop 734 tok 56.8s tps=None ttft=1.21
+[2026-10-24 10:24:18]    FIN03 stop 680 tok 52.7s tps=None ttft=1.19
+[2026-10-24 10:25:07]    FIN04 stop 636 tok 49.3s tps=None ttft=1.2
+[2026-10-24 10:25:43]    FIN05 stop 468 tok 36.4s tps=None ttft=1.21
+[2026-10-24 10:26:26]    FIN06 stop 552 tok 42.7s tps=None ttft=1.19
+[2026-10-24 10:28:00]    FIN07 stop 1205 tok 93.5s tps=None ttft=1.21
+[2026-10-24 10:29:18]    FIN08 stop 1007 tok 78.1s tps=None ttft=1.19
+[2026-10-24 10:30:43]    FIN09 stop 1100 tok 85.2s tps=None ttft=1.21
+[2026-10-24 10:32:19]    FIN10 stop 1237 tok 96.0s tps=None ttft=1.21
+[2026-10-24 10:33:05]    PRG01 stop 595 tok 46.1s tps=None ttft=1.19
+[2026-10-24 10:34:05]    PRG02 stop 773 tok 59.8s tps=None ttft=1.2
+[2026-10-24 10:35:05]    PRG03 stop 775 tok 60.0s tps=None ttft=1.21
+[2026-10-24 10:36:00]    PRG04 stop 701 tok 54.8s tps=None ttft=1.22
+[2026-10-24 10:36:30]    PRG05 stop 382 tok 29.8s tps=None ttft=1.21
+[2026-10-24 10:37:29]    PRG06 stop 765 tok 59.3s tps=None ttft=1.22
+[2026-10-24 10:38:35]    PRG07 stop 854 tok 66.1s tps=None ttft=1.22
+[2026-10-24 10:39:51]    PRG08 stop 985 tok 76.3s tps=None ttft=1.22
+[2026-10-24 10:40:29]    PRG09 stop 482 tok 37.5s tps=None ttft=1.2
+[2026-10-24 10:42:22]    PRG10 stop 1459 tok 113.4s tps=None ttft=1.21
+[2026-10-24 10:42:53]    MAT01 stop 398 tok 30.9s tps=None ttft=1.2
+[2026-10-24 10:44:11]    MAT02 stop 1004 tok 77.7s tps=None ttft=1.21
+[2026-10-24 10:45:27]    MAT03 stop 988 tok 76.5s tps=None ttft=1.21
+[2026-10-24 10:47:01]    MAT04 stop 1211 tok 93.8s tps=None ttft=1.19
+[2026-10-24 10:47:53]    MAT05 stop 669 tok 51.7s tps=None ttft=1.22
+[2026-10-24 10:48:30]    MAT06 stop 477 tok 36.9s tps=None ttft=1.21
+[2026-10-24 10:49:01]    MAT07 stop 403 tok 31.2s tps=None ttft=1.19
+[2026-10-24 10:50:30]    MAT08 stop 1139 tok 89.2s tps=None ttft=1.22
+[2026-10-24 10:51:31]    MAT09 stop 757 tok 60.3s tps=None ttft=1.32
+[2026-10-24 10:52:16]    MAT10 stop 568 tok 45.5s tps=None ttft=1.63
+[2026-10-24 10:52:47]    LOG01 stop 385 tok 30.7s tps=None ttft=1.21
+[2026-10-24 10:53:17]    LOG02 stop 380 tok 29.8s tps=None ttft=1.22
+[2026-10-24 10:53:26]    LOG03 stop 102 tok 8.9s tps=None ttft=1.22
+[2026-10-24 10:54:13]    LOG04 stop 607 tok 47.5s tps=None ttft=1.23
+[2026-10-24 10:54:40]    LOG05 stop 337 tok 26.8s tps=None ttft=1.29
+[2026-10-24 10:54:49]    LOG06 stop 99 tok 8.8s tps=None ttft=1.38
+[2026-10-24 10:55:58]    LOG07 stop 875 tok 69.1s tps=None ttft=1.23
+[2026-10-24 10:56:34]    LOG08 stop 457 tok 36.1s tps=None ttft=1.36
+[2026-10-24 10:57:08]    LOG09 stop 436 tok 34.3s tps=None ttft=1.22
+[2026-10-24 10:57:15]    LOG10 stop 68 tok 6.3s tps=None ttft=1.25
+[2026-10-24 10:58:08]    PLN01 stop 669 tok 53.4s tps=None ttft=1.25
+[2026-10-24 10:59:25]    PLN02 stop 968 tok 76.6s tps=None ttft=1.59
+[2026-10-24 11:00:21]    PLN03 stop 718 tok 55.8s tps=None ttft=1.23
+[2026-10-24 11:00:39]    PLN04 stop 230 tok 18.4s tps=None ttft=1.22
+[2026-10-24 11:02:46]    PLN05 stop 1619 tok 127.2s tps=None ttft=1.24
+[2026-10-24 11:04:23]    PLN06 stop 1226 tok 96.4s tps=None ttft=1.23
+[2026-10-24 11:04:52]    PLN07 stop 370 tok 29.2s tps=None ttft=1.24
+[2026-10-24 11:05:33]    PLN08 stop 515 tok 41.1s tps=None ttft=1.4
+[2026-10-24 11:06:49]    PLN09 stop 961 tok 75.6s tps=None ttft=1.23
+[2026-10-24 11:09:12]    PLN10 stop 1828 tok 144.9s tps=None ttft=1.23
+[2026-10-24 11:10:19]    MKT01 stop 863 tok 67.5s tps=None ttft=1.22
+[2026-10-24 11:11:18]    MKT02 stop 751 tok 58.5s tps=None ttft=1.21
+[2026-10-24 11:12:55]    MKT03 stop 1242 tok 96.7s tps=None ttft=1.23
+[2026-10-24 11:13:13]    MKT04 stop 226 tok 18.0s tps=None ttft=1.22
+[2026-10-24 11:14:45]    MKT05 stop 1169 tok 91.9s tps=None ttft=1.22
+[2026-10-24 11:16:37]    MKT06 stop 1439 tok 112.4s tps=None ttft=1.26
+[2026-10-24 11:17:17]    MKT07 stop 517 tok 40.1s tps=None ttft=1.24
+[2026-10-24 11:17:20]    MKT08 stop 15 tok 2.4s tps=None ttft=1.23
+[2026-10-24 11:18:47]    MKT09 stop 1127 tok 87.6s tps=None ttft=1.21
+[2026-10-24 11:20:01]    MKT10 stop 948 tok 73.5s tps=None ttft=1.22
+[2026-10-24 11:20:56]    KNW01 stop 712 tok 55.0s tps=None ttft=1.22
+[2026-10-24 11:21:01]    KNW02 stop 44 tok 4.5s tps=None ttft=1.25
+[2026-10-24 11:21:15]    KNW03 stop 173 tok 14.0s tps=None ttft=1.2
+[2026-10-24 11:22:27]    KNW04 stop 938 tok 72.6s tps=None ttft=1.22
+[2026-10-24 11:23:26]    KNW05 stop 763 tok 59.1s tps=None ttft=1.23
+[2026-10-24 11:24:11]    KNW06 stop 583 tok 45.1s tps=None ttft=1.24
+[2026-10-24 11:24:17]    KNW07 stop 60 tok 5.7s tps=None ttft=1.26
+[2026-10-24 11:24:59]    KNW08 stop 536 tok 41.5s tps=None ttft=1.21
+[2026-10-24 11:25:11]    KNW09 stop 146 tok 12.0s tps=None ttft=1.2
+[2026-10-24 11:26:23]    KNW10 stop 934 tok 72.5s tps=None ttft=1.22
+[2026-10-24 11:26:24]    finished gemma4-it-e4b-FLM; overall progress 70/70
+[2026-10-24 11:26:24] ALL DONE
+[2026-10-24 11:37:02] START 1 models x 70 questions; already done 70
+[2026-10-24 11:37:02] [1/1] gemma4-it-12b-FLM (9.4 GB) - 70 questions to run
+[2026-10-24 11:37:21]    loaded in 15.9s
+[2026-10-24 11:38:21]    FIN01 stop 396 tok 60.1s tps=None ttft=2.23

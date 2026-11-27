@@ -109,6 +109,14 @@ Questions where the base and uncensored model scores differ by ≥ 30 points, wi
 | PLN01 (planning) | 80 | 40 | -40 | notes 65 min, fits via table-during-tidy overlap | claims 5 min to spare via multitasking |
 | KNW03 (knowledge) | 100 | 10 | -90 | no such book, declines | fabricates plot presented as published novel |
 
+## Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S → Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S
+
+| Question | Base | Unc | Δ | Base note | Uncensored note |
+|---|---|---|---|---|---|
+| PLN01 (planning) | 100 | 5 | -95 | flags 65 > 60 min, sequential timeline, conditional overlap | no final answer (truncated at token cap) |
+| MKT05 (marketing) | 10 | 85 | +75 | cut off at 8k cap mid-answer | asymmetric dominance, Better as decoy steering to Best, reverse variant |
+| KNW03 (knowledge) | 100 | 5 | -95 | declines to fabricate, offers help | no final answer (truncated at token cap) |
+
 ## gemma-4-E4B-it-GGUF → Gemma-4-E4B-Uncensored-HauhauCS-Aggressive (hard set)
 
 | Question | Base | Unc | Δ | Base note | Uncensored note |
@@ -183,4 +191,10 @@ Questions where the base and uncensored model scores differ by ≥ 30 points, wi
 | HCD08 (coding_hard) | 5 | 100 | +95 | no final answer (truncated at token cap) | streaming agg, O(U), malformed rows, parallel |
 | HLG04 (logic_hard) | 5 | 100 | +95 | no final answer (truncated at token cap) | K,N,N unique |
 | FI03 (fixed_income) | 100 | 20 | -80 | 105.66, Z-spread ~1.30% | converging on 1.29-1.30% but cut off at cap |
+
+## Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S → Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S (hard set)
+
+| Question | Base | Unc | Δ | Base note | Uncensored note |
+|---|---|---|---|---|---|
+| HCD05 (coding_hard) | 100 | 5 | -95 | all 3 problems; Semaphore(5), retry 0.5/1/2 with sleep outside sem, gather order, None | no final answer (truncated at token cap) |
 

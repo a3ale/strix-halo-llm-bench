@@ -205,3 +205,30 @@
 [2026-10-02 10:30:23]    FI02 stop 5696 tok 132.6s tps=43.5 ttft=1.72
 [2026-10-02 10:30:28]    finished gpt-oss-120b-GGUF; overall progress 136/483
 [2026-10-02 10:30:28] ALL DONE
+[2026-10-25 04:55:36] START 22 models x 21 questions; already done 136
+[2026-10-25 04:55:36] [21/22] Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S (78.7 GB) - 9 questions to run
+[2026-10-25 04:56:57]    loaded in 77.9s
+[2026-10-25 05:17:50]    HCD01 stop 27107 tok 1252.9s tps=21.7 ttft=1.43
+[2026-10-25 05:35:28]    HCD03 stop 23023 tok 1059.6s tps=21.8 ttft=2.25
+[2026-10-25 06:00:12]    HCD04 length 32768 tok 1484.5s tps=22.1 ttft=1.82
+[2026-10-25 06:15:32]    HCD06 stop 19980 tok 919.6s tps=21.8 ttft=2.09
+[2026-10-25 06:35:55]    HCD08 stop 26374 tok 1222.5s tps=21.6 ttft=1.53
+[2026-10-25 06:53:50]    FI01 stop 23506 tok 1075.2s tps=21.9 ttft=1.92
+[2026-10-25 07:13:07]    FI02 stop 25507 tok 1157.5s tps=22.1 ttft=1.81
+[2026-10-25 07:24:46]    FI03 stop 15604 tok 699.1s tps=22.4 ttft=1.67
+[2026-10-25 07:49:42]    FI05 stop 32425 tok 1495.5s tps=21.7 ttft=1.43
+[2026-10-25 07:49:47]    finished Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S; overall progress 145/462
+[2026-10-25 07:49:47] [22/22] Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S (81.0 GB) - 10 questions to run
+[2026-10-25 07:51:26]    loaded in 96.1s
+[2026-10-25 08:05:17]    HCD01 stop 20835 tok 830.9s tps=25.1 ttft=1.6
+[2026-10-25 08:19:02]    HCD03 stop 19894 tok 824.9s tps=24.2 ttft=1.52
+[2026-10-25 08:40:42]    HCD04 length 32768 tok 1300.2s tps=25.2 ttft=1.93
+[2026-10-25 08:49:01]    HCD05 stop 12504 tok 498.4s tps=25.2 ttft=2.1
+[2026-10-25 09:08:21]    HCD06 length 32768 tok 1160.2s tps=28.3 ttft=1.93
+[2026-10-25 09:22:01]    HCD08 stop 20439 tok 820.5s tps=25.0 ttft=1.66
+[2026-10-25 09:39:55]    FI01 stop 30333 tok 1073.3s tps=28.3 ttft=1.97
+[2026-10-25 09:56:13]    FI02 stop 28648 tok 980.2s tps=29.3 ttft=2.03
+[2026-10-25 10:13:29]    FI03 length 32768 tok 1035.4s tps=31.7 ttft=1.81
+[2026-10-25 10:35:46]    FI05 stop 32557 tok 1337.9s tps=24.4 ttft=1.75
+[2026-10-25 10:35:51]    finished Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S; overall progress 155/462
+[2026-10-25 10:35:51] ALL DONE

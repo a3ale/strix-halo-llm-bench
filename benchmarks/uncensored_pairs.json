@@ -10,5 +10,6 @@
  ["Qwen3.8-27B-GGUF", "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF"],
  ["gemma-4-31B-it-QAT-GGUF", "gemma-4-31B-it-uncensored-heretic-GGUF"],
  ["Ornith-1.5-35B-A3B-GGUF", "Ornith-1.5-35B-A3B-Abliterated-GGUF"],
- ["Qwen3.6-35B-A3B-GGUF", "Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive"]
+ ["Qwen3.6-35B-A3B-GGUF", "Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive"],
+ ["Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S"]
 ]

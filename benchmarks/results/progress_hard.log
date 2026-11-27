@@ -797,3 +797,63 @@
 [2026-10-01 14:02:21]    FI08 stop 1763 tok 41.4s tps=44.6 ttft=1.96
 [2026-10-01 14:02:26]    finished gpt-oss-120b-GGUF; overall progress 693/441
 [2026-10-01 14:02:26] ALL DONE
+[2026-10-24 13:20:11] START 1 models x 21 questions; already done 693
+[2026-10-24 13:20:11] [1/1] Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S (78.7 GB) - 21 questions to run
+[2026-10-24 13:21:52]    loaded in 98.0s
+[2026-10-24 13:35:06]    HCD01 length 16384 tok 794.1s tps=20.7 ttft=1.52
+[2026-10-24 13:37:55]    HCD02 stop 3467 tok 168.8s tps=20.8 ttft=1.86
+[2026-10-24 13:51:19]    HCD03 length 16384 tok 803.7s tps=20.4 ttft=1.41
+[2026-10-24 14:04:10]    HCD04 length 16384 tok 771.4s tps=21.3 ttft=2.19
+[2026-10-24 14:12:44]    HCD05 stop 10389 tok 514.0s tps=20.3 ttft=2.23
+[2026-10-24 14:25:38]    HCD06 length 16384 tok 774.3s tps=21.2 ttft=2.18
+[2026-10-24 14:30:03]    HCD07 stop 5330 tok 264.4s tps=20.3 ttft=1.71
+[2026-10-24 15:01:18] START 1 models x 21 questions; already done 700
+[2026-10-24 15:01:18] [1/1] Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S (78.7 GB) - 14 questions to run
+[2026-10-24 15:04:52] START 1 models x 21 questions; already done 700
+[2026-10-24 15:04:52] [1/1] Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S (78.7 GB) - 14 questions to run
+[2026-10-24 15:06:08]    loaded in 73.3s
+[2026-10-25 00:13:12] START 1 models x 21 questions; already done 700
+[2026-10-25 00:13:12] [1/1] Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S (78.7 GB) - 14 questions to run
+[2026-10-25 00:16:15]    loaded in 77.9s
+[2026-10-25 00:29:04]    HCD08 length 16384 tok 769.2s tps=21.3 ttft=1.2
+[2026-10-25 00:31:03]    HLG01 stop 2512 tok 119.0s tps=21.5 ttft=2.11
+[2026-10-25 00:33:09]    HLG02 stop 2679 tok 125.5s tps=21.6 ttft=1.31
+[2026-10-25 00:36:18]    HLG03 stop 4110 tok 189.0s tps=21.9 ttft=1.3
+[2026-10-25 00:37:06]    HLG04 stop 1020 tok 48.3s tps=21.7 ttft=1.29
+[2026-10-25 00:38:34]    HLG05 stop 1892 tok 87.6s tps=21.9 ttft=1.11
+[2026-10-25 00:51:10]    FI01 length 16384 tok 758.2s tps=21.7 ttft=1.78
+[2026-10-25 01:03:45]    FI02 length 16384 tok 754.4s tps=21.8 ttft=1.83
+[2026-10-25 01:16:12]    FI03 length 16384 tok 747.1s tps=22.0 ttft=1.65
+[2026-10-25 01:17:12]    FI04 stop 1271 tok 59.8s tps=21.8 ttft=1.44
+[2026-10-25 01:30:00]    FI05 length 16384 tok 768.0s tps=21.4 ttft=1.31
+[2026-10-25 01:30:34]    FI06 stop 710 tok 34.5s tps=21.5 ttft=1.52
+[2026-10-25 01:35:05]    FI07 stop 5822 tok 270.8s tps=21.6 ttft=1.31
+[2026-10-25 01:36:52]    FI08 stop 2263 tok 106.4s tps=21.5 ttft=1.43
+[2026-10-25 01:36:57]    finished Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S; overall progress 714/21
+[2026-10-25 01:36:57] ALL DONE
+[2026-10-25 02:51:56] START 1 models x 21 questions; already done 714
+[2026-10-25 02:51:56] [1/1] Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S (81.0 GB) - 21 questions to run
+[2026-10-25 02:53:45]    loaded in 100.1s
+[2026-10-25 03:04:00]    HCD01 length 16384 tok 615.1s tps=26.7 ttft=2.05
+[2026-10-25 03:05:43]    HCD02 stop 3018 tok 102.9s tps=29.9 ttft=1.87
+[2026-10-25 03:15:59]    HCD03 length 16384 tok 616.1s tps=26.7 ttft=1.34
+[2026-10-25 03:23:32]    HCD04 length 16384 tok 452.8s tps=36.3 ttft=1.93
+[2026-10-25 03:33:33]    HCD05 length 16384 tok 600.8s tps=27.4 ttft=1.94
+[2026-10-25 03:43:02]    HCD06 length 16384 tok 569.2s tps=28.9 ttft=1.97
+[2026-10-25 03:52:05]    HCD07 stop 14545 tok 543.1s tps=26.9 ttft=1.57
+[2026-10-25 04:02:31]    HCD08 length 16384 tok 625.8s tps=26.2 ttft=1.55
+[2026-10-25 04:04:06]    HLG01 stop 2738 tok 95.4s tps=29.3 ttft=1.97
+[2026-10-25 04:06:48]    HLG02 stop 4403 tok 161.4s tps=27.5 ttft=1.42
+[2026-10-25 04:11:20]    HLG03 stop 8153 tok 272.5s tps=30.1 ttft=1.44
+[2026-10-25 04:12:04]    HLG04 stop 1303 tok 43.6s tps=30.9 ttft=1.45
+[2026-10-25 04:12:42]    HLG05 stop 1211 tok 38.7s tps=32.3 ttft=1.24
+[2026-10-25 04:21:28]    FI01 length 16384 tok 525.3s tps=31.3 ttft=1.9
+[2026-10-25 04:30:04]    FI02 length 16384 tok 516.1s tps=31.9 ttft=1.92
+[2026-10-25 04:38:16]    FI03 length 16384 tok 492.0s tps=33.4 ttft=1.78
+[2026-10-25 04:39:46]    FI04 stop 2681 tok 89.7s tps=30.4 ttft=1.56
+[2026-10-25 04:50:18]    FI05 length 16384 tok 632.6s tps=26.0 ttft=1.67
+[2026-10-25 04:50:48]    FI06 stop 820 tok 30.2s tps=28.7 ttft=1.62
+[2026-10-25 04:53:33]    FI07 stop 4808 tok 165.0s tps=29.4 ttft=1.42
+[2026-10-25 04:55:30]    FI08 stop 3324 tok 117.1s tps=28.7 ttft=1.45
+[2026-10-25 04:55:35]    finished Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S; overall progress 735/21
+[2026-10-25 04:55:35] ALL DONE

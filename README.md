@@ -27,10 +27,10 @@ strix-halo-llm-bench/
 
 **Live pages:** [benchmark results](https://a3ale.github.io/strix-halo-llm-bench/benchmarks/site/) · [model catalog](https://a3ale.github.io/strix-halo-llm-bench/tools/local-model-catalog.html)
 
-## Measured benchmark (2026-10)
+## Measured benchmark (2026-10, updated 2026-11)
 
-`benchmarks/` holds a measured benchmark of every chat model on the local Lemonade server: 52 models,
-91 questions, 4,484 graded answers, with load time, TTFT and tok/s. Start with
+`benchmarks/` holds a measured benchmark of every chat model on the local Lemonade server: 56 models,
+91 questions, 4,852 graded answers, with load time, TTFT and tok/s. Start with
 [benchmarks/README.md](benchmarks/README.md) and [benchmarks/REPORT.md](benchmarks/REPORT.md);
 `benchmarks/site/index.html` is a self-contained results page.
 

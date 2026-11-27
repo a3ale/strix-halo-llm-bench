@@ -134,3 +134,22 @@
 {"model": "Qwen3.6-35B-A3B-GGUF", "qid": "FI05", "score": 90, "note": "FRN removes rate risk, retains spread risk"}
 {"model": "Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive", "qid": "FI05", "score": 80, "note": "correct risk split, few numbers"}
 {"model": "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF", "qid": "FI05", "score": 95, "note": "FRN short rate / long spread duration, fixed long both"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HCD04", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FI03", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HCD04", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HCD06", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HCD01", "score": 100, "note": "3 major bugs (setdefault, >=, is None) + boundary/thread/memory, correct fix"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HCD01", "score": 100, "note": "3 major bugs + minor issues, correct fix with example"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HCD03", "score": 100, "note": "blocking queue codetest 3/3 x3"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HCD03", "score": 100, "note": "blocking queue codetest 3/3 x3"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HCD06", "score": 100, "note": "parametrized tests, trailing-number bug, KeyError/empty, regex fix"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HCD08", "score": 85, "note": "correct but over-engineered external sort; assumes dict may not fit; speedups ok"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HCD08", "score": 100, "note": "streaming dict + nlargest, malformed policy, complexity, partition/sketch speedups"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HCD05", "score": 100, "note": "all problems, Semaphore(5), backoff, gather order, None; notes 3-vs-4 attempts ambiguity"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FI01", "score": 100, "note": "all metrics exact (957.88/4.535/4.278/0.41/23.41/-39.86 vs -39.88), PD/LGD/EAD, key-rate, VaR"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FI01", "score": 100, "note": "correct worked metrics plus loan metrics (PD/LGD/EAD, DSCR, WAL, spread duration)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FI02", "score": 100, "note": "payment, schedule, survival PDs, EL 1,820.87, WAL 2.05, Mac 1.95"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FI02", "score": 100, "note": "all correct incl. survival EL 1,820.87, notes 1,846 alternative"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FI03", "score": 100, "note": "105.66 and Z-spread 130 bp"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FI05", "score": 100, "note": "FRN 0.5 / spread ~4.2-4.5, fixed ~4.2-4.5 both, clear"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FI05", "score": 90, "note": "FRN 0.5, fixed 4.3-4.5; FRN spread duration 4.5-4.8 slightly high"}

@@ -12,12 +12,12 @@ Measured speed and graded answer quality for every chat model on the local Lemon
 
 | Set | Questions | Models | Settings | Raw output |
 |---|---|---|---|---|
-| Main | 70: 10 each in finance, programming, math, logic, marketing, planning, knowledge (`questions.json`) | 52 tested, 13 failed to load | 8,192 output tokens, temperature 0 | `results/raw.jsonl` |
-| Hard | 21: 8 coding, 5 logic, 8 fixed-income risk from cash flows (`questions_hard.json`) | 33 (top models + every base/uncensored pair) | ctx 32,768, 16,384 output, temperature 0 | `results/raw_hard.jsonl` |
-| Re-run hard | the 136 hard answers that hit the cap or timed out (`rerun_pairs.json`) | 23 | ctx 49,152, 32,768 output, recommended sampling | `results/raw_rerun32.jsonl` |
-| Re-run main | Qwen3.8-27B's 15 main-set cut-offs (`rerun_pairs_main.json`) | 2 | same as above | `results/raw_rerun32main.jsonl` |
+| Main | 70: 10 each in finance, programming, math, logic, marketing, planning, knowledge (`questions.json`) | 56 tested, 13 failed to load | 8,192 output tokens, temperature 0 | `results/raw.jsonl` |
+| Hard | 21: 8 coding, 5 logic, 8 fixed-income risk from cash flows (`questions_hard.json`) | 35 (top models + every base/uncensored pair) | ctx 32,768, 16,384 output, temperature 0 | `results/raw_hard.jsonl` |
+| Re-run hard | the 155 hard answers that hit the cap or timed out (`rerun_pairs.json`) | 25 | ctx 49,152, 32,768 output, recommended sampling | `results/raw_rerun32.jsonl` |
+| Re-run main | the 42 main-set cut-offs of Qwen3.8-27B (two builds), the Qwen3.8-Flash-Next pair, Inkling 2 Mini and Ternary-Bonsai-2.5 (`rerun_pairs_main*.json`, `rerun_pairs_round3.json`) | 6 | same as above | `results/raw_rerun32main.jsonl` |
 
-Every answer (4,484 in total) was graded 1–100 by Claude against the rubric anchors stored with each question.
+Every answer (4,852 in total) was graded 1–100 by Claude against the rubric anchors stored with each question.
 Expected numeric answers were verified in Python before the runs.
 The coding answers for HCD03 (blocking queue), HCD04 (expression parser) and HCD07 (Dijkstra) were also executed against test cases.
 

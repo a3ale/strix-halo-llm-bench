@@ -1,0 +1,5 @@
+gemma4-it-e4b-FLM
+gemma4-it-12b-FLM
+gpt-oss-20b-FLM
+qwen3.8-mtp-27b-FLM
+qwen3.6-moe-35b-a3b-FLM

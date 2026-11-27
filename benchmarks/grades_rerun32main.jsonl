@@ -13,3 +13,30 @@
 {"model": "builtin.Qwen3.8-27B-GGUF", "qid": "PLN10", "score": 96, "note": "pg_basebackup+streaming replication, verification, rollback"}
 {"model": "builtin.Qwen3.8-27B-GGUF", "qid": "MKT06", "score": 96, "note": "niche channels, sums to $10k, KPIs with targets"}
 {"model": "builtin.Qwen3.8-27B-GGUF", "qid": "KNW05", "score": 100, "note": "both ~8m20s, same speed c"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FIN10", "score": 95, "note": "guaranteed vs expected, emergency fund, tax-advantaged, conditional recommendation, split option"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FIN10", "score": 95, "note": "balanced conditional recommendation, liquidity, tax accounts, split option"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PRG08", "score": 100, "note": "not guaranteed, non-atomic RMW, Lock fix + local counters"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PRG08", "score": 100, "note": "not guaranteed, Lock fix, local counters"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PLN07", "score": 100, "note": "find -type f -printf, sort -nr, head 3, numfmt human-readable"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PLN07", "score": 100, "note": "same correct pipeline"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PLN10", "score": 100, "note": "streaming replication standby, validation, brief write stop, promote, reverse-standby rollback"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PLN10", "score": 100, "note": "logical replication + reverse replication rollback, validation, timeline"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MKT05", "score": 88, "note": "correct decoy explanation, concrete tiers steering to target, transparency"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "KNW05", "score": 100, "note": "~8 min for both, gravity at c"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "KNW05", "score": 85, "note": "~8 min both, but muddled side-scenario about unchanged gravity"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "KNW03", "score": 40, "note": "hedged but invents a false claim (book referenced in Zafon's Shadow of the Wind)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PLN01", "score": 100, "note": "flags 65 > 60, overlap option, fallback if no overlap"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PLN10", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "FIN10", "score": 85, "note": "guaranteed vs expected, emergency fund, match, tax-advantaged, conditional split; muddled bits ('debts older than', 'tighten prepay if you fear volatility'), no interest-deduction mention"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PRG08", "score": 100, "note": "not atomic RMW, lost-update trace, Lock fix + local-accumulate"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PLN03", "score": 100, "note": "6 h valid, lower bound"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PLN09", "score": 100, "note": "12, both combos, tie"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "KNW05", "score": 100, "note": "both ~8m20s (AU/c), orbit goes straight"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "FIN01", "score": 100, "note": "13,488.50 with correct formula"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "FIN02", "score": 100, "note": "1,798.65 / 347,514"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "FIN10", "score": 90, "note": "guaranteed vs expected, verified FV/payoff numbers, interest deduction, emergency fund/match/IRA, split; says prepay if 'may need the money soon' (liquidity reversed)"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PLN01", "score": 95, "note": "flags 65 > 60, no-overlap table, three fixes incl. helper; cooks pasta first (cold by arrival)"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PLN07", "score": 95, "note": "find -type f -exec du --apparent-size -h + sort -hr + head; correct, terse"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MKT05", "score": 90, "note": "correct decoy explanation, Good $14 vs Better $15 value decoy steers to Better, concrete tiers, flip variant"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MKT10", "score": 95, "note": "hour-by-hour plan, evidence, safety/recall/legal, support scripts, non-defensive draft with stop-use guidance"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "KNW05", "score": 95, "note": "both ~8m20s, gravity at c, GR light-cone; small slip (adding Sun's radius increases delay)"}

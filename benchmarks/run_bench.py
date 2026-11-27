@@ -8,6 +8,8 @@ Usage:
   python run_bench.py                 # full run
   python run_bench.py --models A,B --questions FIN01,MAT01   # subset / dry run
   python run_bench.py --list          # just print the model list
+  python run_bench.py --base http://127.0.0.1:8080/v1 --external strata.IQ3_S --size-gb 83.6 --tag strata
+                                      # a model already served by another engine (no load/unload)
 """
 import argparse, json, os, re, sys, time, urllib.request, urllib.error
 from datetime import datetime
@@ -83,7 +85,12 @@ def model_list():
     return keep
 
 
+EXTERNAL = False   # True when the model is served by another engine (no /load, /unload, /health)
+
+
 def unload_all():
+    if EXTERNAL:
+        return True
     try:
         http("POST", "/unload", {}, timeout=120)
     except Exception as e:
@@ -99,6 +106,8 @@ def unload_all():
 
 
 def load(model_id):
+    if EXTERNAL:
+        return True, 0.0, None
     t0 = time.perf_counter()
     try:
         r = http("POST", "/load", {"model_name": model_id, "ctx_size": CTX_SIZE}, timeout=LOAD_TIMEOUT)
@@ -209,8 +218,12 @@ def split_answer(res):
 
 
 def main():
-    global RAW, PERF, LOG, QFILE, CTX_SIZE, REQ_TIMEOUT, SAMPLING
+    global RAW, PERF, LOG, QFILE, CTX_SIZE, REQ_TIMEOUT, SAMPLING, BASE, EXTERNAL
     ap = argparse.ArgumentParser()
+    ap.add_argument("--base", default=BASE, help="OpenAI-compatible base URL (default: Lemonade)")
+    ap.add_argument("--external", help="model id for a model already served at --base by another engine")
+    ap.add_argument("--size-gb", type=float, help="model size to record with --external")
+    ap.add_argument("--include-npu", action="store_true", help="also list FastFlowLM (NPU) chat models")
     ap.add_argument("--models", help="comma-separated model ids (default: all chat models)")
     ap.add_argument("--questions", help="comma-separated question ids (default: all)")
     ap.add_argument("--list", action="store_true")
@@ -225,6 +238,9 @@ def main():
     ap.add_argument("--qtag", default="", help="question file tag if different from --tag (e.g. rerun uses hard questions)")
     args = ap.parse_args()
     CTX_SIZE, REQ_TIMEOUT, SAMPLING = args.ctx, args.timeout, args.sampling
+    BASE, EXTERNAL = args.base.rstrip("/"), bool(args.external)
+    if args.include_npu:
+        EXCLUDE_RECIPES.discard("flm")
     if args.tag:
         RAW = os.path.join(RES, f"raw_{args.tag}.jsonl")
         PERF = os.path.join(RES, f"models_perf_{args.tag}.jsonl")
@@ -239,7 +255,11 @@ def main():
         wanted = set(args.questions.split(","))
         questions = [q for q in questions if q["id"] in wanted]
 
-    models = model_list()
+    if EXTERNAL:
+        models = [{"id": args.external, "size_gb": args.size_gb, "recipe": "external",
+                   "labels": ["chat"], "checkpoint": None}]
+    else:
+        models = model_list()
     pairs = None
     if args.pairs_file:
         pairs = {tuple(x) for x in json.load(open(args.pairs_file, encoding="utf-8"))}
@@ -249,7 +269,7 @@ def main():
     if args.models:
         wanted = args.models.split(",")
         models = [m for m in models if m["id"] in wanted]
-    if not args.tag:
+    if not args.tag and not EXTERNAL:
         with open(os.path.join(HERE, "models.txt"), "w", encoding="utf-8") as f:
             for m in model_list():
                 f.write(f"{m['id']}\t{m['size_gb']}\n")
@@ -300,7 +320,7 @@ def main():
         for q in todo:
             res = chat(mid, q["prompt"], max_tokens=args.max_tokens, timeout=REQ_TIMEOUT)
             try:
-                stats = http("GET", "/stats")
+                stats = None if EXTERNAL else http("GET", "/stats")
             except Exception:
                 stats = None
             reasoning, answer = split_answer(res)
@@ -316,6 +336,11 @@ def main():
                    "server_prompt_ms": t.get("prompt_ms"), "server_cache_n": t.get("cache_n"),
                    "server_decode_tps": t.get("predicted_per_second"),
                    "server_prefill_tps": t.get("prompt_per_second"),
+                   # engine-independent decode rate (Strata may not send llama.cpp timings)
+                   "client_decode_tps": (u.get("completion_tokens") / (res["t_total"] - res["t_first_token"])
+                                         if u.get("completion_tokens") and res["t_first_token"]
+                                         and res["t_total"] > res["t_first_token"] else None),
+                   "engine": "external" if EXTERNAL else "lemonade",
                    "stats": stats, "sampling": sampling_for(mid), "ts": datetime.now().isoformat()}
             append(RAW, rec)
             done.add((mid, q["id"]))

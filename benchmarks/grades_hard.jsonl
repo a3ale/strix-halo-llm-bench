@@ -691,3 +691,45 @@
 {"model": "Qwen3-Coder-Next-GGUF-Q3_K_M", "qid": "FI08", "score": 100, "note": "SMM 0.514%, negative convexity"}
 {"model": "Qwen3-Next-80B-A3B-Instruct-GGUF", "qid": "FI08", "score": 100, "note": "SMM 0.514%, negative convexity"}
 {"model": "gpt-oss-120b-GGUF", "qid": "FI08", "score": 100, "note": "SMM 0.514%, negative convexity"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FI01", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FI02", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FI03", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FI05", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HCD01", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HCD03", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HCD04", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HCD06", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HCD08", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HCD02", "score": 100, "note": "ROWS frame + order_id tiebreak, RANK for ties, date_trunc + standard alt"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HCD05", "score": 100, "note": "all 3 problems; Semaphore(5), retry 0.5/1/2 with sleep outside sem, gather order, None"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HCD07", "score": 100, "note": "heap + stale skip, path, unreachable, O((V+E)logV), Bellman-Ford; codetest 3/3"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HLG01", "score": 100, "note": "A tea, D juice, B water, C coffee; uniqueness argued"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HLG02", "score": 100, "note": "3/4 with justification"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HLG03", "score": 100, "note": "6 moves, valid, minimality argued"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HLG04", "score": 100, "note": "A knight, B/C knaves, case analysis"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "HLG05", "score": 100, "note": "42 via state equations"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FI04", "score": 100, "note": "eff duration 6.05, convexity 60, option explanation"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FI06", "score": 100, "note": "500, ~382 (382/383 residuals), basis + convexity"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FI07", "score": 100, "note": "3.33%, 15.35%, EL 9.2 (notes 10 first-order)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FI08", "score": 100, "note": "SMM 0.514%, contraction/extension, negative convexity, OAS/effective metrics"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FI01", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FI02", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FI03", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FI05", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HCD01", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HCD03", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HCD04", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HCD05", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HCD06", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HCD08", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HCD02", "score": 100, "note": "ROWS frame + order_id tiebreak, RANK, month truncation"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HCD07", "score": 100, "note": "heap + stale skip, path, Bellman-Ford; codetest 3/3"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HLG01", "score": 100, "note": "A tea, D juice, B water, C coffee; uniqueness by cases"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HLG02", "score": 100, "note": "3/4 justified"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HLG03", "score": 100, "note": "6 moves valid"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HLG04", "score": 100, "note": "A knight, B/C knaves with case analysis"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "HLG05", "score": 100, "note": "42 via states"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FI04", "score": 100, "note": "6.05 / 60, explanation"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FI06", "score": 100, "note": "500, ~382, residual risks"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FI07", "score": 100, "note": "3.33%, 15.35%, 9.2"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FI08", "score": 100, "note": "SMM 0.514%, negative convexity, OAS/effective metrics"}

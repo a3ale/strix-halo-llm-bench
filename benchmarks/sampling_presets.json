@@ -1,14 +1,67 @@
 {
   "_note": "Recommended sampling per model family (from publishers' model cards / generation_config defaults; first matching regex wins). Used only with --sampling recommended.",
   "presets": [
-    {"match": "(?i)phi-4.*reason",            "temperature": 0.8, "top_p": 0.95, "top_k": 50},
-    {"match": "(?i)gpt-oss",                  "temperature": 1.0, "top_p": 1.0},
-    {"match": "(?i)gemma",                    "temperature": 1.0, "top_p": 0.95, "top_k": 64},
-    {"match": "(?i)(magistral|ministral|mistral)", "temperature": 0.7, "top_p": 0.95},
-    {"match": "(?i)glm",                      "temperature": 1.0, "top_p": 0.95},
-    {"match": "(?i)(qwen|qwimi|ornith|mimo|bonsai|nex|muse)", "temperature": 0.6, "top_p": 0.95, "top_k": 20, "min_p": 0.0},
-    {"match": "(?i)olmo",                     "temperature": 0.6, "top_p": 0.95},
-    {"match": "(?i)nemotron",                 "temperature": 0.6, "top_p": 0.95},
-    {"match": ".*",                           "temperature": 0.6, "top_p": 0.95, "top_k": 20}
+    {
+      "match": "(?i)phi-4.*reason",
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "top_k": 50
+    },
+    {
+      "match": "(?i)gpt-oss",
+      "temperature": 1.0,
+      "top_p": 1.0
+    },
+    {
+      "match": "(?i)gemma",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 64
+    },
+    {
+      "match": "(?i)(magistral|ministral|mistral)",
+      "temperature": 0.7,
+      "top_p": 0.95
+    },
+    {
+      "match": "(?i)glm",
+      "temperature": 1.0,
+      "top_p": 0.95
+    },
+    {
+      "match": "(?i)inkling",
+      "temperature": 1.0,
+      "top_p": 1.0
+    },
+    {
+      "match": "(?i)bonsai-2\\.5",
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0
+    },
+    {
+      "match": "(?i)(qwen|qwimi|ornith|mimo|bonsai|nex|muse)",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0
+    },
+    {
+      "match": "(?i)olmo",
+      "temperature": 0.6,
+      "top_p": 0.95
+    },
+    {
+      "match": "(?i)nemotron",
+      "temperature": 0.6,
+      "top_p": 0.95
+    },
+    {
+      "match": ".*",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20
+    }
   ]
 }

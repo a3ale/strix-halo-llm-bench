@@ -86,7 +86,7 @@ def main():
         u["cl32_base"], u["cl32_unc"] = (b or {}).get("cl32"), (v or {}).get("cl32")
         u["fi32_base"], u["fi32_unc"] = (b or {}).get("fi32"), (v or {}).get("fi32")
 
-    q38 = md_table("Re-run: Qwen3.8-27B main-set cut-offs at 32k")
+    q38 = md_table("Re-run: main-set cut-offs at 32k")
     q38_rows = [{"model": r[0], "rerun": num(r[1].replace("–", "")), "intel8": num(r[2]), "intel32": num(r[3]),
                  "cl8": num(r[4]), "cl32": num(r[5])} for r in q38[1:]]
 
@@ -95,7 +95,7 @@ def main():
     n_ok = sum(1 for r in main_rows if r.get("intelligence") is not None)
     n_graded = (sum(r.get("graded") or 0 for r in main_rows) + sum(h.get("graded") or 0 for h in hard.values()))
     stats = {"models": n_ok, "failed": sum(1 for r in main_rows if r.get("intelligence") is None),
-             "graded": n_graded + 136 + 15, "hard_models": len(hard)}
+             "graded": n_graded + sum(1 for f in ("grades_rerun32.jsonl", "grades_rerun32main.jsonl") for l in open(os.path.join(HERE, f), encoding="utf-8") if l.strip()), "hard_models": len(hard)}
 
     tpl = open(os.path.join(HERE, "site_template.html"), encoding="utf-8").read()
     body = (tpl.replace("/*__DATA__*/null", json.dumps(data, ensure_ascii=False, separators=(",", ":")))

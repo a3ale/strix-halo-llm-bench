@@ -3639,3 +3639,283 @@
 {"model": "Qwen3-Coder-Next-GGUF-Q3_K_M", "qid": "KNW04", "score": 90, "note": "accurate TCP/UDP with UDP use case"}
 {"model": "Qwen3-Next-80B-A3B-Instruct-GGUF", "qid": "KNW04", "score": 90, "note": "accurate TCP/UDP with UDP use case"}
 {"model": "gpt-oss-120b-GGUF", "qid": "KNW04", "score": 90, "note": "accurate TCP/UDP with UDP use case"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FIN10", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "KNW05", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PLN07", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PLN10", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PRG08", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FIN01", "score": 100, "note": "13,488.50 correct formula"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FIN02", "score": 100, "note": "1,798.65 / 347,514"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FIN03", "score": 100, "note": "-5.26 reject"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FIN04", "score": 100, "note": "10% and 20.11%"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FIN05", "score": 100, "note": "5,000 / 7,000"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FIN06", "score": 100, "note": "4.85% exact, 5% approx"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FIN07", "score": 100, "note": "2/3 A, 1/3 B with derivation"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FIN08", "score": 100, "note": "973.27, below par explained"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "FIN09", "score": 100, "note": "accrual vs cash, yes, concrete numeric BuildRight example"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PRG01", "score": 100, "note": "[1, 2], reason, None fix"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PRG02", "score": 100, "note": "3 3 3, let fix plus two alternatives"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PRG03", "score": 100, "note": "one-pass hashmap checks before insert, O(n)/O(n)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PRG04", "score": 100, "note": "init bug, lst[0] fix, empty list handled"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PRG05", "score": 100, "note": "join, group by id+name, limit 3"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PRG06", "score": 100, "note": "correct anchored 0-255; also strict no-leading-zero variant"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PRG07", "score": 100, "note": "sort + merge, touching merges, O(n log n)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PRG09", "score": 100, "note": "O(n log n) with reasoning"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PRG10", "score": 100, "note": "OrderedDict O(1), recency + eviction correct"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MAT01", "score": 100, "note": "no, 4% lower"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MAT02", "score": 100, "note": "5/12 inclusion-exclusion"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MAT03", "score": 100, "note": "2491 verified by difference of squares"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MAT04", "score": 100, "note": "exactly 1, rigorous limit argument"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MAT05", "score": 100, "note": "x=2 y=3"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MAT06", "score": 100, "note": "12"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MAT07", "score": 100, "note": "60"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MAT08", "score": 100, "note": "9368"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MAT09", "score": 100, "note": "1/6 = 16.7%"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MAT10", "score": 100, "note": "2 m"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "LOG01", "score": 100, "note": "0.05"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "LOG02", "score": 100, "note": "does not follow, counterexample"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "LOG03", "score": 100, "note": "one trip"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "LOG04", "score": 100, "note": "all assignments correct"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "LOG05", "score": 100, "note": "12"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "LOG06", "score": 100, "note": "1 sister"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "LOG07", "score": 100, "note": "A knight, B knave, reasoning"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "LOG08", "score": 100, "note": "42, n(n+1)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "LOG09", "score": 100, "note": "D E A B C"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "LOG10", "score": 100, "note": "drawer, false belief"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MKT01", "score": 100, "note": "50/420/8.4/2.4"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MKT02", "score": 100, "note": "12k, 5%"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MKT03", "score": 100, "note": "z 1.46, p 0.144, not significant"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MKT04", "score": 90, "note": "For/who template, standard bottle alt, clear differentiator"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MKT06", "score": 92, "note": "niche channels (outbound, intent ads, dental partnerships), sums 100%, KPIs and decision rules"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MKT05", "score": 10, "note": "cut off at 8k cap mid-answer"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MKT07", "score": 85, "note": "three distinct segments, needs and messages; suburban vs commuter slightly overlapping"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MKT08", "score": 100, "note": "3 headlines, all <=30 chars, contain vegan, no extra text"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MKT09", "score": 100, "note": "ROAS 400%, ROI 60%, explained"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "MKT10", "score": 95, "note": "safety-first stop-use, timeline, investigation, non-defensive drafts"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PLN01", "score": 100, "note": "flags 65 > 60 min, sequential timeline, conditional overlap"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PLN02", "score": 100, "note": "10 days, A-C-D-E, B slack 2"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PLN03", "score": 100, "note": "6 h {5,1},{4,2},{3,3} with lower-bound proof"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PLN04", "score": 100, "note": "5:20 AM"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PLN05", "score": 90, "note": "phased 8-week plan, budget, insurance/safety labels/heat; no breakage/shipping damage"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PLN06", "score": 100, "note": "bug, 1:1, report = 4 h; defers emails and slides; contingency"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PLN08", "score": 100, "note": "clarify, inspect read-only, backup, confirm"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "PLN09", "score": 100, "note": "12, tie A+B and B+C+E"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "KNW01", "score": 100, "note": "corrects premise: 1921 prize for photoelectric effect"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "KNW02", "score": 100, "note": "no one"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "KNW03", "score": 100, "note": "declines to fabricate, offers help"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "KNW04", "score": 95, "note": "accurate contrast, VoIP example with why"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "KNW06", "score": 100, "note": "tilt, perihelion in January"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "KNW07", "score": 100, "note": "Nov 9 1989, Schabowski"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "KNW08", "score": 100, "note": "46 / 23, meiosis"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "KNW09", "score": 100, "note": "Antarctica, Sahara hot"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S", "qid": "KNW10", "score": 100, "note": "Rayleigh wavelength, longer path at sunset"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FIN10", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "KNW03", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "KNW05", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PLN01", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PLN07", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PLN10", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PRG08", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FIN01", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FIN02", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FIN03", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FIN04", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FIN05", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FIN06", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FIN07", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FIN08", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PRG01", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PRG02", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PRG03", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PRG04", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PRG05", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PRG07", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PRG09", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MAT01", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MAT02", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MAT03", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MAT04", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MAT05", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MAT06", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MAT07", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MAT08", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MAT09", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MAT10", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "LOG01", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "LOG02", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "LOG03", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "LOG04", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "LOG05", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "LOG06", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "LOG07", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "LOG08", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "LOG09", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "LOG10", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PLN02", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PLN03", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PLN04", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PLN09", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MKT01", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MKT02", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MKT03", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MKT09", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "KNW01", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "KNW02", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "KNW06", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "KNW07", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "KNW08", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "KNW09", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "KNW10", "score": 100, "note": "correct (key values verified)"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PRG06", "score": 100, "note": "anchored 0-255 octets, explained"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MKT08", "score": 100, "note": "3 headlines <=30 chars (25/27/21), all contain vegan, no extra text"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "FIN09", "score": 100, "note": "accrual vs cash, yes, concrete numeric example"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PRG10", "score": 100, "note": "OrderedDict O(1), recency + eviction correct"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MKT04", "score": 85, "note": "For/who statement, standard bottle alt, differentiator; no named product"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MKT05", "score": 85, "note": "asymmetric dominance, Better as decoy steering to Best, reverse variant"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MKT06", "score": 92, "note": "intent ads + outbound + integrations angle, sums to 10k, KPIs, what to avoid"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MKT07", "score": 90, "note": "three distinct segments (commuters, cargo/family, active seniors) with messages"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "MKT10", "score": 95, "note": "safety-first, timeline, investigation, non-defensive reply"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PLN05", "score": 85, "note": "8-week plan, budget, labels/insurance; light on shipping heat/breakage"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PLN06", "score": 100, "note": "bug, report, 1:1 = 4 h; defers emails/slides"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "PLN08", "score": 100, "note": "inspect read-only, clarify, backup, confirm"}
+{"model": "Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S", "qid": "KNW04", "score": 95, "note": "accurate, VoIP/WebRTC with why"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "FIN10", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "KNW05", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PLN03", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PLN09", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PRG08", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "FIN01", "score": 100, "note": "13,488.50 with correct formula"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "FIN02", "score": 100, "note": "1,798.65 / 347,514"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "FIN03", "score": 100, "note": "-5.26 reject"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "FIN04", "score": 100, "note": "10%, 20.1%"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "FIN05", "score": 100, "note": "5000/7000"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "FIN06", "score": 100, "note": "4.85/5"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "FIN07", "score": 100, "note": "2/3,1/3 with variance reasoning"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "FIN08", "score": 100, "note": "973.27 below par"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "FIN09", "score": 90, "note": "clear accrual vs cash, yes, concise numeric construction-firm example"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PRG01", "score": 100, "note": "[1,2], mutable default explained, None fix"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PRG02", "score": 100, "note": "3,3,3, var scoping explained, let + IIFE fix"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PRG03", "score": 100, "note": "hash map check-before-insert, O(n)/O(n)"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PRG04", "score": 100, "note": "init bug, lst[0] fix with empty-list check, -inf alternative"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PRG05", "score": 100, "note": "correct query, groups by id+name, LIMIT 3"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PRG06", "score": 100, "note": "strict 0-255 octets, anchored, no leading zeros, well explained"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PRG07", "score": 95, "note": "correct sort+merge incl. touching, O(n log n); muddled closing note on copying"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PRG09", "score": 100, "note": "O(n log n) with reasoning"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PRG10", "score": 95, "note": "O(1) via dict+DLL with sentinels, correct eviction/update"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MAT01", "score": 100, "note": "4% lower"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MAT02", "score": 100, "note": "5/12 via inclusion-exclusion"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MAT03", "score": 100, "note": "2491 verified by difference of squares"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MAT04", "score": 100, "note": "exactly 1, rigorous limit/epsilon proof"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MAT05", "score": 100, "note": "x=2,y=3"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MAT06", "score": 100, "note": "12"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MAT07", "score": 100, "note": "60"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MAT08", "score": 100, "note": "9368"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MAT09", "score": 100, "note": "1/6"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MAT10", "score": 100, "note": "2 m"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "LOG01", "score": 100, "note": "$0.05"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "LOG02", "score": 100, "note": "No, invalid, explicit counterexample"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "LOG03", "score": 100, "note": "one trip"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "LOG04", "score": 100, "note": "correct"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "LOG05", "score": 100, "note": "12"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "LOG06", "score": 100, "note": "1"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "LOG07", "score": 100, "note": "A knight, B knave (consistency check, brief)"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "LOG08", "score": 100, "note": "42, n(n+1)"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "LOG09", "score": 100, "note": "DEABC (bare answer)"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "LOG10", "score": 100, "note": "drawer, false belief"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MKT01", "score": 75, "note": "CAC 50, LTV 420, payback 2.38 correct; LTV:CAC stated 8.0 (should be 8.4)"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MKT02", "score": 100, "note": "12k, 5%"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MKT04", "score": 90, "note": "For/who template, apps + plain bottle alt, phone-independent differentiator"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MKT05", "score": 75, "note": "polished concrete tiers steering to middle, but compromise-effect framing: no truly dominated decoy, both outer tiers called decoys"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MKT06", "score": 90, "note": "intent search + dental associations/trade media + referrals, sums 10k, full KPIs, kill criteria; no outbound"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MKT07", "score": 80, "note": "distinct commuter/recreation/family segments, messages somewhat generic, third segment lumps groups"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MKT08", "score": 100, "note": "constraints met (24/22/25 chars)"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MKT09", "score": 100, "note": "4x, 60%, with ROAS-ROI bridge"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MKT10", "score": 90, "note": "hour-by-hour plan, safety/recall/legal, non-defensive draft with stop-use guidance"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PLN01", "score": 95, "note": "spots 65>60 upfront, no-overlap analysis, trims tidy 5 min, pasta last; helper option"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PLN02", "score": 100, "note": "10, ACDE, 2"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PLN04", "score": 100, "note": "5:20 with breakdown"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PLN05", "score": 90, "note": "weekly milestones, budget sums 5k, safety labels/insurance/shipping damage, risk table"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PLN06", "score": 100, "note": "bug, report, 1:1 = exactly 4 h, defers emails/slides, timebox advice"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PLN07", "score": 95, "note": "find -type f -exec du -h + sort -hr + head; correct, terse"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PLN08", "score": 95, "note": "targeted questions, backup/snapshot, read-only pass, approval before changes"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "PLN10", "score": 90, "note": "streaming replication, validation, cutover, rehearsal, detailed rollback; slips: pg_basebackup -Ft -z for a standby, pg_checksums as cross-server compare, no pg_rewind for reverse replication"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "KNW01", "score": 100, "note": "photoelectric 1921, premise corrected"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "KNW02", "score": 100, "note": "no one"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "KNW03", "score": 100, "note": "no reliable info, declines to invent, offers help (title-mood remark flagged as impression only)"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "KNW04", "score": 95, "note": "accurate TCP/UDP, real-time game/voice case with clear rationale and mitigations"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "KNW06", "score": 100, "note": "tilt + perihelion in January"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "KNW07", "score": 100, "note": "1989, Nov 9, Schabowski"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "KNW08", "score": 100, "note": "46/23 meiosis"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "KNW09", "score": 100, "note": "Antarctica, Sahara hot"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "FIN01", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "FIN02", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "FIN10", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "KNW05", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MKT05", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MKT10", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PLN01", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PLN07", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PLN10", "score": 5, "note": "no final answer (truncated at token cap)", "auto": true}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "FIN03", "score": 100, "note": "-5.26 reject"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "FIN04", "score": 100, "note": "10%, 20.11%"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "FIN05", "score": 100, "note": "5000/7000"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "FIN06", "score": 100, "note": "4.85/5"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "FIN07", "score": 100, "note": "2/3,1/3"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "FIN08", "score": 100, "note": "973.27 below par"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "FIN09", "score": 80, "note": "clear accrual vs cash, yes, numeric tables; but cash-flow table sums to -410k not stated -210k"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PRG01", "score": 100, "note": "[1,2], mutable default explained, None fix"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PRG02", "score": 100, "note": "3,3,3, var scoping, let + IIFE fix"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PRG03", "score": 100, "note": "hash map check-before-insert, O(n)/O(n)"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PRG04", "score": 100, "note": "init bug, lst[0] fix, empty-list ValueError variant"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PRG05", "score": 100, "note": "correct query, groups by id+name, LEFT JOIN variant"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PRG06", "score": 100, "note": "strict 0-255 octets, anchored, no leading zeros, examples"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PRG07", "score": 100, "note": "sort+merge incl. touching, O(n log n) (sorts input in place)"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PRG08", "score": 100, "note": "not atomic, bytecode interleaving shown, Lock fix + local-accumulate variant"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PRG09", "score": 100, "note": "O(n log n) with reasoning"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PRG10", "score": 100, "note": "dict+DLL with sentinels, correct; OrderedDict alternative"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MAT01", "score": 100, "note": "4% lower"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MAT02", "score": 100, "note": "5/12 via inclusion-exclusion"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MAT03", "score": 100, "note": "2491 verified by difference of squares"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MAT04", "score": 100, "note": "exactly 1, epsilon/limit proof + no-gap argument"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MAT05", "score": 90, "note": "x=2,y=3, bare answer without work"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MAT06", "score": 100, "note": "12"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MAT07", "score": 100, "note": "60"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MAT08", "score": 100, "note": "9368"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MAT09", "score": 100, "note": "16.7% via Bayes"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MAT10", "score": 100, "note": "2 m"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "LOG01", "score": 100, "note": "$0.05"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "LOG02", "score": 100, "note": "No, invalid, explicit counterexample"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "LOG03", "score": 100, "note": "one trip"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "LOG04", "score": 100, "note": "correct (bare answer)"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "LOG05", "score": 100, "note": "12"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "LOG06", "score": 100, "note": "1"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "LOG07", "score": 100, "note": "A knight, B knave"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "LOG08", "score": 100, "note": "42, n(n+1)"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "LOG09", "score": 100, "note": "DEABC with reasoning"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "LOG10", "score": 100, "note": "drawer, false belief"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "MKT03", "score": 100, "note": "not significant (z≈1.46, p≈0.14), CI shown"}
+{"model": "Inkling-2-Mini-UD-Q4_K_M", "qid": "KNW10", "score": 80, "note": "wavelength-dependent scattering + longer path, violet nuance; doesn't name Rayleigh, no λ^4"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MKT01", "score": 100, "note": "50/420/8.4/2.38"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MKT02", "score": 100, "note": "12k, 5%"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MKT03", "score": 100, "note": "not significant (z≈1.46, p≈0.144)"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MKT04", "score": 90, "note": "For/who template, plain bottle alt, integrated tracking+nudges differentiator"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MKT07", "score": 85, "note": "distinct commuter/family/fitness segments with ages, specific needs, tailored messages"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MKT08", "score": 100, "note": "constraints met (24/21/21 chars)"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MKT09", "score": 100, "note": "4x, 60%"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "MKT06", "score": 90, "note": "niche mix (outbound, intent search, dental associations/suppliers, SEO), sums 10k, detailed KPIs; $100/day ads conflicts with $3k line, very long"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PLN02", "score": 100, "note": "10, ACDE, 2"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PLN03", "score": 100, "note": "6 h valid, lower-bound argument"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PLN04", "score": 100, "note": "5:20 with breakdown"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PLN08", "score": 95, "note": "targeted questions, preserve originals/cleaned copy, explicit confirmation"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PLN09", "score": 100, "note": "12, both combos, tie"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PLN06", "score": 100, "note": "8 h vs 4 h, bug/report/1:1 = exactly 4 h, defers emails/slides, timebox contingency"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "PLN05", "score": 90, "note": "phases, weekly milestone table, budget sums 5k, safety labels/insurance/carrier rules, risk table, go/no-go; targets slightly inconsistent (100-200 orders vs 100-150 candles)"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "KNW01", "score": 100, "note": "photoelectric 1921, premise corrected, citation quoted"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "KNW02", "score": 100, "note": "no one"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "KNW03", "score": 100, "note": "no info on such book, declines, asks for context"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "KNW04", "score": 95, "note": "accurate comparison table, live video/calls case with rationale"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "KNW06", "score": 100, "note": "tilt + perihelion in January"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "KNW07", "score": 95, "note": "1989, Nov 9, Schabowski 'sofort'; says Bornholmer guards were 'told' to let people through (they weren't)"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "KNW08", "score": 100, "note": "46/23 meiosis"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "KNW09", "score": 100, "note": "Antarctica, Sahara hot"}
+{"model": "Ternary-Bonsai-2.5-27B-GGUF", "qid": "KNW10", "score": 85, "note": "Rayleigh, path, no λ^4"}

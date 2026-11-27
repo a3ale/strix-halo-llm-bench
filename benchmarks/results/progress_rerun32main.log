@@ -21,3 +21,46 @@
 [2026-10-02 13:19:22]    KNW05 stop 15924 tok 851.5s tps=18.8 ttft=6.38
 [2026-10-02 13:19:26]    finished builtin.Qwen3.8-27B-GGUF; overall progress 15/140
 [2026-10-02 13:19:26] ALL DONE
+[2026-10-25 10:35:52] START 2 models x 70 questions; already done 15
+[2026-10-25 10:35:52] [1/2] Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S (78.7 GB) - 6 questions to run
+[2026-10-25 10:37:13]    loaded in 77.7s
+[2026-10-25 10:44:01]    FIN10 stop 8724 tok 408.3s tps=21.4 ttft=1.74
+[2026-10-25 10:47:07]    PRG08 stop 4046 tok 185.7s tps=22.0 ttft=2.1
+[2026-10-25 10:54:05]    PLN07 stop 9175 tok 418.1s tps=22.0 ttft=1.19
+[2026-10-25 11:09:30]    PLN10 stop 19868 tok 924.9s tps=21.5 ttft=1.21
+[2026-10-25 11:16:23]    MKT05 stop 8897 tok 413.4s tps=21.6 ttft=1.32
+[2026-10-25 11:26:02]    KNW05 stop 12436 tok 578.4s tps=21.5 ttft=1.18
+[2026-10-25 11:26:07]    finished Qwen3.8-Flash-Next-GSQ-RCO-GGUF-IQ3_S; overall progress 21/140
+[2026-10-25 11:26:07] [2/2] Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S (81.0 GB) - 7 questions to run
+[2026-10-25 11:27:45]    loaded in 94.5s
+[2026-10-25 11:32:49]    FIN10 stop 7217 tok 303.7s tps=23.9 ttft=1.71
+[2026-10-25 11:36:19]    PRG08 stop 5326 tok 210.5s tps=25.5 ttft=1.54
+[2026-10-25 11:47:19]    PLN01 stop 16588 tok 659.6s tps=25.2 ttft=1.33
+[2026-10-25 12:01:33]    PLN07 stop 22278 tok 854.7s tps=26.1 ttft=1.42
+[2026-10-25 12:13:19]    PLN10 stop 16198 tok 705.1s tps=23.0 ttft=1.41
+[2026-10-25 12:22:47]    KNW03 stop 13161 tok 568.3s tps=23.2 ttft=1.23
+[2026-10-25 12:35:15]    KNW05 stop 16885 tok 747.8s tps=22.6 ttft=1.38
+[2026-10-25 12:35:20]    finished Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF-IQ3_S; overall progress 28/140
+[2026-10-25 12:35:20] ALL DONE
+[2026-11-27 00:33:44] START 2 models x 70 questions; already done 28
+[2026-11-27 00:33:44] [1/2] Ternary-Bonsai-2.5-27B-GGUF (7.73 GB) - 9 questions to run
+[2026-11-27 00:33:52]    loaded in 7.4s
+[2026-11-27 00:36:11]    FIN01 stop 3085 tok 138.2s tps=22.4 ttft=0.53
+[2026-11-27 00:49:10]    FIN02 stop 16744 tok 779.8s tps=21.5 ttft=0.63
+[2026-11-27 01:05:39]    FIN10 stop 20933 tok 988.1s tps=21.2 ttft=0.86
+[2026-11-27 01:12:51]    PLN01 stop 9496 tok 432.3s tps=22.0 ttft=0.89
+[2026-11-27 01:25:39]    PLN07 stop 16476 tok 768.2s tps=21.5 ttft=0.6
+[2026-11-27 01:52:22]    PLN10 length 32768 tok 1604.4s tps=20.4 ttft=0.78
+[2026-11-27 02:02:09]    MKT05 stop 12754 tok 587.1s tps=21.8 ttft=1.01
+[2026-11-27 02:04:03]    MKT10 stop 2538 tok 113.1s tps=22.6 ttft=0.8
+[2026-11-27 02:16:30]    KNW05 stop 16088 tok 747.9s tps=21.5 ttft=0.68
+[2026-11-27 02:16:33]    finished Ternary-Bonsai-2.5-27B-GGUF; overall progress 37/140
+[2026-11-27 02:16:33] [2/2] Inkling-2-Mini-UD-Q4_K_M (16.1 GB) - 5 questions to run
+[2026-11-27 02:16:53]    loaded in 17.7s
+[2026-11-27 02:17:53]    FIN10 stop 1661 tok 60.0s tps=27.9 ttft=0.64
+[2026-11-27 02:19:32]    PRG08 stop 2726 tok 99.3s tps=27.6 ttft=0.74
+[2026-11-27 02:20:12]    PLN03 stop 1095 tok 39.6s tps=28.1 ttft=0.78
+[2026-11-27 02:20:55]    PLN09 stop 1187 tok 43.6s tps=27.6 ttft=0.74
+[2026-11-27 02:21:56]    KNW05 stop 1688 tok 61.1s tps=27.8 ttft=0.62
+[2026-11-27 02:21:59]    finished Inkling-2-Mini-UD-Q4_K_M; overall progress 42/140
+[2026-11-27 02:21:59] ALL DONE

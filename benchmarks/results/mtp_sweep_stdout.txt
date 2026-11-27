@@ -1,0 +1,15 @@
+(default)                                     bond   21.9 tok/s n=1746 acc=None/None
+(default)                                     lru    20.5 tok/s n=1396 acc=None/None
+(default)                                     essay  21.7 tok/s n=4638 acc=None/None
+--spec-type draft-mtp                         bond   34.5 tok/s n=2675 acc=1893/2343
+--spec-type draft-mtp                         lru    31.1 tok/s n=2760 acc=1893/2601
+--spec-type draft-mtp                         essay  33.3 tok/s n=3244 acc=2281/2886
+--spec-type draft-mtp --spec-draft-n-max 2    bond   32.8 tok/s n=1959 acc=1242/1432
+--spec-type draft-mtp --spec-draft-n-max 2    lru    30.2 tok/s n=2324 acc=1438/1770
+--spec-type draft-mtp --spec-draft-n-max 2    essay  32.6 tok/s n=4553 acc=2895/3314
+--spec-type draft-mtp --spec-draft-n-max 4 --spec-draft-p-min 0.75 bond   32.5 tok/s n=1717 acc=1191/1238
+--spec-type draft-mtp --spec-draft-n-max 4 --spec-draft-p-min 0.75 lru    30.9 tok/s n=4731 acc=2995/3173
+--spec-type draft-mtp --spec-draft-n-max 4 --spec-draft-p-min 0.75 essay  35.0 tok/s n=4544 acc=3184/3295
+--spec-type draft-mtp --spec-draft-n-max 6 --spec-draft-p-min 0.75 bond   30.5 tok/s n=2551 acc=1843/2020
+--spec-type draft-mtp --spec-draft-n-max 6 --spec-draft-p-min 0.75 lru    30.5 tok/s n=2552 acc=1700/1927
+--spec-type draft-mtp --spec-draft-n-max 6 --spec-draft-p-min 0.75 essay  37.7 tok/s n=6107 acc=4658/4893

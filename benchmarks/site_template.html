@@ -125,7 +125,7 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
 
 <div class="wrap">
   <header class="top">
-    <div class="eyebrow">Local LLM benchmark · Lemonade 2026.40 · llama.cpp Vulkan · AMD Strix Halo · October 2026</div>
+    <div class="eyebrow">Local LLM benchmark · Lemonade 2026.40–2026.43 · llama.cpp Vulkan · AMD Strix Halo (96 GB) · October 2026</div>
     <h1>Strix Halo Model Bench</h1>
     <p class="lede">Every chat model on one local Lemonade server, run on the same 70 general questions and a 21-question hard set of practical coding, logic and fixed-income risk calculations. Each answer was graded 1–100 against a written rubric; code answers were also executed against test cases.</p>
     <div class="stats">
@@ -156,6 +156,9 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
       <li><b>Greedy decoding causes loops.</b> At temperature 0, most answers that ran over budget were verbatim repetition. 136 hard answers were re-run with each family's recommended sampling and a 32k budget: 93 finished, and several models gained 20–36 points.</li>
       <li><b>Qwen3.8-27B needs a larger budget.</b> It over-deliberates on open questions. With 32k tokens its main-set intelligence rises from 87 to 96–98, ahead of Qwen3.6-27B (95.5).</li>
       <li><b>Uncensored variants keep their coding and logic.</b> Losses come from made-up facts and more answers running out of budget. Qwen3.5-9B lost the most (−10); gemma-4-31B heretic and Ornith-35B abliterated lost nothing.</li>
+      <li><b>Qwen3.8-Flash-Next (180B MoE, IQ3_S) is the most accurate model here, but slow to answer.</b> With a 32k budget its main-set intelligence is 99.0, and every hard fixed-income answer scores 100. But it needs 20–32k tokens per hard problem, which takes 15–25 minutes at about 21 tok/s.</li>
+      <li><b>MTP speculative decoding gives +54% decode in Lemonade</b> for Flash-Next (21.4 → 32.9 tok/s) with no change in answers. The draft settings barely matter.</li>
+      <li><b>Strata does not run on this Windows setup.</b> Strata is a dedicated Flash-Next engine. Its Windows HIP build fails without a BIOS VRAM carve-out, so it is parked. Its published Strix Halo results (about 55–60 tok/s) are on Linux.</li>
       <li><b>Running the code found real bugs</b> that read fine as text: deadlocking blocking queues, a parser that never advances past numbers, unary-minus handling and a Dijkstra that reuses a cleared variable.</li>
     </ul>
   </section>
@@ -180,6 +183,7 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
           <li>One sample per question gives roughly ±5 points of noise on subjective items. Is it worth 3–5 samples on the shortlist to measure variance?</li>
           <li>One LLM did all the grading. Should someone hand-check a sample, especially the fixed-income and planning answers?</li>
           <li>Not covered: long-context retrieval, tool calling, structured JSON output and multi-turn chat. Which of these matters for our workloads?</li>
+          <li>Is Flash-Next's accuracy worth 15–25 minutes per hard answer? It could serve batch or overnight analysis, but not interactive coding, unless we move to Linux or allow a BIOS carve-out for Strata.</li>
           <li>The speed numbers are for one user on one machine. Do we need concurrency and throughput tests before choosing a serving model?</li>
         </ul>
       </div>
@@ -221,7 +225,7 @@ footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line);
     <div class="sec-head"><span class="eyebrow">Recommended sampling · 32k output budget</span><h2>Re-runs</h2>
       <p class="note">Only answers that hit the output cap were re-run, so these scores mix greedy and sampled answers. They show what a model does with enough room, not a clean second benchmark.</p></div>
     <div class="tbl" id="t-rerun"></div>
-    <h3>Qwen3.8-27B main-set cut-offs at 32k</h3>
+    <h3>Main-set cut-offs at 32k (Qwen3.8, Inkling 2 Mini, Bonsai 2.5)</h3>
     <div class="tbl" id="t-q38"></div>
   </section>
 

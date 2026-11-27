@@ -246,11 +246,11 @@ def main():
                 w = csv.DictWriter(f, fieldnames=list(rr[0].keys()))
                 w.writeheader(); w.writerows(rr)
 
-    # Qwen3.8 main-set cut-offs re-run at 32k with recommended sampling
+    # Main-set cut-offs re-run at 32k with recommended sampling (Qwen3.8, Inkling 2 Mini, Bonsai 2.5)
     mgr = {(g["model"], g["qid"]): g["score"] for g in load(os.path.join(HERE, "grades_rerun32main.jsonl"))}
     if mgr:
-        lines += ["", "## Re-run: Qwen3.8-27B main-set cut-offs at 32k",
-                  "_Qwen3.8's main-set answers that hit the 8k cap were re-run with max 32768 tokens and recommended sampling. "
+        lines += ["", "## Re-run: main-set cut-offs at 32k",
+                  "_The main-set answers that hit the 8k cap (Qwen3.8 27B and Flash-Next, Inkling 2 Mini, Ternary-Bonsai-2.5) were re-run with max 32768 tokens and recommended sampling. "
                   "Intelligence = mean of area scores with those answers replaced by the re-run grades. Qwen3.6-27B shown for comparison._\n",
                   "| Model | Re-run | Intelligence 8k | **Intelligence 32k** | Code+Logic 8k | **Code+Logic 32k** |", "|---|---|---|---|---|---|"]
         for m in sorted({m for m, _ in mgr}) + [r["model"] for r in rows if r["model"].startswith("Qwen3.6-27B")]:
